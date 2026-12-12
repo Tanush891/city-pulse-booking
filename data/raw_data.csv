@@ -1,0 +1,1236 @@
+Booking_ID,Appointment_Date,Center_City,Center_Zone,Member_ID,Membership_Tier,Service_Category,Package_Code,Slots_Booked,Slot_Fee,Voucher_Discount,Payment_Mode,Booking_Status,Experience_Rating,Lead_Time_Days
+BKG-31182,2025-07-19,Bengaluru,South,MEM-2108,Standard,Personal Styling ,PKG-PS-203,8,94.45,0.05,UPI,Attended,4.8,
+BKG-30686,12/05/2025,Pune,West,MEM-2193,Standard,Fitness Studio ,PKG-FS-402,1, 113.01 ,0.05,Pay at Venue,Attended,4.4,2
+BKG-30387,22/11/2025,Hyderabad,,,Silver,home consultation,PKG-HC-503,1,121.01,0.1,DC,Attended,,0
+BKG-30878,2025-05-28,Pune,West,MEM-2058,Silver,Wellness & Spa,PKG-WS-101,3,134.15,0.0,Digital Wallet,Cancelled,4.1,3
+BKG-31140,2025-07-26,Mumbai,West, MEM-2124 ,Gold,Wellness & Spa,PKG-WS-102,1,$255.58,0.15,Credit Card,Attended,4.7,3
+BKG-30201,2025-03-22,Mumbai,West,MEM-2038,Gold ,Wellness & Spa,PKG-WS-103,1,84.63,0.2, UPI ,Attended,3.6,10
+BKG-30106,"Aug 04, 2025",Bengaluru,South,MEM-2090, STANDARD,Wellness & Spa,PKG-WS-101,2,135.18,0.0,UPI,Attended,4.6,-2
+BKG-30002,2025/03/15,Delhi,North, MEM-2210 ,Platinum,Personal Styling,PKG-PS-201,1,179.93,0.05,Digital Wallet,No-Show,4.5,1
+BKG-30759,2025-05-02,Bengaluru,South,,Platinum,Home Consultation,PKG-HC-503,1,119.4,0.0,Credit Card,Attended,5.0,3
+BKG-30743,2025-06-27,Pune,West,MEM-2182,Silver,Fitness Studio,PKG-FS-401,4,35.59,0.25,Credit Card,Attended,4.8,3
+BKG-30173,,Bengaluru,South,MEM-2031,Gold,Home consultation,PKG-HC-501,4,211.98,0.2,UPI,Cancelled,4.1,3
+BKG-30442,30/05/2025,Mumbai,West,MEM-2262,platinum,Fitness Studio,PKG-FS-402,3,108.27,0.0, UPI ,Attended,4.0,2
+BKG-30578,2025-05-23,Pune,West,,Gold,Wellness & Spa,PKG-WS-103,3,87.74,0.0,Credit Card,ATTENDED,4.2,0
+BKG-30115,14/10/2025,Bangalore,South,MEM-2032,Gold,Personal Styling ,PKG-PS-201,5,$175.16,0.05,Digital Wallet,Attended,4.0,3
+BKG-31055,08/08/2025,Delhi,North,MEM-2285,Standard,Home Consultation,PKG-HC-501,5,213.48,0.0,UPI,Attended,4.3,7
+BKG-31081,01/07/2025,Mumbai,West, MEM-2338 ,,Personal Styling,PKG-PS-201,1,175.58,0.1,Venue,Cancelled,4.6,2
+BKG-30477,25/03/2025,Hyderabad,South,MEM-2169,gold,Home Consultation,PKG-HC-502,1,374.03,0.1,CC,Attended,5.0,1
+BKG-30523,"Feb 16, 2025",Bengaluru,South,MEM-2085,platinum,Home Consultation,PKG-HC-501,1,200.09,0.25,Debit Card,Attended,4.3,7 days
+BKG-30494,17/08/2025,Delhi,North,MEM-2244,,Wellness & Spa,PKG-WS-102,1,264.05,0.0,UPI,Attended,4.7,2
+BKG-30125,2025-02-23,Bengaluru,South,MEM-2188,,Home consultation,PKG-HC-503,3,127.0,0.2,Pay at Venue,Attended,,3
+BKG-31101,2025-04-12,Mumbai,West,MEM-2245,,Personal Styling,PKG-PS-201,4,175.76,0.0,UPI,attended,4.4,5
+BKG-31045,03/01/2025,MUMBAI,, MEM-2225 ,Silver,Tech Repair,PKG-TR-301,1,66.09,0.0,Credit Card,ATTENDED,4.7,0
+BKG-30008,"Dec 12, 2025", BANGALORE ,South,MEM-2239,SILVER,Fitness Studio,PKG-FS-403,2,62.8,0.0,Credit Card,Attended,3.5,7
+BKG-31024,2025-06-25,Mumabi,West,MEM-2175,Standard,Home Consultation,PKG-HC-502,2,-402.27,0.05,upi,Attended,4.6,5
+BKG-30577,2025-12-12,Pune,West,MEM-2048,SILVER,Personal Styling,PKG-PS-202,1,327.66,25%,Credit Card,Attended,,2
+BKG-30924,05/02/2025, PUNE ,West,MEM-2187,Silver,Wellness & Spa,PKG-WS-101,1,146.8,0.15,,Attended,4.9,0
+BKG-30248,08/07/2025,Pune,,MEM-2146,silver,Tech Repair,PKG-TR-302,-1,152.57,0.1,UPI,attended,4.8,2
+BKG-30266,2025-04-21,Mumbai,West,MEM-2216,gold,Tech Repair,PKG-TR-302,5,146.73,0.1,UPI,Attended,0.0,1
+BKG-30977,2025-03-21, BANGALORE ,South,MEM-2028,gold,Wellness & Spa,PKG-WS-103,1,82.71,0.15,pay at venue,Attended,5.0,2
+BKG-30683,2025-08-03,Mumbai,West,MEM-2176,silver,Tech Repair,PKG-TR-302,-4,146.42,0.2,debit card,Attended,4.1,
+BKG-30041,2025-04-08, PUNE ,West, MEM-2349 ,Gold ,Home Consultation,PKG-HC-501,-2,213.19,0.0,Pay at Venue,Attended,4.5,0
+BKG-31025,2025-11-02,Delhi,North,MEM-2141,Gold,Wellness & Spa,PKG-WS-102,8,268.49,0.2,CREDIT CARD,Attended,4.0,0
+BKG-30027,2025-01-20, BANGALORE ,South,MEM-2292,,Personal Styling,PKG-PS-203,4,$93.20,0.15,Debit Card,Attended,4.5,2
+BKG-31034,13/05/2025,Hyderabad,South,MEM-2228,silver,Home Consultation,PKG-HC-502,2,,99,Digital Wallet,attended,5.0,2
+BKG-30847,21/01/2025,Mumbai,West,MEM-2115,Silver,Fitness Studio,PKG-FS-402,5,109.55,0.1,Digital Wallet,Rescheduled,5.0,1
+BKG-30607,2025/02/06,Pune,West,MEM-2240,silver,personal styling,PKG-PS-201,1,187.23,0.1,Credit Card,Attended,4.4,0
+BKG-30414,"Aug 25, 2025",Delhi,,MEM-2223,Gold,Wellness & Spa,PKG-WS-102,2,250.43,0.05,Debit Card,Rescheduled,4.7,1 days
+BKG-30587,28/06/2025,Hyderabad,South,MEM-2116,Silver,Personal Styling,PKG-PS-203,2,97.12,0.0,Wallet,Attended,3.8,
+BKG-30065,"Nov 25, 2025",Hyderabad,,MEM-2027,,Fitness Studio,PKG-FS-401,1,$35.53,0.15,Digital Wallet,Attended,4.1,0
+BKG-30217,"Dec 30, 2025",Mumbai,West,MEM-2305,Gold,Tech Repair,PKG-TR-302,2,153.92,0.1,Wallet,Attended,4.5,2
+BKG-31008,2025-09-16,Hyderabad,South,MEM-2009,Silver,Personal Styling,PKG-PS-202,1,313.34,0.0,Pay at Venue,Attended,4.2,2
+BKG-30583,05/07/2025,Pune,West,,Silver,Tech Repair,PKG-TR-302,2,157.37,150,CREDIT CARD,cancelled,3.5,10
+BKG-30023,2025-08-02,MUMBAI,West, MEM-2179 ,gold,wellness & spa,PKG-WS-103,2,82.08,0.0, UPI ,Attended,5.0,2
+BKG-30452,2025-10-03,Delhi,North,MEM-2095,Silver,Personal Styling ,PKG-PS-202,4,307.42,0.1,Pay at Venue,ATTENDED,4.1,0
+BKG-30734,2025-13-45,Pune,West,,Standard,Wellness & Spa,PKG-WS-101,2,134.28,0.25,UPI,Attended,4.5,1
+BKG-30941,2025-10-16,Bengaluru,South,MEM-2184, STANDARD,Fitness Studio,PKG-FS-403,1,62.04,0.05,UPI,Attended,4.9,2
+BKG-30364,19/09/2025,Mumbai,West,MEM-2163,Standard,Tech Repair,PKG-TR-301,2,$65.04,0.15,Debit Card,Attended,5.0,3
+BKG-30547,2025-11-26,Bengaluru,South,MEM-2032,Silver,Fitness Studio,PKG-FS-402,1,105.47,0.0,Credit Card,Attended,5.0,1
+BKG-30313,INVALID_DATE,Delhi,North,MEM-2187,Silver,wellness & spa,PKG-WS-101,1,145.39,0.1,,No-Show,4.6,1
+BKG-30750,2025-06-10,Pune,West,MEM-2216, PLATINUM ,Home Consultation,PKG-HC-501,4,201.6,,Credit Card,Attended,5.0,1
+BKG-31048,2025-09-06,Bengaluru,South,MEM-2332,silver,Fitness Studio,PKG-FS-403,2,$60.80,10%,pay at venue,Attended,4.0,7
+BKG-30601,2025-08-19,Bengaluru,South,MEM-2295,Silver,Tech Repair,PKG-TR-302,1,144.96,-0.1,DC,Attended,4.3,3
+BKG-31042,2025-06-04,Pune,West,MEM-2091,Silver,Personal Styling,PKG-PS-203,1,94.32,0.15,UPI,attended,3.8,3
+BKG-30915,2025/04/23,Mumabi,West,MEM-2213,Silver,Home Consultation,PKG-HC-503,1,131.13,-0.1,Digital Wallet,Attended,5.0,1
+BKG-31046,2025-01-28,NEW DELHI,North,MEM-2173,Gold ,wellness & spa,PKG-WS-101,1,137.09,0.1, UPI ,Attended,4.1,2
+BKG-30121,2025-01-07,Bengaluru,South,MEM-2073,Standard,Fitness studio,PKG-FS-401,2,36.65,0.25,Debit Card,Attended,4.2,
+BKG-30790,30/07/2025,bengaluru,South,MEM-2092,,Fitness Studio,PKG-FS-402,4,113.54,0.1,Credit Card,ATTENDED,4.6,3
+BKG-30926,26/08/2025,Bengaluru,South,MEM-2137,Standard,WELLNESS & SPA,PKG-WS-101,3,133.25,0.05,Credit Card,Attended,3.1,14
+BKG-31004,"Mar 02, 2025",Bengaluru,South,MEM-2202,Platinum,Wellness & Spa,PKG-WS-102,3,259.87,0.0,UPI,Attended,4.1,2
+BKG-30503,2025-06-18,Pune,West,MEM-2114,platinum,Fitness Studio,PKG-FS-402,1,108.95,30,Debit Card,Attended,4.6,
+BKG-30668,2025-10-22,Hyderabad,South,MEM-2255,,Home Consultation,PKG-HC-502,2,376.5,0.2,Debit Card,attended,4.4,
+BKG-30410,26/11/2025,Mumbai,West,MEM-2328,Silver,tech repair,PKG-TR-301,2,66.2,0.1,Wallet,Attended,3.4,
+BKG-30249,"Apr 13, 2025",bengaluru,South,,Standard,Home Consultation,PKG-HC-503,1,125.62,10,Digital Wallet,Attended,,
+BKG-30040,2025-06-18,Delhi,North,MEM-2188,Silver,Personal Styling,PKG-PS-201,3,179.63,0.0,Pay at Venue,Attended,3.2,14
+BKG-30451,2025-12-12,Bangalore,South,MEM-2143,Standard,Wellness & Spa,PKG-WS-101,1,135.79,10%,UPI,Attended,3.2,7
+BKG-31144,2025/02/28,bengaluru,South,,Standard,Tech Repair,PKG-TR-303,1,46.03,0.0,UPI,No-Show,5.0,0
+BKG-30719,2025-12-23,Pune,West,MEM-2152,Gold,fitness studio,PKG-FS-401,2,33.33,0.0,Digital Wallet,attended,5.0,1
+BKG-30074,09/02/2025,MUMBAI,West,MEM-2148,Gold,Personal Styling,PKG-PS-203,2,95.62,0.0,UPI,no-show,5.0,2
+BKG-31117,31/07/2025,Pune,West,MEM-2152,gold,home consultation,PKG-HC-501,3,207.53,0.1,UPI,Attended,4.1,2
+BKG-30455,14/02/2025,Pune,West, MEM-2273 ,gold,Personal Styling,PKG-PS-202,2,314.45,0.0,Debit Card,No-Show,4.6,1
+BKG-30570,"Jun 21, 2025",Pune,West,MEM-2064,SILVER,Personal Styling,PKG-PS-203,2,91.86,0.05,Debit Card,Attended,-1.0,3
+BKG-30882,2025/01/31,Pune,West, MEM-2310 ,Standard,personal styling,PKG-PS-201,1,171.21,99,Digital Wallet,No-Show,4.9,2
+BKG-30066,"Nov 11, 2025",Mumbai,West,MEM-2283,Standard,Personal Styling,PKG-PS-201,1,$182.07,0.0,Debit Card,Attended,5.0,1
+BKG-30076,25/08/2025,Bengaluru,South,MEM-2073,Standard,Fitness Studio,PKG-FS-403,1,,0.15,Pay at Venue,Attended,,1
+BKG-30307,30/06/2025,pune,West, MEM-2249 ,Gold,Home Consultation,PKG-HC-502,2,375.42,0.2,Debit Card,Attended,4.4,0
+BKG-31132,"Dec 07, 2025",Hyderabad,South,MEM-2255,Silver,Fitness Studio,PKG-FS-402,2,111.17,0.0,credit card,attended,4.3,0
+BKG-30205,2025-07-19,delhi,North,MEM-2096,Silver,Tech Repair,PKG-TR-303,two,44.16,0.0,Debit Card,Attended,4.6,0
+BKG-30015,2025-05-16,Delhi,North,,Gold,WELLNESS & SPA,PKG-WS-102,1,261.41,0.1,UPI,ATTENDED,4.1,
+BKG-30073,2025-12-26,Bengaluru,South,MEM-2024,Gold,Fitness Studio,PKG-FS-403,2,58.28,0.1,Credit Card,Attended,4.8,3
+BKG-30299,2025-03-09,Mumbai,West,MEM-2115,Silver,Personal Styling,PKG-PS-203,3,96.61,0.0,Debit Card,Attended,4.6,2 days
+BKG-30305,2025-03-30,Pune,West,MEM-2283,SILVER,Wellness & Spa,PKG-WS-103,three,80.97,15%,Credit Card,Attended,4.5,5
+BKG-31079,2025-02-03,Bangalore,South,MEM-2177,Platinum,Wellness & Spa,PKG-WS-102,0,265.16,0.1,Debit Card,attended,4.5,2 days
+BKG-31183,19/10/2025,Mumbai,West,MEM-2252,Silver,Personal Styling,PKG-PS-203,2,93.69,0.0,Debit Card,ATTENDED,3.5,14
+BKG-30274,12/08/2025,Delhi,North,MEM-2011,Platinum,Fitness Studio,PKG-FS-401,3,35.56,0.05,UPI,attended,4.7,2
+BKG-31091,2025-07-25,Pune,West,MEM-2062,standard,Wellness & Spa,PKG-WS-103,2,$85.42,0.25,UPI,Cancelled,4.8,0
+BKG-30241,23/01/2025,Delhi,North,MEM-2166,Silver,Personal Styling,PKG-PS-203,3,97.24,0.15,Debit Card,Attended,4.9,2
+BKG-30940,2025-12-25,Hyderabad,South,MEM-2339,Gold,Tech Repair,PKG-TR-301,999,62.88,0.0,UPI,ATTENDED,4.6,1
+BKG-30520,"Nov 02, 2025",Bengaluru,South,,Gold,Tech Repair,PKG-TR-302,1,151.56,0.2,PAY AT VENUE,Attended,5.0,3
+BKG-30394,2025-04-12,Delhi,North,MEM-2273, STANDARD,Home Consultation,PKG-HC-502,2,$401.87,10, UPI ,Attended,4.9,0
+BKG-30929,"Jun 10, 2025",Delhi,North,MEM-2007,Standard,Personal Styling,PKG-PS-201,5,174.27,0.2,,ATTENDED,4.3,5
+BKG-30584,2025-10-29,bengaluru,South,MEM-2291,silver,personal styling,PKG-PS-201,3, 181.31 ,0.0,Wallet,Attended,4.5,0
+BKG-30935,"Jul 30, 2025",Bengaluru,South,MEM-2145,Gold,Personal Styling ,PKG-PS-201,1,182.39,-0.1,Pay at Venue,Attended,4.8,1
+BKG-30135,"Jul 24, 2025",Pune,West, MEM-2267 ,SILVER,Fitness Studio,PKG-FS-403,2,60.58,0.0,Debit Card,Attended,4.5,5
+BKG-30932,2025-01-01,Pune,West,MEM-2337,Gold,Tech Repair,PKG-TR-302,1,153.08,0.0,Digital Wallet,cancelled,5.0,2
+BKG-30919,"Sep 03, 2025",Pune,West,MEM-2186,Standard,Personal Styling,PKG-PS-203,4,98.4,0.25,Pay at Venue,Attended,5.0,3
+BKG-30994,2025-10-11,Bengaluru,South,MEM-2270, STANDARD,Home Consultation,PKG-HC-501,1,218.04,0.25,Pay at Venue,Rescheduled,4.8,1
+BKG-30596,23/10/2025,Delhi,North,MEM-2137,Gold,tech repair,PKG-TR-301,2,65.59,0.0,Credit Card,Attended,6.5,2
+BKG-30212,2025-01-25, BANGALORE ,South,MEM-2009,Silver,Personal Styling,PKG-PS-202,2,313.97,0.1,UPI,Attended,4.8,5
+BKG-30693,03/08/2025,Pune,West,MEM-2227,Gold,Personal Styling,PKG-PS-201,1,,,Pay at Venue,No-Show,4.8,
+BKG-30619,2025-03-16,Mumbai,West,MEM-2076,,Wellness & Spa,PKG-WS-102,5,272.91,0.0,UPI,ATTENDED,4.0,10
+BKG-30104,13/04/2025,Delhi,North,,Silver,personal styling,PKG-PS-203,2,98.46,0.0,UPI,Attended,4.7,5
+BKG-30153,"Jun 17, 2025", BANGALORE ,South,MEM-2098,,WELLNESS & SPA,PKG-WS-102,5,259.3,0.0,UPI,No-Show,4.7,0
+BKG-30949,2025/12/16,Hyderabad,South,MEM-2153,Gold,Home consultation,PKG-HC-502,2,382.59,0.15,UPI,ATTENDED,4.6,0
+BKG-30710,2025/09/15,Mumbai,West,MEM-2208,Silver,Home Consultation,PKG-HC-502,two,405.06,0.2,Digital Wallet,attended,4.4,1
+BKG-30553,2025-10-31,Delhi,North, MEM-2143 ,Platinum,Personal Styling,PKG-PS-203,4,,0.1,Digital Wallet,attended,4.5,1
+BKG-30256,"May 14, 2025",Pune,West,MEM-2061,Standard,home consultation,PKG-HC-502,4, 373.25 ,,Credit Card,Rescheduled,5.0,5
+BKG-30827,"Jan 01, 2025",Delhi,North,MEM-2184,Standard,Tech Repair,PKG-TR-302,3,144.6,0.0,UPI,rescheduled,,3
+BKG-30370,2025-03-18,Mumabi,West,MEM-2131,Gold,Fitness Studio,PKG-FS-402,3,104.63,0.3,Digital Wallet,attended,4.4,0
+BKG-30355,"Dec 03, 2025",Pune,West,MEM-2258,Standard,Tech Repair,PKG-TR-303,1,,0.25,Debit Card,Attended,4.3,5 days
+BKG-31199,2025-07-25,Pune,West,MEM-2283,Silver, Tech Repair,PKG-TR-302,999,155.95,0.1,,Attended,4.8,0
+BKG-30832,2025-03-25,MUMBAI,West, MEM-2307 ,Platinum,Fitness Studio,PKG-FS-401,1,36.39,,Debit Card,Attended,5.0,1
+BKG-30703,29/01/2025,Mumbai,West,MEM-2025,Gold,Home Consultation,PKG-HC-502,1,402.68,0.1,Pay at Venue,Attended,5.0,5
+BKG-30530,2025/02/23,bengaluru,South,MEM-2055,Platinum,Tech Repair,PKG-TR-301,1,63.3,0.2,Pay at Venue,Attended,,1
+BKG-30661,"Nov 11, 2025",Mumbai,West,MEM-2339,Silver,Wellness & Spa,PKG-WS-101,2,146.18,0.25,Debit Card,attended,3.0,14
+BKG-30887,2025-02-17,Bengaluru,South,MEM-2127,Standard,Wellness & Spa,PKG-WS-103,1,87.53,99,UPI,Attended,4.4,7
+BKG-30585,2025-04-12,Hyderabad,South,MEM-2070, PLATINUM ,Tech Repair,PKG-TR-302,3,153.23,20%,Pay at Venue,Attended,4.8,3
+BKG-30975,2025-11-11,pune,,MEM-2048,Standard,Fitness Studio ,PKG-FS-402,3,111.07,,Credit Card,Rescheduled,4.6,1
+BKG-31169,2025-04-21,Mumbai,West, MEM-2129 ,,Fitness Studio,PKG-FS-403,1,61.27,0.05,UPI,Attended,2.9,14
+BKG-30218,2025/05/05,bengaluru,South,MEM-2029,Platinum,Fitness Studio,PKG-FS-401,4,,0.0,digital wallet,No-Show,4.2,1
+BKG-30312,22/12/2025,Bengaluru,South,MEM-2299,Silver,Wellness & Spa,PKG-WS-103,6,84.83,0.05,Digital Wallet,No-Show,4.2,2
+BKG-30243,"Feb 16, 2025", BANGALORE ,South,MEM-2056,silver,Home Consultation,PKG-HC-503,1,127.44,0.2,Debit Card,Attended,,1
+BKG-30947,"Sep 27, 2025",Hyderabad,South,MEM-2335,Silver,Home Consultation,PKG-HC-501,4,200.55,0.1,UPI,Attended,3.7,10
+BKG-30966,2025-01-15,Mumabi,West,MEM-2208,Standard,Home Consultation,PKG-HC-502,5,375.92,0.2,UPI,CANCELLED,4.5,2
+BKG-30518,2025-03-14,Pune,West,MEM-2179,Platinum,Tech Repair,PKG-TR-301,1,62.68,0.15,UPI,Attended,,5
+BKG-31112,2025-04-01,Delhi,North,MEM-2198,Platinum,Personal Styling,PKG-PS-203,2,97.14,0.0,DC,Rescheduled,3.6,10
+BKG-30834,2025-01-23,Pune,,,Silver,Wellness & Spa,PKG-WS-101,1,145.87,25%,upi,Attended,4.4,2
+BKG-30692,"Oct 20, 2025",Mumbai,West, MEM-2117 ,Silver, Tech Repair,PKG-TR-301,8, 62.45 ,0.15,Pay at Venue,Attended,4.3,2
+BKG-30170,"Feb 01, 2025",Mumbai,West,MEM-2324,Silver, Wellness & Spa ,PKG-WS-103,1,$88.47,0.0,Digital Wallet,Attended,4.5,3
+BKG-30441,2025-07-01,Hyderabad,South, MEM-2097 ,Silver,Personal Styling,PKG-PS-203,1,92.65,0.15,Wallet,no-show,3.6,5
+BKG-30615,26/05/2025,Mumbai,West,,Gold,Personal Styling,PKG-PS-203,1,98.94,0.1,CC,ATTENDED,4.8,3
+BKG-30380,"Apr 11, 2025",HYDERABAD,South,MEM-2167,gold,Home Consultation,PKG-HC-503,-1,128.47,0.0,pay at venue,Rescheduled,5.0,2
+BKG-30496,30/01/2025,Pune,West,MEM-2182,gold,Home Consultation,PKG-HC-501,1,217.8,0.0,DC,Attended,4.7,1
+BKG-31028,2025-12-23,Bengaluru,South, MEM-2109 ,Gold,Fitness Studio,PKG-FS-403,1,57.8,10,UPI,ATTENDED,4.4,5
+BKG-30005,2025-01-13,Bengaluru,South,MEM-2232,Silver,WELLNESS & SPA,PKG-WS-101,1,$139.00,0.0,Venue,Attended,3.8,7
+BKG-31162,2025-08-13,Mumbai,West,MEM-2015,Gold,WELLNESS & SPA,PKG-WS-101,5,143.32,0.05,upi,Attended,4.6,2
+BKG-31120,"Sep 22, 2025",Bengaluru,South,MEM-2208,Platinum,Tech Repair,PKG-TR-301,2,62.17,,UPI,Attended,,3
+BKG-30117,2025-09-05,Mumbai,West,MEM-2268,Gold,TECH REPAIR,PKG-TR-303,1,45.34,0.1,UPI,No-Show,4.6,0
+BKG-30803,2025-10-25,Mumbai,West,MEM-2292,Standard,Personal Styling,PKG-PS-201,2,174.87,0.05,UPI,Attended,4.6,3
+BKG-30339,"Aug 28, 2025",delhi,North,MEM-2198,Silver,Wellness & Spa,PKG-WS-103,2,-81.87,0.0,Debit Card,Attended,5.0,2
+BKG-30601,2025-08-19,Bengaluru,South,MEM-2295,Silver,Tech Repair,PKG-TR-302,1,144.96,-0.1,DC,Attended,4.3,3
+BKG-31114,15/01/2025,Bengaluru,South,MEM-2123,Standard,Wellness & Spa,PKG-WS-101,3,146.98,0.15,Credit Card,Attended,4.3,
+BKG-30306,2025-01-30,delhi,North,MEM-2124,Gold,Wellness & Spa,PKG-WS-103,1,82.95,0.0,UPI,attended,4.6,0
+BKG-30412,2025-09-27,Bengaluru,South,MEM-2313,Silver,Fitness Studio,PKG-FS-401,2,34.62,0.1,UPI,Attended,4.3,3
+BKG-30981,07/06/2025,Pune,West,MEM-2348,Platinum,Personal Styling,PKG-PS-203,4,96.29,0.1,UPI,No-Show,4.5,2
+BKG-30488,2025-08-29,Bengaluru,South,MEM-2338,Silver,Wellness & Spa,PKG-WS-101,2, 146.71 ,0.0,Credit Card,Attended,4.2,2
+BKG-30288,2025-09-12,Delhi,North,MEM-2265,Platinum,Tech Repair,PKG-TR-301,4,64.14,0.1,UPI,Attended,3.2,14
+BKG-30886,2025/03/15,Mumbai,West,MEM-2134,Standard,fitness studio,PKG-FS-401,1,33.27,0.05,Debit Card,attended,3.0,14
+BKG-30543,2025-09-27,Mumbai,West,MEM-2016,Silver,tech repair,PKG-TR-303,1,46.32,0.1,Debit Card,Attended,4.6,2
+BKG-30822,2025-08-04,Pune,West,MEM-2093,Silver,Fitness Studio ,PKG-FS-402,3,110.52,0.05,UPI,Attended,4.4,3
+BKG-31057,04/02/2025,Hyderabad,South,MEM-2086,,Tech Repair,PKG-TR-301,2,62.34,0.15,,attended,4.2,0
+BKG-31143,2025-13-45,Pune,West,MEM-2202,Gold,home consultation,PKG-HC-502,2,,0.15,Pay at Venue,Attended,7.5,3
+BKG-31170,2025-01-16,Delhi,North,MEM-2167,Gold ,Fitness Studio,PKG-FS-402,-1,114.19,0.0,CREDIT CARD,Attended,3.2,14
+BKG-31109,"Jun 03, 2025",Bengaluru,South,MEM-2095,Silver,Home Consultation,PKG-HC-501,1,206.41,, UPI ,Attended,6.5,3
+BKG-30691,2025/07/20,Bengaluru,South,MEM-2286,gold,Fitness Studio,PKG-FS-402,3,114.15,,UPI,Attended,4.9,0
+BKG-30293,30/03/2025,New Delhi,North,MEM-2251, STANDARD,Wellness & Spa,PKG-WS-102,3,251.91,0.05,UPI,Attended,,5
+BKG-30261,2025-03-22,Bangalore,South,MEM-2305, STANDARD,TECH REPAIR,PKG-TR-303,1,45.56,99,Digital Wallet,Rescheduled,4.1,
+BKG-31180,2025/02/15,Delhi,North,MEM-2109,Silver,Home consultation,PKG-HC-503,1,126.02,0.25,PAY AT VENUE,Attended,4.2,7
+BKG-30466,2025-12-21,Mumbai,West,MEM-2214,Gold,Tech Repair,PKG-TR-301,4,62.46,0.15,UPI,No-Show,4.4,-2
+BKG-30454,13/02/2025,Bangalore,South,MEM-2235,Standard,Personal Styling ,PKG-PS-202,1,328.19,0.1,Debit Card,Attended,4.7,
+BKG-30141,"Jan 02, 2025",Mumbai,West, MEM-2034 ,Standard,Tech Repair,PKG-TR-301,2,63.22,0.1,Pay at Venue,No-Show,5.0,1
+BKG-30939,2025-10-31,Pune,West,,Gold, Wellness & Spa ,PKG-WS-103,1, 81.71 ,0.0,Debit Card,Attended,4.6,1
+BKG-30536,2025-05-18,Delhi,North, MEM-2234 ,SILVER,Wellness & Spa,PKG-WS-103,2,83.82,0.25,Debit Card,Attended,5.0,0
+BKG-30042,"Jan 11, 2025", mumbai ,West,MEM-2212,platinum,Wellness & Spa,PKG-WS-101,1,142.4,,UPI,Attended,3.8,
+BKG-30090,2025-01-26,Delhi,North,,Standard,Fitness Studio,PKG-FS-402,1,105.77,0.0,,CANCELLED,3.9,7
+BKG-30651,,Mumbai,West,MEM-2031,Gold,Home Consultation,PKG-HC-503,3,$121.03,0.05,Debit Card,Cancelled,,2
+BKG-30785,2025-06-04,Hyderabad,South, MEM-2021 ,silver,Personal Styling,PKG-PS-203,2,-97.87,0.1,Credit Card,attended,,7
+BKG-31104,2025-11-23,Bengaluru,South, MEM-2149 ,Platinum,Fitness Studio ,PKG-FS-401,2,36.55,0.0,Credit Card,Attended,-1.0,2
+BKG-30666,"Sep 17, 2025",Bengaluru,South,MEM-2334,Platinum,Fitness Studio,PKG-FS-402,4,113.39,0.0,Digital Wallet,Attended,5.0,3
+BKG-30985,2025-11-26,Mumbai,West,,Gold,Personal Styling,PKG-PS-203,1,92.38,0.0,UPI,Attended,,5
+BKG-31198,2025-10-02,Mumbai,West,MEM-2245, PLATINUM ,Personal Styling,PKG-PS-202,2,331.16,0.0,Venue,Attended,4.6,2
+BKG-30630,2025-05-03,Mumbai,West,MEM-2296,Gold,tech repair,PKG-TR-301,3,$65.32,0.2,UPI,No-Show,4.2,7
+BKG-30791,2025-07-27,Bengaluru,South,MEM-2245,Platinum,Tech Repair,PKG-TR-303,3,44.61,0.1,UPI,Cancelled,4.5,3
+BKG-31149,"Feb 19, 2025",Mumbai,West,MEM-2053,Gold,Home Consultation,PKG-HC-502,2,$380.52,0.05,Credit Card,Attended,4.2,3
+BKG-31074,2025-09-03,Hyderabad,South,MEM-2279,Gold,Fitness Studio,PKG-FS-403,1,61.1,0.0,,No-Show,5.0,
+BKG-30347,17/12/2025,Bengaluru,South,MEM-2280,Silver,Home Consultation,PKG-HC-502,1,$406.90,0.0,UPI,ATTENDED,4.0,0
+BKG-31151,21/07/2025,pune,West,,Gold,Wellness & Spa,PKG-WS-102,-1,266.73,0.2,CREDIT CARD,Attended,3.8,2
+BKG-30910,"Jul 19, 2025", PUNE ,West,MEM-2123,Silver,Wellness & Spa,PKG-WS-103,1,83.19,,Digital Wallet,Attended,,2
+BKG-30060,"Nov 28, 2025",Pune,West,MEM-2326,Gold,Home Consultation,PKG-HC-503,2,130.31,0.25,Debit Card,rescheduled,4.0,7
+BKG-30590,2025-08-16,Bengaluru,South,MEM-2120,gold,Personal Styling,PKG-PS-203,2,94.39,0.1,Debit Card,Attended,4.3,2
+BKG-30025,13/04/2025,Mumbai,West,MEM-2102, PLATINUM ,Personal Styling,PKG-PS-203,4,,0.25,Debit Card,Attended,5.0,0
+BKG-30285,,Hyderabad,South,MEM-2217,Gold,Tech Repair,PKG-TR-301,1,65.0,0.15,Credit Card,Attended,4.5,3
+BKG-30009,2025-02-13,Mumbai,West, MEM-2268 ,Platinum,Personal Styling,PKG-PS-201,1,179.83,0.1,,Attended,3.8,5
+BKG-30018,10/09/2025,Delhi,North,MEM-2158,SILVER,Personal Styling,PKG-PS-203,1,96.97,0.05,Debit Card,ATTENDED,,14 days
+BKG-30866,"Aug 22, 2025",Delhi,North,,Platinum,Home Consultation,PKG-HC-501,1,212.15,0.15,,attended,3.6,10
+BKG-31195,2025-09-29,Mumabi,West, MEM-2067 ,Gold ,Wellness & Spa,PKG-WS-103,3,89.07,0.05,upi,Attended,4.6,0
+BKG-31085,2025/08/07,Bengaluru,South,MEM-2043,Gold,Wellness & Spa,PKG-WS-101,2,141.8,0.0,UPI,attended,3.6,5
+BKG-31172,2025-05-08,Hyderabad,South,MEM-2152,Silver,Personal Styling,PKG-PS-201,1,179.81,0.05,Debit Card,Attended,5.0,2
+BKG-30942,"Jan 05, 2025",Bengaluru,South,MEM-2231,Silver,Personal Styling,PKG-PS-202,3,313.78,0.05,UPI,Rescheduled,4.9,-2
+BKG-30745,"Feb 28, 2025",Pune,West,MEM-2032,silver,Fitness studio,PKG-FS-403,3, 57.62 ,0.1, UPI ,Cancelled,4.0,5
+BKG-30202,,Mumbai,West, MEM-2202 ,Standard,Wellness & Spa,PKG-WS-102,-2,-270.88,0.15,Digital Wallet,Attended,4.2,0
+BKG-30754,"Dec 10, 2025",Hyderabad,South,MEM-2124,Silver,personal styling,PKG-PS-201,2,180.67,0.25,Credit Card,attended,3.9,7
+BKG-30287,15/04/2025,New Delhi,North,MEM-2223, STANDARD,Personal Styling,PKG-PS-202,2,325.04,0.0,Credit Card,Attended,4.5,0
+BKG-30486,05/03/2025, mumbai ,West,MEM-2081,Platinum,fitness studio,PKG-FS-401,1,34.4,0.2,Pay at Venue,Attended,4.8,1
+BKG-30890,2025-07-11,Hyderabad,South,MEM-2146,Gold ,Home Consultation,PKG-HC-501,2,218.97,0.25,PAY AT VENUE,Attended,4.9,1
+BKG-30444,2025-12-20,Mumbai,West,MEM-2061,Silver,personal styling,PKG-PS-201,1,177.18,,CREDIT CARD,Rescheduled,4.7,0
+BKG-30969,2025/03/22,Mumbai,West,MEM-2087,Gold,Home Consultation,PKG-HC-501,1,210.9,0.05,UPI,Attended,5.0,0
+BKG-30091,11/07/2025,Mumbai,West,MEM-2266,silver,Fitness Studio,PKG-FS-403,1,,0.05,Pay at Venue,Attended,4.5,0
+BKG-30899,17/12/2025,Bengaluru,,,Platinum,Fitness Studio ,PKG-FS-402,1,107.58,0.3,Pay at Venue,Attended,4.4,0
+BKG-30660,29/08/2025,Bengaluru,South,,,Home Consultation,PKG-HC-503,2,120.28,0.05,Debit Card,attended,3.7,7
+BKG-30499,"Mar 16, 2025",Bengaluru,South,MEM-2208,Standard,Personal Styling,PKG-PS-203,2,96.22,,Credit Card,rescheduled,4.0,3
+BKG-31167,2025-12-07,Pune,West,MEM-2316,SILVER,Personal Styling,PKG-PS-203,2,92.31,0.1,credit card,Attended,4.6,3 days
+BKG-30039,"Oct 26, 2025",Pune,West,MEM-2255,Silver,Tech Repair,PKG-TR-301,5,67.88,0.25,Credit Card,Attended,3.9,5
+BKG-30197,2025-07-08,bengaluru,South,MEM-2105,Silver,Personal Styling,PKG-PS-201,1,174.22,0.0,UPI,Attended,4.8,2
+BKG-30288,2025-09-12,Delhi,North,MEM-2265,Platinum,Tech Repair,PKG-TR-301,4,64.14,0.1,UPI,Attended,3.2,14
+BKG-30234,2025-05-28,Delhi,North,MEM-2103,Gold,Home Consultation,PKG-HC-502,1, 404.90 ,0.0,UPI,ATTENDED,3.4,7
+BKG-30059,"Dec 29, 2025",pune,West,,Silver,Home Consultation,PKG-HC-502,2,405.89,,UPI,Attended,4.9,0
+BKG-30084,2025-06-05,delhi,North,MEM-2089,Gold ,Personal Styling,PKG-PS-201,1,171.26,0.1,upi,attended,4.8,2
+BKG-30001,2025-06-01,Hyderabad,South,MEM-2198, PLATINUM ,Tech Repair,PKG-TR-302,2,143.8,0.2,Debit Card,attended,3.8,2
+BKG-31035,25/02/2025,Mumbai,West,MEM-2015,Gold,Wellness & Spa,PKG-WS-102,3,265.46,0.0,,No-Show,4.4,1
+BKG-30606,25/06/2025,Mumbai,West, MEM-2288 ,Platinum,Fitness studio,PKG-FS-402,2,114.95,99,UPI,Attended,4.4,3
+BKG-30374,2025-01-08, hyderabad ,,,Silver,Tech Repair,PKG-TR-301,1,62.14,,upi,attended,4.2,1
+BKG-30783,2025-11-13,Hyderabad,South,MEM-2284,Gold,Tech Repair,PKG-TR-302,1,152.47,0.1,Credit Card,NO-SHOW,3.7,0
+BKG-30262,2025-03-16,Mumbai,West,MEM-2309,Silver,Wellness & Spa,PKG-WS-101,2,142.84,0.2,Pay at Venue,attended,2.4,14
+BKG-30706,2025/09/26,Mumbai,West, MEM-2266 , STANDARD,Home Consultation,PKG-HC-502,2,382.87,0.05,Credit Card,Attended,,2
+BKG-30147,"Nov 06, 2025",Pune,West,MEM-2027,Gold,PERSONAL STYLING,PKG-PS-203,5,96.21,0.0,UPI,Attended,4.9,0
+BKG-30006,21/12/2025,Pune,West,MEM-2122,standard,Fitness Studio,PKG-FS-402,1,111.07,0.05,UPI,Attended,4.0,5
+BKG-30493,2025-01-29,Delhi,North,,Gold,Personal Styling,PKG-PS-203,1,96.17,99,Credit Card,Attended,4.5,2
+BKG-30617,"Mar 21, 2025",Bengaluru,South,MEM-2250,Silver,Tech Repair,PKG-TR-301,2,64.7,0.1,Debit Card,Attended,4.1,3
+BKG-31029,2025-08-01,Pune,West,MEM-2281, STANDARD, Wellness & Spa ,PKG-WS-101,1,141.98,5%,UPI,Attended,4.9,3
+BKG-30397,31/10/2025,Mumbai,West,MEM-2335,Gold,Fitness Studio,PKG-FS-401,1,34.07,0.2,Pay at Venue,Attended,4.5,3
+BKG-30576,09/01/2025,Hyderabad,South,MEM-2347,,home consultation,PKG-HC-503,2,125.45,0.05,DC,Attended,4.7,0
+BKG-30715,2025-11-16, mumbai ,West,MEM-2173,Standard,tech repair,PKG-TR-301,2,64.55,-0.1,UPI,Attended,4.4,1
+BKG-30938,2025/05/09,Mumbai,West, MEM-2332 ,Standard,Wellness & Spa,PKG-WS-101,1,137.98,0.05,Debit Card,Attended,4.7,0
+BKG-30652,2025-12-11,Bengaluru,South,MEM-2143,Silver,Home Consultation,PKG-HC-501,1,201.16,0.15,UPI,Attended,4.1,1
+BKG-31146,20/07/2025,Mumbai,West,MEM-2087,Platinum,Home consultation,PKG-HC-501,2,219.75,0.15,Digital Wallet,attended,5.0,0
+BKG-30286,"Dec 02, 2025",hyd,South,MEM-2288,Silver,Tech Repair,PKG-TR-301,1,62.67,0.0,UPI,Attended,,7
+BKG-30016,2025-08-10, mumbai ,West,,Silver,Home Consultation,PKG-HC-503,2,122.02,0.1,UPI,ATTENDED,4.5,3
+BKG-30335,28/11/2025,Mumbai,West,MEM-2255,gold,Fitness Studio,PKG-FS-402,2,107.11,0.0,Digital Wallet,No-Show,4.4,0
+BKG-30352,,Bengaluru,South,MEM-2174,,Wellness & Spa,PKG-WS-103,1,82.1,0.1,debit card,Attended,4.2,0
+BKG-30004,2025-04-27,Delhi,North,MEM-2029,Standard, Tech Repair,PKG-TR-301,4,64.37,0.1,Credit Card,Rescheduled,4.9,1
+BKG-30633,2025-04-22,Bengaluru,South,MEM-2209,gold,Personal Styling,PKG-PS-203,5,94.01,0.1,UPI,attended,4.6,2
+BKG-30145,2025-02-23,Pune,,MEM-2042, PLATINUM ,Wellness & Spa,PKG-WS-103,2,85.82,0.05,Debit Card,Attended,4.8,0
+BKG-30056,2025-06-29,Delhi,North,MEM-2191,,Personal Styling,PKG-PS-202,1,$322.84,0.0,CC,No-Show,4.9,1
+BKG-30760,2025-09-22,Hyderabad,South, MEM-2288 ,standard,Fitness Studio,PKG-FS-401,1,35.64,0.15,,ATTENDED,4.6,5
+BKG-30554,"Jul 25, 2025", mumbai ,West,MEM-2192,Gold ,Home consultation,PKG-HC-501,2,212.69,0.05,Digital Wallet,Attended,4.4,5
+BKG-30382,21/03/2025,Mumbai,,MEM-2004,Standard,Tech Repair,PKG-TR-303,1,$45.16,0.3,Credit Card,attended,4.4,
+BKG-30597,2025-05-24,Bengaluru,,MEM-2348,standard,Tech Repair,PKG-TR-302,1,156.35,0.15,DC,cancelled,3.7,
+BKG-30991,2025-07-20,Delhi,North,MEM-2177,Silver,Personal Styling,PKG-PS-201,2,171.92,0.15,Digital Wallet,Attended,4.4,0
+BKG-30311,2025-09-13,Mumbai,West, MEM-2273 ,Gold,Personal Styling,PKG-PS-201,3,187.23,0.15,CREDIT CARD,ATTENDED,4.3,10
+BKG-30863,2025-03-14,bengaluru,South,MEM-2107,Platinum,Personal Styling,PKG-PS-201,1,184.21,0.1,UPI,Attended,4.8,0
+BKG-30083,16/04/2025,delhi,North,MEM-2136,Silver, Tech Repair,PKG-TR-303,2,43.6,0.2,UPI,No-Show,4.1,3
+BKG-30813,01/05/2025,Hyderabad,South,MEM-2304,Silver,Home Consultation,PKG-HC-503,1,123.72,0.0,Digital Wallet,Attended,4.2,2
+BKG-30646,2025-03-18,HYDERABAD,,MEM-2268,Gold,Personal Styling,PKG-PS-202,1,310.7,0.2,UPI,Attended,4.2,1
+BKG-30564,2025-03-10,Delhi,North,MEM-2176,Platinum,Tech Repair,PKG-TR-302,2,157.31,, UPI ,rescheduled,4.4,3
+BKG-30794,2025-07-03,Mumbai,West,MEM-2011,Standard,Personal Styling,PKG-PS-202,2,321.43,0.0,UPI,Attended,4.3,0
+BKG-30658,2025-01-18, PUNE ,West,MEM-2302,Gold,Fitness Studio,PKG-FS-401,2,36.47,0.05, UPI ,Attended,4.5,5
+BKG-30171,"Jun 17, 2025",Hyderabad,,MEM-2300,Silver,Fitness Studio,PKG-FS-402,1,109.81,99,Credit Card,Attended,4.2,3
+BKG-30320,2025-12-31, PUNE ,West,, STANDARD,home consultation,PKG-HC-502,1,387.39,,Debit Card,Attended,3.9,5
+BKG-30281,2025-06-25,Bangalore,South,MEM-2119,Gold,Tech Repair,PKG-TR-303,1,45.46,0.0,Digital Wallet,Cancelled,5.0,1
+BKG-30138,2025-03-04,Pune,West,MEM-2038,Silver,Tech Repair,PKG-TR-303,1,43.07,0.1,UPI,Attended,3.7,1
+BKG-30440,2025-02-09,Hyderabad,South, MEM-2084 ,Standard, Tech Repair,PKG-TR-303,three,43.73,0.2,Debit Card,attended,4.2,2
+BKG-30559,,Delhi,North, MEM-2140 ,Gold,Tech Repair,PKG-TR-301,3, 64.67 ,0.2,UPI,ATTENDED,4.0,
+BKG-30146,"Jun 29, 2025",Bengaluru,South,MEM-2262,silver,tech repair,PKG-TR-301,1,67.72,10%,Credit Card,Attended,4.5,2
+BKG-30819,2025-01-08,Mumbai,West,,silver,Home Consultation,PKG-HC-503,1, 125.10 ,0.0,Pay at Venue,attended,3.2,14
+BKG-30242,,Delhi,North,MEM-2012,Standard,Wellness & Spa,PKG-WS-101,1,144.23,0.05,credit card,Attended,5.0,1
+BKG-30725,2025-12-25,Bangalore,South, MEM-2173 ,Silver,Home Consultation,PKG-HC-502,1,400.25,0.05,UPI,Attended,5.0,2
+BKG-30359,2025-12-21,Bengaluru,South,MEM-2130,Silver,Fitness Studio,PKG-FS-401,1,35.95,5%,Credit Card,ATTENDED,4.4,2
+BKG-30861,2025-02-10,Pune,West,MEM-2315,gold,Fitness Studio,PKG-FS-401,4,$33.81,0.1,Credit Card,Attended,3.8,
+BKG-30230,2025/02/21,Delhi,,MEM-2117,Silver,Fitness Studio,PKG-FS-402,2,105.19,,,Cancelled,3.6,10
+BKG-30276,29/03/2025, BANGALORE ,South,MEM-2221,Platinum,Fitness studio,PKG-FS-402,1, 108.46 ,0.0,Credit Card,Cancelled,4.5,2
+BKG-30836,2025/07/02,Bengaluru,South,MEM-2219,Gold,Fitness Studio,PKG-FS-403,3,57.89,0.1,Debit Card,ATTENDED,5.0,
+BKG-30160,"Nov 23, 2025",Delhi,North,MEM-2312,Gold,home consultation,PKG-HC-502,2,372.94,0.0,Credit Card,Attended,3.8,10
+BKG-30458,2025/07/11,Hyderabad,South,,Platinum,WELLNESS & SPA,PKG-WS-101,1,143.65,0.0,Digital Wallet,Attended,4.6,3
+BKG-30011,"Jul 10, 2025",Bangalore,South,MEM-2321,Platinum,Home Consultation,PKG-HC-501,2,$215.11,0.25,Credit Card,Attended,3.6,2
+BKG-30501,2025-05-05,Mumbai,West,MEM-2222,Standard,home consultation,PKG-HC-503,2,128.18,0.0,UPI,ATTENDED,4.2,
+BKG-30244,2025-03-13,Delhi,North,MEM-2310,Silver,Wellness & Spa,PKG-WS-101,three,145.79,0.0,UPI,attended,4.8,1
+BKG-30766,2025-05-16,Mumabi,West,MEM-2217,Gold,fitness studio,PKG-FS-402,1,114.24,0.0,Credit Card,Attended,2.9,14
+BKG-31158,2025-01-23,Bengaluru,South, MEM-2237 ,Gold,Wellness & Spa,PKG-WS-101,1,-146.47,0.1,Debit Card,Attended,3.8,14
+BKG-30348,2025-06-14,Hyderabad,South,MEM-2300,Platinum,Personal Styling,PKG-PS-201,2,181.2,0.05,Wallet,Attended,4.8,2
+BKG-30070,"Aug 16, 2025", PUNE ,West,MEM-2132,Gold,Fitness Studio,PKG-FS-402,2,105.42,0.0,UPI,Attended,4.3,2
+BKG-30102,13/03/2025,Hyderabad,South,MEM-2140,Silver,Tech Repair,PKG-TR-303,5,43.37,0.0,UPI,attended,,2
+BKG-31036,2025-11-17,Mumbai,West,MEM-2338,,Personal Styling,PKG-PS-201,2,173.73,0.0,UPI,Attended,4.3,5
+BKG-30600,2025-03-05,Delhi,North,MEM-2121,Standard,Home Consultation,PKG-HC-503,1,130.19,0.0,Venue,Attended,,2 days
+BKG-30298,"Oct 17, 2025",Mumabi,,MEM-2237,,Wellness & Spa,PKG-WS-103,2,83.26,0.0,Pay at Venue,rescheduled,4.5,
+BKG-30310,10/12/2025, BANGALORE ,South, MEM-2234 ,Silver,Home Consultation,PKG-HC-501,1,220.13,0.05,Debit Card,Attended,4.1,3
+BKG-30224,"Apr 22, 2025",Bengaluru,South,MEM-2303,Gold,Tech Repair,PKG-TR-302,2,154.5,0.25,UPI,No-Show,4.3,2
+BKG-31073,2025/09/18,Delhi,North,MEM-2178,Silver,Tech Repair,PKG-TR-302,2,142.85,0.0,Credit Card,No-Show,4.2,3
+BKG-30134,2025-07-18,Hyderabad,South,MEM-2091,Standard,wellness & spa,PKG-WS-103,1,88.57,0.1,Pay at Venue,Attended,4.5,2
+BKG-30582,"Dec 13, 2025",Bengaluru,South,MEM-2293,Silver,Wellness & Spa,PKG-WS-103,1,88.47,0.2,Credit Card,No-Show,3.9,5
+BKG-30508,2025-06-29,Pune,West,MEM-2006,Platinum,PERSONAL STYLING,PKG-PS-202,5,311.77,0.1, UPI ,Attended,4.9,3
+BKG-30485,2025/03/12,Delhi,North, MEM-2076 ,Gold,Home Consultation,PKG-HC-503,1,128.05,0.0,Debit Card,CANCELLED,0.0,10
+BKG-30954,2025-03-02,Delhi,North,MEM-2144,Gold,Wellness & Spa,PKG-WS-102,1,270.86,0.15,Credit Card,ATTENDED,4.7,2
+BKG-30030,,Delhi,North,MEM-2066,Platinum,Tech Repair,PKG-TR-303,2,44.9,,CC,Attended,4.6,0
+BKG-31051,,bengaluru,South,MEM-2258,Gold,Home Consultation,PKG-HC-502,8,395.44,-0.1,Pay at Venue,Attended,3.9,3
+BKG-30233,17/05/2025, mumbai ,,MEM-2016,gold,Wellness & Spa,PKG-WS-102,1,259.52,0.1,Pay at Venue,Cancelled,5.0,3
+BKG-30515,2025-10-26,Mumabi,West,,Silver, Wellness & Spa ,PKG-WS-103,1,85.0,0.15,,Attended,3.8,5
+BKG-30677,2025/03/22,Mumbai,West,MEM-2048,Gold, Wellness & Spa ,PKG-WS-103,1,86.84,20,CC,Attended,4.2,0
+BKG-30175,"Aug 27, 2025",Mumbai,West, MEM-2331 ,Gold,Home Consultation,PKG-HC-501,4,210.09,5%,UPI,Rescheduled,4.6,-2
+BKG-30097,2025/06/07,Bengaluru,South, MEM-2310 ,Silver,Personal Styling,PKG-PS-203,3,$93.39,0.15,UPI,Attended,4.8,3
+BKG-30434,2025-05-25,MUMBAI,West,MEM-2080,Gold,Home Consultation,PKG-HC-502,3,382.66,0.0,UPI,attended,,0
+BKG-30726,2025-02-27, PUNE ,West,MEM-2028,Silver,Wellness & Spa,PKG-WS-101,4,,0.0,Credit Card,ATTENDED,4.6,1
+BKG-30746,2025-12-26,Bengaluru,South,MEM-2286,Standard,Personal Styling ,PKG-PS-203,2,95.16,0.1,UPI,Attended,3.8,7
+BKG-30605,"Jul 25, 2025",Mumbai,,MEM-2078,Silver,Tech Repair,PKG-TR-301,1,$65.45,0.05,Credit Card,ATTENDED,4.8,0
+BKG-30787,2025-04-23,Mumbai,West,MEM-2220,Silver,Home Consultation,PKG-HC-501,2,$219.98,99,UPI,Attended,5.0,0
+BKG-30225,"Aug 13, 2025",Pune,West, MEM-2139 ,Gold,Home Consultation,PKG-HC-501,1,202.51,0.2,UPI,Attended,4.0,1
+BKG-31193,20/01/2025,Hyderabad,South,MEM-2178,gold,Wellness & Spa,PKG-WS-102,3,254.96,0.1,UPI,ATTENDED,4.3,2
+BKG-30628,2025-04-08, BANGALORE ,, MEM-2111 ,Silver,Home Consultation,PKG-HC-502,2,388.14,0.0,Credit Card,Attended,4.3,1
+BKG-30642,"Apr 14, 2025",Hyderabad,South,MEM-2239,Standard,Fitness Studio ,PKG-FS-401,4,$36.63,0.0,Pay at Venue,ATTENDED,,2
+BKG-30436,18/02/2025,HYDERABAD,South,MEM-2068,Platinum,Fitness Studio,PKG-FS-403,0,$59.93,0.0,UPI,Attended,,
+BKG-30980,"Dec 10, 2025",bengaluru,South,MEM-2312,Gold,Fitness Studio,PKG-FS-401,1,35.23,0.0,UPI,attended,4.8,3
+BKG-30742,2025-11-19,Mumbai,West,MEM-2148,,Home Consultation,PKG-HC-503,5,125.06,0.15,UPI,Attended,3.6,7
+BKG-30676,2025-07-14,New Delhi,North,MEM-2295,Silver,home consultation,PKG-HC-503,1,128.47,0.1,UPI,No-Show,4.8,2
+BKG-30901,2025/09/25,Bengaluru,South, MEM-2193 ,Gold ,Personal Styling,PKG-PS-201,4,177.73,0.0,Pay at Venue,Rescheduled,4.3,1
+BKG-30965,29/10/2025,Mumbai,,MEM-2258,Gold ,Wellness & Spa,PKG-WS-101,6,136.02,,Digital Wallet,attended,4.0,1
+BKG-30108,2025-07-25,New Delhi,North,MEM-2003,Gold,Home Consultation,PKG-HC-503,3,131.13,0.1,Digital Wallet,Attended,4.6,0
+BKG-30681,2025-09-17,NEW DELHI,North,MEM-2148,Gold,Home Consultation,PKG-HC-501,2,205.77,0.0,Pay at Venue,Rescheduled,4.1,10
+BKG-31064,06/04/2025,Bangalore,South,MEM-2185, STANDARD,Fitness Studio,PKG-FS-403,1,62.35,0.1,UPI,Attended,3.9,3
+BKG-30971,19/09/2025,Pune,West,MEM-2254,Gold,Fitness Studio,PKG-FS-401,3,34.35,15%,Credit Card,No-Show,4.2,2
+BKG-30964,,bengaluru,South,MEM-2021,platinum,Fitness Studio,PKG-FS-402,3,104.98,10,Digital Wallet,no-show,4.1,3
+BKG-31075,2025-09-04,Delhi,North,MEM-2308, STANDARD,Home Consultation,PKG-HC-501,1,218.15,0.0,Pay at Venue,attended,3.8,2
+BKG-30377,20/09/2025,Bengaluru,South,MEM-2298,Standard,WELLNESS & SPA,PKG-WS-102,5,258.49,0.2,Pay at Venue,Attended,4.8,5 days
+BKG-31097,INVALID_DATE,Hyderabad,South,MEM-2278,Standard,wellness & spa,PKG-WS-103,1,81.65,0.2,PAY AT VENUE,attended,4.0,5
+BKG-30333,2025-11-27,Delhi,,MEM-2142,Gold,Fitness Studio,PKG-FS-403,3,61.76,0.2,Credit Card,Attended,3.5,2
+BKG-30708,2025-09-28,New Delhi,North,MEM-2143,Gold,Tech Repair,PKG-TR-302,4,143.47,,,Attended,,1
+BKG-31018,20/06/2025,Pune,West,MEM-2273,silver,Fitness Studio,PKG-FS-401,4,35.84,99,,Attended,4.7,1
+BKG-31150,"Dec 20, 2025",HYDERABAD,South,MEM-2042,Gold,Personal Styling,PKG-PS-203,2,91.02,0.1,Digital Wallet,Attended,4.7,0
+BKG-30405,14/12/2025,Delhi,North,MEM-2120,Silver,Home Consultation,PKG-HC-503,8,122.3,0.2,CC,Attended,3.7,3
+BKG-30384,2025-03-27,Delhi,North,MEM-2330,Platinum,Tech Repair,PKG-TR-301,two,-67.54,0.25,Credit Card,Attended,4.2,7 days
+BKG-30509,"Apr 30, 2025",Delhi,North,MEM-2271,Silver,Home Consultation,PKG-HC-503,1,$119.15,,Credit Card,Attended,4.8,1
+BKG-30568,2025-04-17, BANGALORE ,South, MEM-2308 ,Platinum,Home Consultation,PKG-HC-503,2,119.87,0.0,Digital Wallet,Attended,4.5,2
+BKG-30385,"Oct 20, 2025",Pune,West,MEM-2082,Standard,Home Consultation,PKG-HC-502,2,399.92,20, UPI ,Attended,,7
+BKG-31127,2025-08-30,Mumbai,West, MEM-2253 ,Silver,Fitness Studio,PKG-FS-401,8,34.57,0.0,Digital Wallet,Attended,4.6,2
+BKG-30506,"Oct 05, 2025",Mumbai,West,MEM-2084,Silver,Fitness Studio,PKG-FS-401,2,34.36,0.2,Credit Card,No-Show,3.9,7
+BKG-30618,2025-08-21,Mumbai,,MEM-2175,Gold,TECH REPAIR,PKG-TR-301,3,63.56,0.15,UPI,Attended,,
+BKG-30756,2025-11-12,Mumbai,West,MEM-2342,Silver,Wellness & Spa,PKG-WS-102,1,271.99,0.1,Debit Card,Attended,5.0,1
+BKG-30279,2025-08-06,Bengaluru,South,MEM-2148,Platinum,home consultation,PKG-HC-503,1,128.68,0.2,CC,No-Show,4.8,3
+BKG-30544,"Jun 12, 2025",Delhi,North,MEM-2203,silver,Wellness & Spa,PKG-WS-101,3,136.9,0.2,UPI,Attended,4.5,2
+BKG-31166,INVALID_DATE,Bengaluru,South,MEM-2089,Gold,Home Consultation,PKG-HC-503,1,131.08,0.1,UPI,Attended,4.2,5
+BKG-30647,2025-02-12,Bengaluru,South,MEM-2118,Platinum,Tech Repair,PKG-TR-303,2,44.96,0.05,CC,attended,4.6,2
+BKG-31108,2025-11-06,Mumabi,West,MEM-2191,Gold ,Wellness & Spa,PKG-WS-101,4,139.12,5,Credit Card,attended,3.5,1
+BKG-30629,11/11/2025, PUNE ,West, MEM-2252 ,Gold,Tech Repair,PKG-TR-303,1,$43.16,0.2,Venue,attended,4.8,5
+BKG-30075,02/02/2025,Hyderabad,South,MEM-2104,Silver,Wellness & Spa,PKG-WS-103,2,83.45,,UPI,Attended,3.0,
+BKG-31189,"Dec 15, 2025",pune,West,MEM-2274,Silver,Home Consultation,PKG-HC-502,1,370.74,0.1,UPI,Attended,4.1,10
+BKG-30639,01/04/2025,Bengaluru,South,MEM-2319,gold,Tech Repair,PKG-TR-302,1,146.15,0.0,Pay at Venue,Attended,4.6,3
+BKG-30789,23/01/2025,Mumbai,West,MEM-2306,Standard,Tech Repair,PKG-TR-302,2,145.85,0.05,UPI,Attended,5.0,1
+BKG-30363,2025-05-26,Hyderabad,South,MEM-2305,Silver,Wellness & Spa,PKG-WS-101,1,142.53,0.05,Digital Wallet,attended,4.4,1
+BKG-30621,2025-01-02,Pune,West,MEM-2149,Silver,Personal Styling,PKG-PS-201,4,188.39,0.0,Credit Card,Attended,5.0,0
+BKG-30955,"May 19, 2025",Bengaluru,South,MEM-2064,Silver,Personal Styling,PKG-PS-202,1,319.6,0.0,debit card,Attended,4.0,0
+BKG-30769,2025-12-09,Delhi,North,MEM-2267,Gold,Home Consultation,PKG-HC-503,2,120.32,0.05,Debit Card,attended,4.5,1
+BKG-31005,2025-03-17,Mumbai,West,MEM-2186,Platinum,Home Consultation,PKG-HC-502,1,398.49,0.05,Credit Card,Attended,4.0,3
+BKG-30512,2025-03-08,Mumbai,West,MEM-2314,Platinum,Personal Styling,PKG-PS-202,1,334.17,0.05,UPI,Attended,3.6,14
+BKG-30163,2025-12-17,pune,,MEM-2316,Standard,Tech Repair,PKG-TR-303,1,44.01,0.0,Pay at Venue,No-Show,3.9,3
+BKG-30893,2025/10/17,delhi,North,MEM-2210,Standard,Home Consultation,PKG-HC-502,1,401.86,0.0,Pay at Venue,Attended,4.2,
+BKG-30079,20/06/2025, BANGALORE ,South,,silver,Wellness & Spa,PKG-WS-103,4,85.12,0.25,UPI,No-Show,4.3,5
+BKG-30429,2025-03-19,Bengaluru,South,MEM-2237,silver,Fitness Studio,PKG-FS-403,5,58.54,0.1,Credit Card,Attended,,0 days
+BKG-30257,"Apr 12, 2025",Mumbai,, MEM-2169 ,Standard,Fitness Studio,PKG-FS-402,1,107.23,0.0, UPI ,no-show,5.0,1
+BKG-31184,"Aug 25, 2025",Bengaluru,South,MEM-2114,Silver,Fitness Studio,PKG-FS-401,1,34.22,0.1,Pay at Venue,Attended,4.6,0
+BKG-30142,2025-07-04,Pune,West,MEM-2332,Standard,Personal Styling,PKG-PS-202,2,319.78,0.25,UPI,Attended,5.0,3
+BKG-30934,INVALID_DATE,Pune,West,MEM-2077,Silver,Personal Styling,PKG-PS-201,2,183.66,0.0,UPI,Attended,4.0,2
+BKG-30744,"Apr 22, 2025", PUNE ,West,MEM-2033,Gold,Fitness Studio,PKG-FS-403,5,60.31,0.2,Credit Card,No-Show,4.8,0
+BKG-30511,2025-10-02, BANGALORE ,South,,Platinum,Fitness Studio,PKG-FS-401,8,36.41,0.15,Debit Card,Attended,,5
+BKG-30880,"Sep 03, 2025", BANGALORE ,South, MEM-2330 ,silver,wellness & spa,PKG-WS-103,three,84.51,0.1,credit card,Attended,,1 days
+BKG-31080,20/06/2025,Mumbai,West, MEM-2183 ,Gold,Wellness & Spa,PKG-WS-103,3,89.19,0.1,UPI,Attended,3.9,2
+BKG-30029,2025/05/27,bengaluru,South,MEM-2335,Platinum,Fitness Studio,PKG-FS-402,2,112.99,0.0,Debit Card,attended,4.8,1
+BKG-31130,2025-01-18,Delhi,North, MEM-2012 ,Gold,Fitness Studio,PKG-FS-402,4,115.44,0.1,Credit Card,attended,3.5,7
+BKG-30386,2025-05-19,Delhi,North,MEM-2200,platinum,Personal Styling,PKG-PS-202,3,320.12,-0.1,Digital Wallet,Attended,4.8,
+BKG-30268,"Jan 04, 2025",MUMBAI,West,MEM-2032,gold,Personal Styling,PKG-PS-203,1,96.38,0.2,Pay at Venue,Attended,,14
+BKG-30468,2025-05-15,Mumbai,West, MEM-2266 ,Gold,Wellness & Spa,PKG-WS-102,3,255.29,0.1,UPI,No-Show,4.3,2
+BKG-30103,2025-08-06,Bengaluru,South,MEM-2274,Gold,Wellness & Spa,PKG-WS-102,1,253.88,,UPI,Attended,5.0,3 days
+BKG-31168,2025-01-14,Mumbai,West,MEM-2233,Gold,Home consultation,PKG-HC-502,2, 397.02 ,0.3,,Attended,4.0,7
+BKG-30907,28/04/2025,Bengaluru,South,MEM-2125,Silver,Personal Styling,PKG-PS-203,2,91.1,0.05,Credit Card,attended,5.0,0
+BKG-30357,2025-03-03,Delhi,North,MEM-2236, PLATINUM ,Personal Styling,PKG-PS-202,1,$306.71,0.0,Debit Card,Attended,5.0,1
+BKG-30449,14/08/2025,Pune,West,MEM-2108,Silver,Personal Styling,PKG-PS-201,-2,$188.27,0.05,UPI,Cancelled,3.5,5
+BKG-31021,2025-06-25,pune,West,MEM-2083,Silver,Wellness & Spa,PKG-WS-101,2,146.84,,Digital Wallet,Cancelled,4.3,3
+BKG-30318,INVALID_DATE,pune,West,MEM-2125,Silver,Tech Repair,PKG-TR-301,1,64.93,0.0,UPI,no-show,4.2,5
+BKG-30956,"Jan 17, 2025", BANGALORE ,South, MEM-2028 ,Standard,Personal Styling ,PKG-PS-203,2,,0.2,UPI,attended,4.5,0
+BKG-31154,"Nov 21, 2025",Mumbai,West, MEM-2168 ,Platinum,Fitness studio,PKG-FS-402,2,115.06,0.0,CREDIT CARD,Attended,4.5,3
+BKG-30123,2025-01-02,Mumbai,West, MEM-2153 ,Silver,Fitness Studio,PKG-FS-402,2,,0.1,DC,No-Show,3.9,7
+BKG-30697,2025-02-03,Bengaluru,South,,Gold,Tech Repair,PKG-TR-301,1,62.56,0.05,Digital Wallet,Attended,4.9,1
+BKG-30780,06/09/2025,Bengaluru,South, MEM-2288 ,Standard,Fitness Studio,PKG-FS-402,5,-107.13,0.2,Digital Wallet,Attended,4.7,0
+BKG-30301,"Jan 30, 2025",Bengaluru,South,MEM-2182,Platinum,Fitness Studio,PKG-FS-403,1,59.47,5%,Credit Card,Attended,4.8,0
+BKG-30802,"Sep 24, 2025",Mumbai,West,MEM-2116,Standard,Home Consultation,PKG-HC-503,0,$119.77,0.05,DC,Attended,5.0,1
+BKG-30421,2025-06-23,delhi,North,MEM-2170,Gold,Home Consultation,PKG-HC-502,-1,404.57,0.15,,attended,4.8,2
+BKG-30730,25/05/2025,Mumabi,West,MEM-2227,Silver,Tech Repair,PKG-TR-301,3,66.41,0.0,Credit Card,Attended,4.5,3
+BKG-30998,"Mar 02, 2025",Delhi,North,MEM-2258,standard,Personal Styling,PKG-PS-202,5,333.33,0.1,UPI,Attended,4.5,2
+BKG-30219,2025/06/19,Delhi,North,MEM-2156,Gold,Home Consultation,PKG-HC-501,1,208.19,,UPI,attended,,
+BKG-30848,"Jun 25, 2025", PUNE ,West,MEM-2211,Gold,Fitness studio,PKG-FS-401,2,33.8,0.0,Digital Wallet,Cancelled,5.0,1
+BKG-30372,09/04/2025, PUNE ,West,MEM-2160,Silver,Fitness Studio,PKG-FS-401,4,34.42,0.1,,cancelled,4.1,2
+BKG-30361,2025-09-13,Mumbai,West,MEM-2190,Silver,Wellness & Spa,PKG-WS-102,6,264.11,0.0,Pay at Venue,Attended,4.7,0
+BKG-30500,2025-10-06,Delhi,North,MEM-2270,Standard,Tech Repair,PKG-TR-302,1,143.47,0.15,pay at venue,Attended,4.3,2
+BKG-30199,2025-04-11,Mumbai,West,,Silver,Tech Repair,PKG-TR-301,8,67.59,0.0,UPI,rescheduled,4.7,3
+BKG-30007,2025-04-21, mumbai ,West,MEM-2206,standard,tech repair,PKG-TR-302,2,154.34,0.15,Pay at Venue,ATTENDED,4.5,-2
+BKG-30395,2025/11/14,Delhi,,MEM-2112, PLATINUM ,Personal Styling,PKG-PS-203,4,,99,Digital Wallet,Attended,4.3,2
+BKG-30253,2025-05-18,bengaluru,South,MEM-2213,silver,Tech Repair,PKG-TR-302,3,147.37,0.05,CC,attended,4.1,5
+BKG-31156,2025-06-30,Bengaluru,South,MEM-2078,Silver,Fitness Studio,PKG-FS-401,2, 36.27 ,0.0,UPI,Attended,4.6,3
+BKG-30672,"Aug 07, 2025",Pune,,MEM-2316, PLATINUM ,Personal Styling,PKG-PS-201,2,186.32,0.15,Credit Card,No-Show,3.9,1
+BKG-31186,2025-01-26,Pune,West,MEM-2247,Standard,Fitness Studio,PKG-FS-403,2,59.51,0.15,Pay at Venue,No-Show,4.4,3
+BKG-31007,"May 28, 2025",Delhi,North,MEM-2046,silver,Wellness & Spa,PKG-WS-103,6,84.43,0.0,UPI,Attended,4.5,2
+BKG-30415,11/05/2025,Bangalore,South,MEM-2113,Silver,Personal Styling,PKG-PS-201,3,179.45,0.1,UPI,Attended,5.0,5
+BKG-30563,2025-06-20,NEW DELHI,North,MEM-2121,Standard,home consultation,PKG-HC-501,1,215.2,0.0,UPI,Attended,,3
+BKG-30835,11/03/2025,Hyderabad,South,MEM-2304,Silver,Home Consultation,PKG-HC-503,1,,0.05,Debit Card,attended,,1
+BKG-30178,"Apr 29, 2025",Pune,West,MEM-2290,Silver,personal styling,PKG-PS-202,2,324.48,0.0,,Attended,4.2,10
+BKG-31188,2025-09-27,Bengaluru,South,MEM-2065,Silver,Wellness & Spa,PKG-WS-103,3,83.1,,Debit Card,Attended,5.0,3
+BKG-30396,26/05/2025,Mumbai,West,MEM-2007,Silver,Fitness Studio ,PKG-FS-401,2,36.33,-0.1,Wallet,no-show,,5
+BKG-30277,29/08/2025,Bengaluru,South,MEM-2207,Silver,Fitness Studio,PKG-FS-402,8,115.4,0.0, UPI ,Attended,4.3,3
+BKG-30855,09/05/2025,Bengaluru,South,MEM-2327,Gold,Tech Repair,PKG-TR-302,3,151.55,,Digital Wallet,Attended,,7
+BKG-31027,2025-11-07,hyd,South,MEM-2137,Standard,Tech Repair,PKG-TR-301,0,62.37,0.05,UPI,Attended,4.6,0
+BKG-30800,04/10/2025,Delhi,North,MEM-2249,silver,Wellness & Spa,PKG-WS-101,2,-144.74,0.0,,attended,4.5,0
+BKG-30272,"Dec 02, 2025",Pune,West,MEM-2329,Platinum,Wellness & Spa,PKG-WS-102,1,$259.27,0.0,Credit Card,Attended,,0
+BKG-30073,2025-12-26,Bengaluru,South,MEM-2024,Gold,Fitness Studio,PKG-FS-403,2,58.28,0.1,Credit Card,Attended,4.8,3
+BKG-30551,23/09/2025,Pune,West,MEM-2281,Standard,Home Consultation,PKG-HC-502,3,377.01,0.0,debit card,Attended,4.3,3
+BKG-30811,"Mar 13, 2025", BANGALORE ,South,MEM-2002,Gold,Tech Repair,PKG-TR-301,3,-62.35,150,UPI,Attended,3.0,14
+BKG-30010,INVALID_DATE,pune,West,MEM-2242,gold,Personal Styling,PKG-PS-202,1,315.02,0.0,UPI,Attended,3.7,5
+BKG-30408,10/06/2025,Delhi,North,MEM-2326,Gold,Home Consultation,PKG-HC-503,2,125.18,0.25,UPI,Attended,,3
+BKG-30892,2025-08-24,Delhi,,MEM-2349,standard,home consultation,PKG-HC-503,2,123.92,0.2,pay at venue,Attended,4.0,7
+BKG-30154,"Feb 08, 2025",New Delhi,North,MEM-2048,Platinum,Tech Repair,PKG-TR-302,2,154.82,0.0,Credit Card,Attended,3.2,14
+BKG-30052,2025-10-30,Hyderabad,South,MEM-2332,Standard,Personal Styling,PKG-PS-203,2,91.88,0.1,Pay at Venue,Attended,3.4,10
+BKG-30623,"May 20, 2025",Pune,West,MEM-2274,Silver,Fitness Studio,PKG-FS-402,1,104.93,0.05,Credit Card,Attended,,3
+BKG-30235,2025-11-08,Delhi,North,MEM-2195,Gold,Fitness studio,PKG-FS-401,1,33.52,0.1,UPI,rescheduled,4.3,3
+BKG-30184,"Mar 07, 2025", BANGALORE ,South,MEM-2012,SILVER,Fitness Studio ,PKG-FS-401,4,$34.56,,Credit Card,Attended,5.0,0
+BKG-30032,01/01/2025,Delhi,North,MEM-2226,Silver,Wellness & Spa,PKG-WS-101,1,139.76,0.1,UPI,Attended,4.1,-2
+BKG-30863,2025-03-14,bengaluru,South,MEM-2107,Platinum,Personal Styling,PKG-PS-201,1,184.21,0.1,UPI,Attended,4.8,0
+BKG-31054,2025-11-26,Bengaluru,,MEM-2012,Silver,Home Consultation,PKG-HC-503,4,122.15,0.0,Digital Wallet,Attended,4.6,0
+BKG-30149,2025-11-18,Pune,West,MEM-2303,gold,personal styling,PKG-PS-202,2,312.46,0.0,upi,Attended,4.2,-2
+BKG-30240,2025-07-24,bengaluru,South,MEM-2031,Platinum,home consultation,PKG-HC-501,2,214.32,0.0,,No-Show,,2
+BKG-30983,14/07/2025,Pune,West,MEM-2206,Silver,Fitness Studio,PKG-FS-401,5,36.73,0.1,UPI,CANCELLED,4.4,3
+BKG-30920,"Mar 30, 2025",delhi,North,MEM-2133,Platinum,Fitness Studio,PKG-FS-402,4,110.86,0.25,UPI,Attended,4.1,2
+BKG-30135,"Jul 24, 2025",Pune,West, MEM-2267 ,SILVER,Fitness Studio,PKG-FS-403,2,60.58,0.0,Debit Card,Attended,4.5,5
+BKG-31063,2025-06-20,Mumbai,West,MEM-2306,Silver,Home Consultation,PKG-HC-503,4,127.69,0.0,Credit Card,Attended,4.4,3
+BKG-30589,2025-03-03,Hyderabad,South,MEM-2145,Silver,Wellness & Spa,PKG-WS-102,5,258.98,,upi,Attended,4.8,0
+BKG-31026,2025-11-23,Delhi,North,MEM-2062,Silver,Home Consultation,PKG-HC-501,2,213.14,20%,Credit Card,No-Show,5.0,3
+BKG-30237,"Dec 21, 2025",Bengaluru,South,MEM-2025,Silver,WELLNESS & SPA,PKG-WS-102,1,252.99,0.15,Credit Card,Attended,3.8,7
+BKG-31171,"Jun 24, 2025",Pune,,MEM-2160,Standard,Home Consultation,PKG-HC-503,4,127.34,0.1,Debit Card,attended,4.1,1
+BKG-30930,"Jul 01, 2025", BANGALORE ,South, MEM-2096 ,Silver,Wellness & Spa,PKG-WS-101,3,135.39,0.05,UPI,Attended,4.4,0
+BKG-30588,2025-04-27,Bengaluru,South,MEM-2067,SILVER,home consultation,PKG-HC-503,1,122.93,0.05,UPI,Attended,4.2,2
+BKG-31098,2025-01-30,Delhi,North,MEM-2288,Platinum,Fitness studio,PKG-FS-401,1,33.74,0.1,Digital Wallet,Attended,4.0,0
+BKG-30817,2025-07-19,Mumbai,West,MEM-2190,SILVER,Home consultation,PKG-HC-502,4,393.9,0.05,UPI,Attended,4.2,2
+BKG-30712,2025-02-22,Pune,West,,Gold,home consultation,PKG-HC-501,3,213.7,0.2,Debit Card,Attended,4.1,1
+BKG-30680,2025-11-14,Bangalore,South,MEM-2015,Silver,Wellness & Spa,PKG-WS-101,1,141.74,5,,attended,3.9,2
+BKG-30581,"Aug 24, 2025",Delhi,North,MEM-2339,Silver,Tech Repair,PKG-TR-301,4,63.35,0.2,Pay at Venue,attended,5.0,0
+BKG-30159,"Aug 13, 2025",Mumbai,,MEM-2015,Platinum,Wellness & Spa,PKG-WS-101,1,142.34,0.0,Credit Card,No-Show,4.0,3
+BKG-30316,INVALID_DATE,Mumbai,West,MEM-2285,Silver,Tech Repair,PKG-TR-303,3,46.95,0.0,Debit Card,Attended,4.5,1
+BKG-30179,"Sep 27, 2025", PUNE ,West,MEM-2305,Silver, Wellness & Spa ,PKG-WS-103,1,$84.14,0.0,upi,NO-SHOW,5.0,0
+BKG-30961,2025-09-11,Delhi,,MEM-2212,Gold , Tech Repair,PKG-TR-301,1, 65.16 ,0.0,Digital Wallet,Attended,4.9,3
+BKG-31123,"Sep 05, 2025",Pune,West,MEM-2102,Gold,Tech Repair,PKG-TR-301,1,63.3,0.1,,Attended,5.0,3
+BKG-30525,18/09/2025,Mumbai,West,MEM-2180,Platinum,Home Consultation,PKG-HC-501,3,-206.04,15%,UPI,Attended,,1
+BKG-30830,2025-02-30,Bengaluru,South,MEM-2277,,Personal Styling,PKG-PS-203,3,92.43,0.0,Digital Wallet,Attended,4.8,0
+BKG-30844,2025-01-22,hyd,South, MEM-2039 , PLATINUM ,Personal Styling,PKG-PS-202,3,308.04,0.1, UPI ,attended,,3
+BKG-31030,2025-09-24,delhi,North, MEM-2183 ,Silver,Home Consultation,PKG-HC-503,4, 118.92 ,0.15,Credit Card,Attended,5.0,0
+BKG-30058,2025-09-22,Delhi,North,MEM-2254,Silver,Tech Repair,PKG-TR-301,1,65.6,0.0,Credit Card,Attended,0.0,0
+BKG-31003,"Dec 21, 2025",Bengaluru,,MEM-2313,Platinum,Fitness Studio,PKG-FS-403,1,57.07,0.0,UPI,attended,3.2,14
+BKG-31135,2025-01-11,Pune,West, MEM-2029 ,Gold,Personal Styling,PKG-PS-201,4,174.3,,UPI,attended,4.7,3
+BKG-30671,2025-03-15,Bangalore,South,MEM-2267,Standard,Tech Repair,PKG-TR-302,3,,0.0,Debit Card,No-Show,4.8,3
+BKG-30062,2025/01/08, hyderabad ,South,MEM-2281,Silver,Fitness Studio,PKG-FS-401,2,34.42,0.0,UPI,Attended,5.0,0
+BKG-30962,2025-02-27,Hyderabad,South,MEM-2241,Gold,Wellness & Spa,PKG-WS-103,2,81.15,0.25,Credit Card,No-Show,3.9,0
+BKG-30527,2025-04-26,Bengaluru,South,MEM-2334,SILVER,tech repair,PKG-TR-303,2,43.82,0.1,Pay at Venue,attended,5.0,3
+BKG-31020,2025-09-28,Bengaluru,South,MEM-2020,Silver,Home consultation,PKG-HC-502,5,400.07,0.2,Credit Card,Attended,4.2,0
+BKG-30894,2025-04-09,Pune,West,,gold,Home Consultation,PKG-HC-503,3,$119.66,0.1,Credit Card,Attended,4.7,2
+BKG-30708,2025-09-28,New Delhi,North,MEM-2143,Gold,Tech Repair,PKG-TR-302,4,143.47,,,Attended,,1
+BKG-30397,31/10/2025,Mumbai,West,MEM-2335,Gold,Fitness Studio,PKG-FS-401,1,34.07,0.2,Pay at Venue,Attended,4.5,3
+BKG-30259,2025/01/14,Delhi,,,Gold,Tech Repair,PKG-TR-302,2,152.96,20,Credit Card,Attended,4.4,7
+BKG-30231,01/12/2025,hyd,South,MEM-2228,Gold,Fitness studio,PKG-FS-403,2,61.32,0.0,Pay at Venue,Attended,4.9,0
+BKG-30773,20/08/2025,Bengaluru,South, MEM-2190 ,,Tech Repair,PKG-TR-302,1,156.16,0.15,UPI,Attended,,0
+BKG-30662,2025-01-27,Pune,West, MEM-2321 ,Silver,Fitness Studio,PKG-FS-403,1,57.73,0.25,UPI,rescheduled,3.8,5
+BKG-30112,18/06/2025,Bengaluru,South,MEM-2266,Silver,Personal Styling,PKG-PS-202,two,324.94,0.05,upi,attended,,2
+BKG-30933,"Feb 07, 2025",Delhi,North,MEM-2137,Gold,Home Consultation,PKG-HC-503,1,-127.75,,Pay at Venue,attended,4.5,7
+BKG-30673,"Jul 08, 2025",Bengaluru,South,MEM-2127,Gold,Home Consultation,PKG-HC-501,3,218.31,0.15,Pay at Venue,No-Show,3.8,3
+BKG-30289,2025-07-09,Bengaluru,South,MEM-2178,Standard,Tech Repair,PKG-TR-302,1,148.62,15%,Credit Card,attended,3.2,1
+BKG-30118,2025-05-30,Bengaluru,South,MEM-2080,Standard,PERSONAL STYLING,PKG-PS-203,1,$95.63,0.0,Digital Wallet,Attended,4.7,1
+BKG-30519,2025-03-07,delhi,North,MEM-2151,Silver,Home Consultation,PKG-HC-501,1,200.48,0.05,UPI,Attended,4.3,7
+BKG-30823,2025-07-28,Pune,West,MEM-2138,Platinum,home consultation,PKG-HC-501,500,214.49,0.05,UPI,attended,4.8,2
+BKG-30626,10/07/2025,Mumbai,West,MEM-2141,Silver,Home Consultation,PKG-HC-501,1,217.5,0.05,Credit Card,Attended,4.6,0
+BKG-30161,2025-11-01,Bengaluru,South,MEM-2320,Standard,Wellness & Spa,PKG-WS-103,4,83.27,0.0,DC,Attended,4.3,0
+BKG-31094,2025-12-06,NEW DELHI,North,MEM-2247,Platinum,Personal Styling,PKG-PS-202,5,323.76,0.2,Debit Card,No-Show,6.5,-2
+BKG-30404,,Mumbai,West,MEM-2271,Standard,Wellness & Spa,PKG-WS-102,2,260.82,-0.1,Credit Card,attended,4.9,0
+BKG-31179,2025/09/29,pune,West,MEM-2344,Gold,Fitness Studio,PKG-FS-402,2,106.23,0.0,UPI,Attended,3.8,7
+BKG-30593,"Jun 15, 2025",New Delhi,North,MEM-2251,Silver,Tech Repair,PKG-TR-302,2,154.8,10%,Digital Wallet,Attended,4.6,1
+BKG-30702,31/08/2025,hyd,South,MEM-2230,Platinum,Personal Styling,PKG-PS-202,3,317.96,0.0, UPI ,attended,4.6,2
+BKG-30654,2025-04-21,Bengaluru,,,Silver,wellness & spa,PKG-WS-102,2,$247.79,0.05,UPI,Attended,5.0,2
+BKG-30445,18/07/2025,Mumbai,West,MEM-2321,Standard,Tech Repair,PKG-TR-301,1,67.41,99,Pay at Venue,Attended,4.6,2
+BKG-30896,15/08/2025,Bengaluru,,MEM-2110,Gold,Home Consultation,PKG-HC-502,1,381.01,0.0,UPI,Rescheduled,5.0,0
+BKG-30080,2025-08-20,Mumbai,West,MEM-2300,Silver, Wellness & Spa ,PKG-WS-102,2,266.39,0.1,,attended,4.7,5
+BKG-30895,2025-05-05,Mumbai,,MEM-2193,Silver,TECH REPAIR,PKG-TR-301,1,65.88,,Debit Card,Attended,4.4,2
+BKG-30036,2025-02-18,Bengaluru,, MEM-2256 ,Gold,Personal Styling,PKG-PS-201,1,177.15,0.0,digital wallet,Attended,5.0,2
+BKG-31141,13/01/2025,Pune,West,MEM-2086,gold,Home Consultation,PKG-HC-503,2,128.94,0.0,UPI,Attended,-1.0,
+BKG-30532,2025-07-30,bengaluru,South,MEM-2011,Platinum,Fitness studio,PKG-FS-402,1,106.9,99,Debit Card,Attended,3.9,5
+BKG-31058,2025-04-28,Delhi,North,,Platinum,Personal Styling,PKG-PS-203,-1,97.13,0.1,Digital Wallet,Attended,4.1,7
+BKG-30567,21/11/2025,MUMBAI,West,MEM-2237,Silver,Personal Styling,PKG-PS-201,1,184.95,0.0,UPI,attended,4.5,
+BKG-30418,"Sep 25, 2025",Mumbai,West,MEM-2215,Standard,Home Consultation,PKG-HC-503,1,126.57,0.1,Credit Card,Attended,,5
+BKG-31067,2025-07-17,Delhi,North,MEM-2241,Standard,Wellness & Spa,PKG-WS-102,3,$260.40,0.15,UPI,Attended,7.5,2
+BKG-30550,27/08/2025,Delhi,North,MEM-2222,Silver,Personal Styling,PKG-PS-203,500,94.53,0.05,Digital Wallet,Attended,4.0,7
+BKG-30394,2025-04-12,Delhi,North,MEM-2273, STANDARD,Home Consultation,PKG-HC-502,2,$401.87,10, UPI ,Attended,4.9,0
+BKG-30086,2025-10-20,Mumbai,West,MEM-2212,Standard,Fitness Studio,PKG-FS-402,1,107.79,,UPI,attended,3.9,1
+BKG-30833,2025/01/30,Mumbai,, MEM-2063 ,Silver,Personal Styling,PKG-PS-201,1,176.85,0.1,Digital Wallet,Attended,4.0,
+BKG-31165,2025-11-15,Mumbai,West,MEM-2126,Silver,Home Consultation,PKG-HC-503,1,125.05,0.1,,attended,5.0,3
+BKG-31178,2025-07-04,Mumbai,West,MEM-2221,gold,Tech Repair,PKG-TR-302,500,145.15,0.05,UPI,No-Show,5.0,2
+BKG-30995,2025/09/02,Hyderabad,,MEM-2258,Gold,Personal Styling,PKG-PS-202,1,310.91,0.1,Digital Wallet,ATTENDED,5.0,1
+BKG-30529,13/06/2025,Mumabi,West,MEM-2015,Silver,PERSONAL STYLING,PKG-PS-203,1,93.89,0.1,Pay at Venue,Attended,4.1,5
+BKG-30569,2025-08-25,Hyderabad,South,MEM-2289,Gold,Tech Repair,PKG-TR-302,2,156.7,0.0,UPI,Attended,4.0,7
+BKG-30426,11/08/2025,Hyderabad,,,,Tech Repair,PKG-TR-303,3,43.85,99,Debit Card,Attended,3.6,7
+BKG-30879,"May 16, 2025",Pune,West,MEM-2326,Gold,tech repair,PKG-TR-302,3,147.81,0.1,UPI,No-Show,4.7,1
+BKG-30362,07/02/2025,Pune,,MEM-2337,Gold,Fitness Studio ,PKG-FS-403,2,57.61,0.0,DC,Attended,4.7,2
+BKG-30505,2025-03-14,Delhi,North, MEM-2064 ,Platinum,Fitness Studio,PKG-FS-402,2,109.73,10%,Digital Wallet,Attended,4.6,1
+BKG-30151,"Apr 22, 2025",Delhi,North,MEM-2133,SILVER,wellness & spa,PKG-WS-102,2,259.07,0.0,Credit Card,Attended,4.7,2
+BKG-30098,"Jul 16, 2025",Pune,West, MEM-2159 ,Gold,Personal Styling,PKG-PS-201,2,171.02,10%,pay at venue,Attended,5.0,2
+BKG-30862,01/09/2025,Mumbai,West,MEM-2239,SILVER,Wellness & Spa,PKG-WS-101,5,133.9,0.2,Credit Card,Attended,5.0,1
+BKG-30592,2025-05-27,Bengaluru,South, MEM-2116 ,Gold, Tech Repair,PKG-TR-302,2,146.8,0.15,UPI,cancelled,5.0,3 days
+BKG-31077,2025-06-23,Mumabi,West,MEM-2303,gold,Personal Styling,PKG-PS-203,-1,97.94,,Credit Card,no-show,,1
+BKG-30874,2025-10-09,Delhi,North,MEM-2124,silver,Personal Styling,PKG-PS-203,4,91.46,0.1,Pay at Venue,Attended,4.1,1
+BKG-30167,25/09/2025,Hyderabad,South,MEM-2198,Silver,Personal Styling,PKG-PS-203,3,90.98,0.05,credit card,Attended,4.7,0
+BKG-30762,"Jan 30, 2025",Bengaluru,South,MEM-2173,Gold,Wellness & Spa,PKG-WS-101,1,134.67,0.0,Credit Card,Attended,3.9,1
+BKG-30282,2025-03-03,Bengaluru,South,MEM-2060,,Home Consultation,PKG-HC-501,1,215.61,0.1,Pay at Venue,Attended,4.2,2
+BKG-30051,2025-03-28,Mumbai,West,MEM-2022,silver,Wellness & Spa,PKG-WS-101,1,146.53,0.0,Digital Wallet,Attended,4.8,1
+BKG-30439,INVALID_DATE,Bengaluru,South,MEM-2083,Silver,personal styling,PKG-PS-202,5,312.54,0.0,CREDIT CARD,Attended,4.0,0
+BKG-30046,2025-04-24,Delhi,North,MEM-2334,Silver,PERSONAL STYLING,PKG-PS-201,2,$184.36,0.1,UPI,Attended,3.6,10
+BKG-30078,04/01/2025,Mumbai,West,,,WELLNESS & SPA,PKG-WS-101,2,140.15,0.0,Debit Card,Attended,5.0,0
+BKG-30911,"Feb 06, 2025",Mumbai,West,MEM-2308,Gold,Personal Styling,PKG-PS-201,1,182.05,0.2,UPI,attended,,3
+BKG-30860,"Nov 16, 2025",Pune,West,MEM-2280,Silver,Wellness & Spa,PKG-WS-101,1,142.59,0.0,Pay at Venue,Attended,3.4,5
+BKG-30139,05/02/2025,bengaluru,South,MEM-2332,platinum,fitness studio,PKG-FS-403,1,60.18,0.0,PAY AT VENUE,attended,4.0,1
+BKG-31090,25/02/2025,Bengaluru,South,MEM-2311,Gold,Home consultation,PKG-HC-502,5,404.41,0.0,Credit Card,attended,4.3,
+BKG-30737,23/03/2025,bengaluru,South, MEM-2255 ,SILVER,Personal Styling ,PKG-PS-202,6,309.98,0.15,Digital Wallet,attended,4.7,5
+BKG-31047,2025-10-14,Pune,,,Silver,Fitness Studio,PKG-FS-401,2,35.3,0.05,UPI,Attended,4.5,2
+BKG-30437,2025-04-05,Pune,West,MEM-2112,gold,Wellness & Spa,PKG-WS-101,1,141.31,0.15,Pay at Venue,Attended,4.9,0
+BKG-30516,2025-01-07,New Delhi,North,MEM-2166,Silver,fitness studio,PKG-FS-402,1,106.39,0.05,Credit Card,attended,4.6,1
+BKG-30741,2025-07-26,Delhi,North,MEM-2233,Gold,Personal Styling,PKG-PS-202,8,315.35,0.2,Debit Card,Rescheduled,3.2,7
+BKG-30821,2025-05-05,Mumbai,West,MEM-2237,Silver,fitness studio,PKG-FS-403,1,62.42,0.05,UPI,No-Show,4.2,1
+BKG-30838,16/02/2025,bengaluru,South,,Standard,Home Consultation,PKG-HC-501,1,-200.45,0.0,UPI,Attended,4.2,3
+BKG-31194,"Aug 19, 2025",Mumbai,West,,silver,Personal Styling,PKG-PS-201,1,,0.05,Digital Wallet,Attended,3.0,14
+BKG-30294,"Nov 07, 2025",Bengaluru,South,MEM-2282,Gold,Home Consultation,PKG-HC-502,8,381.95,,Digital Wallet,attended,4.7,1
+BKG-30804,2025-12-24,Mumabi,West, MEM-2041 ,Standard,Fitness Studio,PKG-FS-402,4,109.22,0.0,Credit Card,Attended,5.0,
+BKG-30846,2025-07-09,Delhi,North,MEM-2255,Gold,Wellness & Spa,PKG-WS-101,1,144.06,0.0,Debit Card,Attended,4.2,5
+BKG-30996,2025-04-13,bengaluru,South,MEM-2309,Silver,Personal Styling,PKG-PS-203,5,92.94,0.1,UPI,Cancelled,4.2,1
+BKG-30870,"Dec 27, 2025",Hyderabad,South,MEM-2174,silver,Tech Repair,PKG-TR-301,5,62.29,0.0,UPI,No-Show,4.7,2
+BKG-31145,2025-04-11, hyderabad ,South,MEM-2339,Gold,Tech Repair,PKG-TR-302,2,151.24,0.1,UPI,attended,4.2,5
+BKG-30538,2025-12-06,Mumbai,West,MEM-2167,Standard,Fitness Studio,PKG-FS-402,2,110.96,0.2,Pay at Venue,Attended,3.5,14
+BKG-30152,2025-07-24,MUMBAI,West,MEM-2336,Silver,Fitness Studio,PKG-FS-403,5,60.59,0.1,Debit Card,Rescheduled,4.4,5
+BKG-30425,2025-11-07,MUMBAI,West,MEM-2191,standard, Tech Repair,PKG-TR-302,1,152.89,0.0,CREDIT CARD,Attended,4.5,3
+BKG-30591,2025-09-04,Delhi,North,MEM-2338,Silver,Wellness & Spa,PKG-WS-103,3,88.64,0.05,Pay at Venue,Attended,4.8,2
+BKG-30497,2025-12-29,Mumbai,West, MEM-2185 , STANDARD,TECH REPAIR,PKG-TR-301,3,65.85,30%,Credit Card,Attended,4.7,7
+BKG-30269,"Jan 10, 2025",MUMBAI,West,MEM-2091,Gold,tech repair,PKG-TR-302,1,156.58,0.25,upi,cancelled,4.4,0
+BKG-30267,"May 28, 2025",Delhi,North,MEM-2285,Platinum,WELLNESS & SPA,PKG-WS-103,3,87.6,0.0,Credit Card,Cancelled,4.8,0
+BKG-30711,"Jul 25, 2025",Bengaluru,,MEM-2284,,Personal Styling,PKG-PS-203,2,96.82,0.1,Digital Wallet,Attended,5.0,0
+BKG-30943,2025-01-02,Mumbai,West,MEM-2174,silver,Tech Repair,PKG-TR-301,1,66.85,0.1,,Attended,4.0,3
+BKG-31175,2025-04-08,Delhi,North,MEM-2020,Gold,Fitness Studio,PKG-FS-402,6,,,UPI,Attended,4.2,1
+BKG-30365,"Mar 19, 2025",Bengaluru,South,MEM-2259,Silver,Tech Repair,PKG-TR-301,1,65.87,0.15,CC,cancelled,5.0,0
+BKG-30335,28/11/2025,Mumbai,West,MEM-2255,gold,Fitness Studio,PKG-FS-402,2,107.11,0.0,Digital Wallet,No-Show,4.4,0
+BKG-30193,2025-01-14,Delhi,North, MEM-2126 ,silver,Personal Styling,PKG-PS-202,1,333.9,0.3,Credit Card,Attended,4.3,3
+BKG-30904,13/01/2025,Delhi,North,MEM-2287,Gold ,Tech Repair,PKG-TR-302,5,149.41,0.0,Digital Wallet,Attended,3.7,3
+BKG-30471,23/10/2025, mumbai ,,MEM-2017,Gold,Home consultation,PKG-HC-502,4,$375.94,0.0,UPI,attended,4.1,7
+BKG-30973,,Bengaluru,South,MEM-2180,Gold,Wellness & Spa,PKG-WS-102,500,271.37,0.05,UPI,attended,,10
+BKG-30155,2025-12-08,Mumbai,West,MEM-2283,standard,Tech Repair,PKG-TR-302,1,151.76,0.0,,Attended,5.0,1
+BKG-30721,21/01/2025,Delhi,North,MEM-2285,Standard, Tech Repair,PKG-TR-301,1,67.14,0.0,Digital Wallet,Cancelled,,0
+BKG-30888,2025-10-25,Bengaluru,South,MEM-2101,Platinum,Fitness Studio,PKG-FS-401,2,$33.44,,Credit Card,No-Show,5.0,5
+BKG-31152,"Aug 25, 2025",Hyderabad,South,MEM-2057,Silver,Home Consultation,PKG-HC-502,1,404.23,0.15,digital wallet,No-Show,4.5,1
+BKG-30221,2025/10/06,delhi,North,MEM-2340,Gold,PERSONAL STYLING,PKG-PS-201,1,180.42,0.05,pay at venue,Attended,4.5,2
+BKG-30208,2025-01-15,Hyderabad,South,MEM-2148,Gold,Fitness Studio,PKG-FS-401,1,34.31,0.15,Credit Card,Attended,4.5,3
+BKG-30479,2025-03-21,Pune,West,MEM-2347,Silver,Home Consultation,PKG-HC-503,3,123.93,0.05,Digital Wallet,Attended,4.1,5
+BKG-30055,29/09/2025, PUNE ,West,,Standard,home consultation,PKG-HC-502,2,389.61,0.0,Credit Card,No-Show,3.4,10
+BKG-30579,2025-04-01,Bengaluru,South,,Silver,Personal Styling ,PKG-PS-202,3,314.76,0.1,UPI,Cancelled,4.9,1
+BKG-30166,2025-07-15,Bangalore,South,MEM-2186,Standard, Tech Repair,PKG-TR-301,3,63.2,0.0,Debit Card,Attended,,2
+BKG-31033,2025-08-15,Pune,West,MEM-2202,Gold,Personal Styling,PKG-PS-201,1,174.58,0.0,Credit Card,Attended,4.2,5
+BKG-30979,09/10/2025,Mumbai,West, MEM-2168 ,Platinum,Fitness Studio ,PKG-FS-402,1,107.6,0.2,Digital Wallet,Attended,4.0,5
+BKG-31161,23/08/2025,Bengaluru,South,MEM-2282,Silver,Tech Repair,PKG-TR-303,3,$43.13,0.1,credit card,Attended,4.0,2
+BKG-30124,30/12/2025,pune,West,MEM-2070,Silver,Personal Styling,PKG-PS-203,5,$92.03,0.05,Credit Card,attended,,0
+BKG-30840,2025-10-29,Hyderabad,South,MEM-2150,Standard,Wellness & Spa,PKG-WS-102,2,268.51,0.15,Debit Card,Attended,3.9,0
+BKG-30793,2025-02-06,Delhi,North,MEM-2021,,Home consultation,PKG-HC-503,1,130.17,0.15,debit card,attended,3.6,10
+BKG-30093,2025-07-21,Delhi,North,MEM-2106,Gold,Tech Repair,PKG-TR-303,3,46.8,0.1,UPI,NO-SHOW,,5
+BKG-30797,19/10/2025,Mumbai,West,MEM-2267,,Wellness & Spa,PKG-WS-101,6,142.9,0.15, UPI ,Attended,4.2,3
+BKG-31122,04/09/2025,Pune,West,MEM-2141,,wellness & spa,PKG-WS-103,1,87.08,0.1,CREDIT CARD,NO-SHOW,5.0,1
+BKG-30908,"Aug 26, 2025",Bengaluru,South,MEM-2251,Silver,Tech Repair,PKG-TR-301,1,63.1,0.15,Credit Card,Rescheduled,4.8,2
+BKG-30850,2025-03-09,Mumbai,West,MEM-2057,Platinum,home consultation,PKG-HC-502,2,409.34,0.1,Pay at Venue,no-show,4.6,0
+BKG-30687,11/06/2025,Bangalore,South,MEM-2036,Gold,Fitness Studio,PKG-FS-403,1,$61.75,30,UPI,attended,4.5,7
+BKG-30674,05/09/2025,Bengaluru,South,MEM-2115,SILVER,Fitness Studio,PKG-FS-402,6,108.33,10%,CREDIT CARD,No-Show,4.3,2
+BKG-30168,2025-07-11,Delhi,North,MEM-2092,Platinum,Home Consultation,PKG-HC-501,4,219.12,5,,Attended,4.2,1
+BKG-31105,,Delhi,North,MEM-2302, STANDARD,Tech Repair,PKG-TR-302,0,142.81,0.15,UPI,Attended,5.0,0
+BKG-30700,2025-07-27,Mumbai,West,MEM-2166,Standard,Fitness studio,PKG-FS-401,1,35.12,0.05,Digital Wallet,Attended,4.9,5
+BKG-31006,2025/09/19,Bengaluru,South,MEM-2286,SILVER,Wellness & Spa,PKG-WS-102,3,269.95,10%,UPI,Attended,4.2,3
+BKG-31001,2025-12-09,Mumbai,West,MEM-2214,Gold , Tech Repair,PKG-TR-301,1,65.56,0.05, UPI ,attended,3.9,0
+BKG-30209,,New Delhi,North,MEM-2306,silver,Home Consultation,PKG-HC-503,1,$125.42,25%,Credit Card,attended,5.0,0
+BKG-30137,2025-09-07,Bengaluru,South,MEM-2275,Silver,Wellness & Spa,PKG-WS-101,1,136.17,0.15,Pay at Venue,attended,5.0,2
+BKG-30548,2025/11/21,Hyderabad,South,MEM-2304,Silver,Fitness Studio,PKG-FS-401,-3,33.8,0.1,Pay at Venue,Attended,4.9,2
+BKG-30704,2025-08-09, PUNE ,West,MEM-2259,gold,Tech Repair,PKG-TR-301,1,66.81,0.25,UPI,ATTENDED,4.8,1
+BKG-30317,09/07/2025,Delhi,North,MEM-2143,Standard,personal styling,PKG-PS-201,4,183.77,0.0,UPI,Attended,5.0,0
+BKG-30174,"Apr 19, 2025", mumbai ,West,MEM-2179,gold,Fitness Studio,PKG-FS-401,1,35.0,0.0,UPI,attended,4.2,0
+BKG-31084,INVALID_DATE,Delhi,North,MEM-2314,,Tech Repair,PKG-TR-303,1,42.8,0.1,Venue,Attended,4.7,0
+BKG-30169,13/12/2025,Mumabi,West,MEM-2009,Silver,Personal Styling,PKG-PS-203,1,96.11,0.0,debit card,attended,4.7,1
+BKG-30236,2025-02-13,Delhi,North,MEM-2129,Gold,Wellness & Spa,PKG-WS-102,1,264.01,0.1,UPI,ATTENDED,3.5,5
+BKG-30463,03/07/2025,Pune,West,MEM-2312,Gold ,Personal Styling,PKG-PS-201,1,186.9,0.15,Debit Card,Attended,4.5,3
+BKG-31168,2025-01-14,Mumbai,West,MEM-2233,Gold,Home consultation,PKG-HC-502,2, 397.02 ,0.3,,Attended,4.0,7
+BKG-30984,12/10/2025,Delhi,,MEM-2001,Platinum,Home Consultation,PKG-HC-502,1,380.85,0.05,UPI,Attended,4.6,3
+BKG-31176,2025/10/16,New Delhi,North,MEM-2067,Gold,Home Consultation,PKG-HC-501,1,204.89,15%,Debit Card,attended,4.7,0
+BKG-30967,"Jan 28, 2025",Hyderabad,South,,Standard,Wellness & Spa,PKG-WS-102,2,266.38,0.0,Credit Card,Attended,4.5,2
+BKG-30373,2025-07-16,Pune,West,MEM-2086,Silver,Wellness & Spa,PKG-WS-102,2,262.08,0.0,UPI,attended,3.5,1
+BKG-30322,"Apr 15, 2025",Mumbai,West,MEM-2003,Silver,Wellness & Spa,PKG-WS-103,5,81.77,0.0,PAY AT VENUE,ATTENDED,4.7,7
+BKG-30877,"Nov 16, 2025",Bengaluru,South, MEM-2065 ,Platinum,Fitness Studio,PKG-FS-401,3,33.28,-0.1,CC,Attended,4.9,1
+BKG-30109,2025-05-30,Delhi,North,MEM-2035,Silver,Home Consultation,PKG-HC-502,1,373.32,0.05,Credit Card,attended,3.9,5
+BKG-30873,2025-05-20,delhi,North,MEM-2008,Standard,Personal Styling,PKG-PS-202,1,335.13,0.2,Digital Wallet,Attended,4.6,5
+BKG-31163,2025-02-26,hyd,South,MEM-2249,Gold,TECH REPAIR,PKG-TR-302,1,146.28,0.25,Debit Card,attended,,7
+BKG-31148,2025/07/14,Bengaluru,South,MEM-2197,Gold,Personal Styling ,PKG-PS-202,4,321.77,0.1,Credit Card,Attended,4.2,3
+BKG-30332,2025-09-23,Pune,West,MEM-2315,gold,Home Consultation,PKG-HC-502,2,371.48,0.15,Credit Card,Attended,4.8,2
+BKG-30614,2025-02-20, mumbai ,West, MEM-2040 ,Silver,Wellness & Spa,PKG-WS-103,1,89.02,0.0,digital wallet,ATTENDED,4.1,1
+BKG-30400,,Bengaluru,South,MEM-2136,Standard,Wellness & Spa,PKG-WS-102,1,267.16,0.05,Credit Card,Attended,3.9,3
+BKG-30777,"Sep 11, 2025",Pune,West,MEM-2137,Silver,Fitness Studio,PKG-FS-403,1,$60.23,10,CC,Attended,4.3,1
+BKG-30245,15/09/2025, BANGALORE ,South, MEM-2029 ,Gold,Tech Repair,PKG-TR-302,2,153.66,0.2,UPI,No-Show,4.3,3
+BKG-30944,2025-07-13,Delhi,North,MEM-2331,Silver,Fitness Studio,PKG-FS-401,1,35.18,0.2,UPI,Cancelled,4.0,10
+BKG-30978,"Sep 28, 2025",Pune,West,MEM-2191,Standard,Fitness Studio,PKG-FS-401,1,33.57,0.2,Credit Card,Attended,5.0,2
+BKG-31128,2025-05-02,Delhi,,MEM-2161,Standard,wellness & spa,PKG-WS-102,2,251.78,0.3,,RESCHEDULED,3.8,5 days
+BKG-30483,2025-06-29,MUMBAI,West, MEM-2191 ,Gold,Home Consultation,PKG-HC-503,3,127.53,0.3,Pay at Venue,CANCELLED,4.7,0
+BKG-31125,08/04/2025, PUNE ,West,MEM-2077,Silver,Home Consultation,PKG-HC-501,1,204.52,0.2,Pay at Venue,attended,4.7,
+BKG-30031,2025-10-21,Bengaluru,,MEM-2341,, Tech Repair,PKG-TR-303,1,47.03,-0.1,UPI,attended,3.4,7
+BKG-31092,2025-02-16,delhi,North,MEM-2309,Standard,Tech Repair,PKG-TR-302,1,150.14,0.0,UPI,Attended,5.0,1
+BKG-31151,21/07/2025,pune,West,,Gold,Wellness & Spa,PKG-WS-102,-1,266.73,0.2,CREDIT CARD,Attended,3.8,2
+BKG-31131,2025-05-23,Pune,West, MEM-2021 ,Gold,Wellness & Spa,PKG-WS-103,2,$86.02,0.0,UPI,Attended,4.8,0
+BKG-30416,"Jun 21, 2025",Mumbai,West,MEM-2180,Gold,Home Consultation,PKG-HC-503,1,120.74,0.0,Debit Card,attended,4.5,1
+BKG-30535,"Dec 09, 2025",Hyderabad,,MEM-2172,Silver,Tech Repair,PKG-TR-301,1,61.93,0.1,Debit Card,attended,4.2,7
+BKG-30247,29/07/2025,Delhi,North,MEM-2052,Gold,Tech Repair,PKG-TR-301,3,63.98,0.0,upi,cancelled,3.0,14
+BKG-30828,2025-04-08,Bengaluru,South,MEM-2346,Gold , Wellness & Spa ,PKG-WS-101,2,139.93,0.0,Credit Card,Attended,,0
+BKG-30265,2025-05-27,Pune,West,MEM-2293,Silver,Home Consultation,PKG-HC-503,2,124.99,0.1,Credit Card,ATTENDED,4.2,0
+BKG-30043,2025-12-24,Hyderabad,South,MEM-2277,,Personal Styling,PKG-PS-202,1,304.24,0.0,Debit Card,Attended,4.3,5
+BKG-30176,29/07/2025,Pune,West,MEM-2350,gold,Wellness & Spa,PKG-WS-102,2,271.17,0.1,UPI,ATTENDED,3.8,5
+BKG-30655,"Sep 20, 2025",Pune,West,MEM-2014,Gold,Tech Repair,PKG-TR-303,3,$46.92,,UPI,Attended,5.0,1
+BKG-30448,2025-04-03, BANGALORE ,South, MEM-2139 ,Gold,Personal Styling,PKG-PS-201,5,188.18,0.0,Credit Card,ATTENDED,4.3,1
+BKG-30641,16/01/2025,Mumbai,West,MEM-2004,Standard,Home Consultation,PKG-HC-502,1,375.11,0.05,Credit Card,Attended,4.6,7
+BKG-30751,2025-04-18,Bengaluru,South,MEM-2214,Silver,Tech Repair,PKG-TR-301,3,$64.76,10%,UPI,Attended,4.6,3
+BKG-30033,03/12/2025,Delhi,North,MEM-2008,Gold,Personal Styling,PKG-PS-203,1,$96.63,0.0,Pay at Venue,No-Show,5.0,0
+BKG-30989,"Oct 28, 2025",Delhi,North,MEM-2032,Silver,Wellness & Spa,PKG-WS-103,1,$86.93,0.0,upi,Attended,4.7,2
+BKG-30667,12/05/2025, BANGALORE ,South,MEM-2045,Silver,Personal Styling,PKG-PS-201,5,176.49,0.0,UPI,No-Show,4.1,2
+BKG-30779,2025-11-02,Mumbai,West,MEM-2093,Silver,Wellness & Spa,PKG-WS-101,1,135.72,0.0,Digital Wallet,Attended,4.6,0
+BKG-30670,2025-04-28,Delhi,North,MEM-2178,Gold,Personal Styling,PKG-PS-202,1,325.76,0.25,,Attended,4.8,2
+BKG-30730,25/05/2025,Mumabi,West,MEM-2227,Silver,Tech Repair,PKG-TR-301,3,66.41,0.0,Credit Card,Attended,4.5,3
+BKG-30510,,NEW DELHI,North,MEM-2052,Silver,Wellness & Spa,PKG-WS-103,1,88.54,0.15, UPI ,Attended,4.6,1
+BKG-31065,2025-06-05,Bengaluru,South,MEM-2290,Standard,tech repair,PKG-TR-302,5,156.65,0.0,PAY AT VENUE,Attended,5.0,0
+BKG-30925,2025-12-12,Bengaluru,South,,SILVER,PERSONAL STYLING,PKG-PS-203,1,-93.24,0.0,CREDIT CARD,Attended,4.2,5
+BKG-30189,2025-11-19,New Delhi,North,MEM-2012,silver,Fitness Studio ,PKG-FS-403,1,61.32,0.0,Credit Card,No-Show,4.0,5
+BKG-30918,03/07/2025,Mumbai,West, MEM-2010 ,Platinum,WELLNESS & SPA,PKG-WS-101,1,$136.49,0.1,UPI,attended,4.7,0
+BKG-30610,"Jul 05, 2025",Delhi,,MEM-2316,silver,Home Consultation,PKG-HC-502, 1 ,388.34,0.0,Debit Card,attended,4.2,2
+BKG-30864,"Jul 03, 2025",Pune,West,,Platinum,Home Consultation,PKG-HC-503,1,124.71,0.15,UPI,Attended,4.8,2
+BKG-30504,2025-09-30,Pune,West,MEM-2271,Gold ,Fitness studio,PKG-FS-402,1,108.51,0.1,Credit Card,Attended,4.7,0
+BKG-30229,2025-01-10,Hyderabad,South,MEM-2116,Gold,Home Consultation,PKG-HC-501,1,206.44,0.15,UPI,ATTENDED,4.8,3
+BKG-31100,"Jun 04, 2025",Pune,West, MEM-2332 ,Silver,fitness studio,PKG-FS-402,2,109.28,10,UPI,No-Show,,2
+BKG-30186,30/11/2025,Bengaluru,South,MEM-2204,Platinum,Home Consultation,PKG-HC-502,1,397.56,0.1,Pay at Venue,No-Show,4.5,3
+BKG-31181,2025-08-02,Bangalore,South,MEM-2258,Silver,Wellness & Spa,PKG-WS-101,3,136.3,150,UPI,ATTENDED,4.5,5
+BKG-30946,2025/03/13,delhi,North,MEM-2202,gold,fitness studio,PKG-FS-402,2,113.01,0.0,,attended,4.1,5
+BKG-31187,2025/11/18,Pune,West,MEM-2002,Standard,Personal Styling,PKG-PS-203,1,94.75,0.0,UPI,Attended,4.9,2
+BKG-30620,2025-04-19,Pune,West,,Gold,Wellness & Spa,PKG-WS-103,5,83.32,0.15,UPI,Attended,4.4,2
+BKG-30679,2025-11-29,Hyderabad,South,MEM-2214,, Wellness & Spa ,PKG-WS-101,1,-134.31,0.3,UPI,Attended,4.1,0
+BKG-30328,2025-06-18,Pune,West,MEM-2220,Silver,WELLNESS & SPA,PKG-WS-102,4,260.82,-0.1,Pay at Venue,Attended,,2
+BKG-30342,05/01/2025,Bengaluru,South,,silver,PERSONAL STYLING,PKG-PS-203,3,96.28,0.1,,attended,4.7,
+BKG-30727,2025-09-26,Mumbai,West, MEM-2043 ,Gold ,PERSONAL STYLING,PKG-PS-201,5,182.37,0.1,UPI,Attended,3.5,7
+BKG-30713,"Jul 16, 2025",Pune,West,MEM-2057,Silver,Fitness Studio ,PKG-FS-401,4,34.38,0.15,Debit Card,Cancelled,4.4,0
+BKG-30358,2025-03-22,Mumbai,West,,Gold ,Home Consultation,PKG-HC-502,three,392.6,0.0, UPI ,Attended,4.1,1
+BKG-31010,2025-10-31,Delhi,North,MEM-2324,Gold,Tech Repair,PKG-TR-303,3,45.11,0.05,Pay at Venue,Attended,4.0,5
+BKG-30573,19/01/2025,MUMBAI,,MEM-2219,Silver,Tech Repair,PKG-TR-303,3,47.09,10,Credit Card,Attended,4.9,2
+BKG-30757,"May 23, 2025",Bengaluru,South,MEM-2291,Silver,Fitness Studio ,PKG-FS-402,3,108.2,0.05,Credit Card,ATTENDED,4.8,3 days
+BKG-30329,2025/07/06, hyderabad ,, MEM-2169 ,Silver,Personal Styling ,PKG-PS-201,1,171.28,0.05,UPI,Attended,4.3,2
+BKG-30345,2025/11/13,Bengaluru,South, MEM-2289 ,silver,Tech Repair,PKG-TR-303,1,45.96,0.0,Pay at Venue,Rescheduled,4.8,0
+BKG-30319,04/12/2025,Mumbai,West,MEM-2104,Gold,Home Consultation,PKG-HC-501,1,215.45,0.05,UPI,NO-SHOW,5.0,3
+BKG-30419,2025-07-21,Pune,West,MEM-2307,Silver,Home Consultation,PKG-HC-501,5,208.95,0.05,Credit Card,Attended,4.8,3
+BKG-31146,20/07/2025,Mumbai,West,MEM-2087,Platinum,Home consultation,PKG-HC-501,2,219.75,0.15,Digital Wallet,attended,5.0,0
+BKG-30968,24/12/2025,Bengaluru,South,MEM-2154,,Fitness Studio,PKG-FS-402,1,111.94,0.05,Debit Card,Attended,4.8,3
+BKG-30735,2025-05-13,Mumbai,West,MEM-2303,Gold,wellness & spa,PKG-WS-101,1,139.94,0.15,Pay at Venue,Rescheduled,4.6,2
+BKG-30165,29/08/2025,Mumbai,West,MEM-2072,Platinum,home consultation,PKG-HC-503,2,126.51,0.2,Credit Card,Attended,5.0,0
+BKG-30765,2025-05-14,Hyderabad,South,MEM-2095,Silver,Tech Repair,PKG-TR-302,1,156.23,0.2,Credit Card,Cancelled,5.0,0
+BKG-30631,2025-06-25,Bengaluru,South,MEM-2174,Gold ,Fitness Studio,PKG-FS-403,1,57.42,0.15,UPI,Attended,4.7,
+BKG-30177,2025-05-18,Mumbai,,MEM-2087,Standard,Wellness & Spa,PKG-WS-103,6,84.84,0.2,UPI,Attended,4.2,2
+BKG-31136,"Apr 03, 2025", BANGALORE ,South,MEM-2053,Silver,WELLNESS & SPA,PKG-WS-101,1,143.31,0.05, UPI ,Attended,4.4,5
+BKG-30321,18/02/2025,MUMBAI,West,MEM-2251,Silver,Wellness & Spa,PKG-WS-103,1,84.04,0.1,Debit Card,Attended,4.3,3
+BKG-31019,2025-06-04,MUMBAI,West,MEM-2279,Silver,Personal Styling,PKG-PS-201,1,178.84,0.0,Debit Card,Attended,4.7,-2
+BKG-30685,2025-04-22,Bengaluru,South,MEM-2231,Silver,Tech Repair,PKG-TR-302,1,148.37,0.0,UPI,Attended,,5
+BKG-31044,2025-11-11,Bengaluru,South,MEM-2118,Gold,Tech Repair,PKG-TR-303,two,43.11,0.3,Credit Card,No-Show,3.3,7 days
+BKG-30903,"Feb 07, 2025", BANGALORE ,South,MEM-2316,Platinum,WELLNESS & SPA,PKG-WS-102,2,-268.79,0.15,Digital Wallet,Attended,3.1,
+BKG-30306,2025-01-30,delhi,North,MEM-2124,Gold,Wellness & Spa,PKG-WS-103,1,82.95,0.0,UPI,attended,4.6,0
+BKG-30663,2025-10-04,Mumbai,West, MEM-2029 ,Gold,Fitness studio,PKG-FS-402,2,110.4,0.0,UPI,Attended,5.0,1
+BKG-31052,2025-12-30,HYDERABAD,South,MEM-2273,Standard,Home Consultation,PKG-HC-501,1,212.02,0.25,Pay at Venue,Attended,4.8,0
+BKG-31119,24/07/2025,Mumbai,West,,Silver,wellness & spa,PKG-WS-101,1,,99,Digital Wallet,attended,5.0,0
+BKG-30389,"Nov 29, 2025",New Delhi,North,MEM-2174,Silver,Home Consultation,PKG-HC-502,1,380.32,0.05,UPI,Attended,4.8,5 days
+BKG-30714,2025-06-22,Mumbai,West, MEM-2167 ,platinum,TECH REPAIR,PKG-TR-302,8,147.35,15%,UPI,Attended,3.3,5
+BKG-30972,2025-02-25,Mumbai,West,MEM-2337,Platinum,Tech Repair,PKG-TR-301,1,62.9,0.0,Venue,attended,,1
+BKG-30678,2025-01-05,Mumbai,West,MEM-2008,standard,WELLNESS & SPA,PKG-WS-101,1,136.17,0.1,Credit Card,No-Show,4.8,1
+BKG-30180,2025-03-21,Delhi,North,MEM-2069,SILVER, Tech Repair,PKG-TR-301,2,67.92,0.2,,Attended,4.5,5
+BKG-30341,21/06/2025,Bengaluru,South,MEM-2027,Gold,Fitness Studio,PKG-FS-401,1,36.62,0.2,Pay at Venue,attended,4.2,3
+BKG-30092,2025-06-19,Mumbai,West,MEM-2111,Platinum,Home Consultation,PKG-HC-503,2,123.51,,Pay at Venue,Attended,5.0,0 days
+BKG-31197,2025-05-01,Bangalore,South,MEM-2159,Gold,Personal Styling ,PKG-PS-202,4,320.36,0.0,UPI,Attended,4.9,1
+BKG-30460,2025-06-18,NEW DELHI,North,MEM-2327,Standard,Home Consultation,PKG-HC-501,1,202.03,0.1,Pay at Venue,Attended,3.7,7
+BKG-30810,11/06/2025,Bengaluru,South, MEM-2091 , STANDARD,Wellness & Spa,PKG-WS-101,3,134.68,0.0,Credit Card,Attended,5.0,1
+BKG-30921,2025-09-16,Bengaluru,South, MEM-2265 ,Silver,Fitness studio,PKG-FS-402,1,109.67,0.0,UPI,rescheduled,3.8,2
+BKG-30749,2025-06-01, BANGALORE ,South,MEM-2028,Standard,Tech Repair,PKG-TR-301,1,63.41,0.2,UPI,Rescheduled,4.2,0
+BKG-30898,23/05/2025,pune,West,MEM-2137,Silver,Home Consultation,PKG-HC-502,5,371.75,0.1,UPI,Attended,4.9,3
+BKG-30575,2025-08-28, mumbai ,,MEM-2164,Silver,Personal Styling,PKG-PS-203,-2,$96.64,0.05,Digital Wallet,Attended,3.4,5
+BKG-30507,2025-07-07,Pune,West, MEM-2211 ,Silver,Home Consultation,PKG-HC-501,4,218.51,0.15,UPI,Attended,4.8,2
+BKG-30351,2025-12-15,Pune,West,MEM-2096,,Fitness Studio,PKG-FS-402,2,107.05,0.0,UPI,ATTENDED,4.3,5
+BKG-30173,,Bengaluru,South,MEM-2031,Gold,Home consultation,PKG-HC-501,4,211.98,0.2,UPI,Cancelled,4.1,3
+BKG-30701,2025-06-25, PUNE ,, MEM-2306 ,Silver,wellness & spa,PKG-WS-102,2,254.6,5%,Pay at Venue,attended,4.6,0
+BKG-30796,"May 19, 2025",Hyderabad,South,MEM-2234,Silver,Wellness & Spa,PKG-WS-101,4,135.84,0.2,Pay at Venue,attended,,1
+BKG-30255,2025-05-18,delhi,North, MEM-2092 ,Gold,fitness studio,PKG-FS-401,1,35.09,0.2,Credit Card,no-show,5.0,0
+BKG-30044,2025-12-09,Pune,West,MEM-2219,Gold,Tech Repair,PKG-TR-302,3,143.78,0.0,Credit Card,Attended,4.7,3
+BKG-30069,2025/09/04,New Delhi,North,MEM-2117,Silver,Wellness & Spa,PKG-WS-102,three,264.83,0.0,UPI,Attended,4.4,1
+BKG-30094,2025-10-17,Bengaluru,South,MEM-2177,Gold,Personal Styling,PKG-PS-203,3,93.25,0.1,CC,Attended,4.8,2
+BKG-30156,27/08/2025,Pune,West,MEM-2225,Gold,Tech Repair,PKG-TR-303,3,-45.33,0.05,,No-Show,5.0,1
+BKG-30271,2025-11-03,Delhi,North,MEM-2338,Standard,Personal Styling,PKG-PS-203,6,$94.95,0.1,UPI,Attended,5.0,3
+BKG-30513,2025-04-08,Pune,West,MEM-2118,Silver,Personal Styling ,PKG-PS-202,2,311.04,0.15,UPI,Rescheduled,4.4,5
+BKG-31086,2025-05-26,Mumbai,West,,Gold ,Personal Styling,PKG-PS-202,2,329.41,0.0,Credit Card,Attended,4.4,10
+BKG-30019,12/08/2025,Pune,West, MEM-2153 ,gold,Personal Styling,PKG-PS-203,2,91.27,0.15,upi,attended,3.3,
+BKG-30292,2025/01/10,Bengaluru,South,MEM-2184,Gold,Tech Repair,PKG-TR-301,2,68.04,0.05,UPI,Attended,,3
+BKG-31110,17/10/2025,Bengaluru,,MEM-2099,Silver,Wellness & Spa,PKG-WS-101,1,141.6,0.1,Debit Card,no-show,4.8,2 days
+BKG-30012,2025-03-01,Pune,West,MEM-2052,Standard,Wellness & Spa,PKG-WS-101,3,141.17,0.2,Digital Wallet,Attended,4.6,0
+BKG-30931,2025-07-21,New Delhi,North,MEM-2143,Silver,Wellness & Spa,PKG-WS-103,1,88.79,0.15,UPI,Attended,4.2,3
+BKG-30340,23/03/2025,Mumbai,West,MEM-2337,Gold,wellness & spa,PKG-WS-102,2,262.98,0.0,Debit Card,Attended,4.2,1
+BKG-30885,21/12/2025,Hyderabad,South,MEM-2286,Silver,Home Consultation,PKG-HC-501,3,199.63,0.2,pay at venue,Attended,,1
+BKG-30648,04/02/2025,Mumbai,West,MEM-2187,Silver,Fitness Studio,PKG-FS-401,3,36.66,0.15,UPI,Attended,4.3,0
+BKG-30808,2025-12-27,Delhi,North,MEM-2219,SILVER,Wellness & Spa,PKG-WS-101,3,135.13,0.1,Digital Wallet,Attended,4.8,0
+BKG-30782,10/08/2025, mumbai ,West,MEM-2320,Gold,Tech Repair,PKG-TR-301,2,68.24,0.05,Credit Card,Attended,3.9,7
+BKG-30768,"Jun 25, 2025",Mumbai,West,MEM-2341,Silver,Home Consultation,PKG-HC-502,5,371.53,,Credit Card,No-Show,3.7,1
+BKG-30203,"Dec 01, 2025", BANGALORE ,South,,platinum,Home Consultation,PKG-HC-501,1,215.41,0.2,UPI,Attended,,0
+BKG-30657,"Apr 05, 2025",Pune,West,,Standard,Home Consultation,PKG-HC-501,3,$212.86,0.0,UPI,Attended,4.2,0 days
+BKG-31164,2025-05-15,Mumbai,West,MEM-2270,,Tech Repair,PKG-TR-302,5,148.38,0.0,Pay at Venue,Attended,-1.0,1
+BKG-31200,14/07/2025,Bengaluru,South,MEM-2319,Gold,Personal Styling,PKG-PS-203,3,97.8,0.0,Credit Card,attended,4.5,5
+BKG-30283,2025-08-07,Delhi,North,MEM-2155,standard,Fitness Studio,PKG-FS-401,2,36.71,0.1,UPI,Attended,4.2,1
+BKG-30490,"Jun 25, 2025",bengaluru,South,MEM-2004,Platinum,Wellness & Spa,PKG-WS-103,3,81.59,0.0,UPI,Rescheduled,4.7,2
+BKG-30403,2025-11-24,Bengaluru,South,MEM-2229,Standard,Tech Repair,PKG-TR-301,0,63.34,0.0,UPI,cancelled,4.3,5
+BKG-30026,2025-12-15,Pune,West, MEM-2042 ,Platinum,Fitness Studio,PKG-FS-402,2,112.67,0.0,Credit Card,Attended,4.8,3
+BKG-30608,2025-10-10, BANGALORE ,South,MEM-2077,Standard,Fitness Studio,PKG-FS-403,1,61.09,0.25,Credit Card,Attended,4.6,0
+BKG-31096,13/07/2025,Bengaluru,South,MEM-2265,Gold,Fitness Studio,PKG-FS-401,1,$35.73,0.05,Credit Card,Attended,4.7,1
+BKG-31060,2025-04-07,pune,West,MEM-2311,Standard,Fitness Studio,PKG-FS-403,2,60.54,0.0,,ATTENDED,3.8,0
+BKG-30297,2025-02-24,Mumbai,West, MEM-2070 ,Gold ,Personal Styling,PKG-PS-202,2,327.96,0.0,UPI,Attended,,2
+BKG-30986,13/02/2025,Pune,West,MEM-2289,Standard,home consultation,PKG-HC-501,2,$207.17,0.0,Debit Card,Attended,4.7,2
+BKG-30181,2025-05-29,NEW DELHI,,MEM-2112,Silver,Home consultation,PKG-HC-501,4,203.35,20,UPI,Attended,5.0,1
+BKG-30699,2025-03-21,delhi,North,MEM-2091,Silver,Fitness Studio,PKG-FS-402,0,107.98,0.05,Credit Card,Cancelled,4.3,0
+BKG-31066,2025/12/18,Hyderabad,South,MEM-2078,Silver,Tech Repair,PKG-TR-303,3,45.32,-0.1,Credit Card,No-Show,5.0,1
+BKG-30349,2025-06-23, mumbai ,West,MEM-2035,SILVER,Personal Styling,PKG-PS-202,2,332.94,,Credit Card,No-Show,4.9,3
+BKG-31041,29/12/2025,Hyderabad,South,MEM-2233,Gold,Tech Repair,PKG-TR-301,1,67.69,,Debit Card,ATTENDED,4.9,0
+BKG-30845,2025-04-10,Hyderabad,South,MEM-2224,Silver,Wellness & Spa,PKG-WS-103,three,80.84,-0.1,,attended,2.9,10
+BKG-31002,2025-10-28,Bengaluru,South,MEM-2306,Silver,PERSONAL STYLING,PKG-PS-203,2,97.44,0.05,Pay at Venue,attended,3.6,10
+BKG-30462,2025-06-28,Mumbai,West,MEM-2010,silver,Tech Repair,PKG-TR-303,4,44.62,0.0,Pay at Venue,Attended,,0
+BKG-30953,2025-02-04,Mumbai,West,MEM-2124,,Fitness Studio,PKG-FS-401,2,34.13,0.3,Credit Card,Attended,4.0,
+BKG-30474,2025-06-26,Mumbai,West,MEM-2148,silver,Personal Styling,PKG-PS-203,2,94.76,,Credit Card,attended,4.5,3
+BKG-30325,"Jan 26, 2025",Hyderabad,South,MEM-2078,Gold,Personal Styling,PKG-PS-203,2,91.28,0.15,UPI,Attended,5.0,2
+BKG-30484,24/05/2025,pune,West,MEM-2031,Standard,Personal Styling,PKG-PS-202,3,325.05,0.1,Pay at Venue,Attended,4.5,3
+BKG-31137,2025-01-01,Bengaluru,South,MEM-2110,Platinum,Fitness Studio,PKG-FS-403,3,61.03,0.15,Debit Card,Attended,0.0,1
+BKG-30705,24/04/2025,Bengaluru,South,MEM-2346,Gold,Home Consultation,PKG-HC-502,2,396.23,0.1,Credit Card,Attended,5.0,1
+BKG-30222,2025-08-27,Pune,West,MEM-2099,Gold ,Tech Repair,PKG-TR-303,3,-43.25,0.2,UPI,Attended,4.3,1
+BKG-30105,2025-03-14,Bengaluru,South,MEM-2114,Silver,Home consultation,PKG-HC-503,1,124.18,0.2,Pay at Venue,No-Show,5.0,
+BKG-31102,2025-11-24,Mumabi,West,MEM-2246,Gold ,Fitness Studio ,PKG-FS-403,4,62.35,0.25,Debit Card,No-Show,4.0,2
+BKG-31133,2025-05-10,HYDERABAD,South,MEM-2002,Silver,Fitness Studio,PKG-FS-403,5,60.97,0.0,Digital Wallet,Attended,4.1,1 days
+BKG-30696,2025-08-20,Pune,West,MEM-2169,Gold,Tech Repair,PKG-TR-301,3,$63.80,15%,Credit Card,attended,4.8,0
+BKG-30531,"Sep 25, 2025",Delhi,North,MEM-2134,,fitness studio,PKG-FS-401,4,35.16,0.0,Digital Wallet,Attended,3.9,2
+BKG-30739,"Oct 17, 2025",Bengaluru,South,MEM-2186,Gold ,Fitness Studio ,PKG-FS-401,1,34.98,0.05,pay at venue,Attended,4.5,3
+BKG-30036,2025-02-18,Bengaluru,, MEM-2256 ,Gold,Personal Styling,PKG-PS-201,2,177.15,0.0,digital wallet,Attended,5.0,2
+BKG-30891,2025-01-19,bengaluru,South,MEM-2165,Standard,Tech Repair,PKG-TR-301,1,63.72,0.0,Debit Card,attended,4.3,2
+BKG-30475,2025-11-25,Pune,, MEM-2302 ,Gold,Personal Styling ,PKG-PS-201,2,185.57,0.25,Credit Card,rescheduled,3.0,7
+BKG-30756,2025-11-12,Mumbai,West,MEM-2342,Silver,Wellness & Spa,PKG-WS-102,1,271.99,0.1,Debit Card,Attended,5.0,1
+BKG-30767,2025-09-15,NEW DELHI,North,MEM-2152,Platinum,Fitness Studio,PKG-FS-402,1,113.65,0.0,UPI,Cancelled,3.8,5
+BKG-30613,"Jul 13, 2025", BANGALORE ,South,,SILVER,Tech Repair,PKG-TR-302,2,151.55,0.2, UPI ,rescheduled,4.1,2
+BKG-30182,"Jul 06, 2025",Pune,West,MEM-2026,Gold,Personal Styling,PKG-PS-202,4,326.1,0.15,Pay at Venue,Cancelled,4.5,2
+BKG-31032,2025-02-01,Hyderabad,South, MEM-2146 ,,Personal Styling,PKG-PS-201,5,179.97,20%,UPI,no-show,3.7,5
+BKG-30752,2025-03-25,Bengaluru,South,MEM-2261,Gold,Tech Repair,PKG-TR-301,3,65.92,5,Digital Wallet,Attended,3.2,14
+BKG-31155,01/11/2025,Hyderabad,South,MEM-2041,Gold,Personal Styling,PKG-PS-201,4,180.51,0.1, UPI ,Attended,4.2,10
+BKG-30489,27/09/2025,Bengaluru,South,MEM-2075,Silver,Home Consultation,PKG-HC-503,3,130.49,,UPI,Rescheduled,4.1,3
+BKG-30495,2025-02-08,pune,West,MEM-2078,Silver,personal styling,PKG-PS-203,1,94.28,30,Credit Card,Attended,4.1,2 days
+BKG-31126,30/12/2025,Mumbai,West,MEM-2074,Silver,Fitness Studio,PKG-FS-402,3,105.11,0.1,Debit Card,Attended,4.6,0
+BKG-30022,2025-02-05,Hyderabad,South,MEM-2100,silver,Tech Repair,PKG-TR-301,1,67.22,0.15,,ATTENDED,4.3,1
+BKG-30557,2025-06-21,Bangalore,South, MEM-2164 ,Gold,Home Consultation,PKG-HC-503,2,130.36,0.0,UPI,Attended,3.1,14
+BKG-30842,2025/05/11,Mumbai,West,,Standard,personal styling,PKG-PS-201,5,,0.0,UPI,No-Show,,2
+BKG-30649,"Jan 06, 2025",bengaluru,South,MEM-2013,Gold,TECH REPAIR,PKG-TR-301,5,63.31,0.0,UPI,Attended,,
+BKG-30722,"Dec 20, 2025",MUMBAI,West,MEM-2205,Silver,home consultation,PKG-HC-503,1, 120.56 ,20,Pay at Venue,Attended,4.5,1
+BKG-30196,2025/01/21, PUNE ,West,MEM-2116,Silver,personal styling,PKG-PS-202,4,330.98,0.05,UPI,Attended,4.9,1
+BKG-30545,2025-07-23,Bengaluru,South,MEM-2120,Silver,Tech Repair,PKG-TR-302,5,152.02,-0.1,Debit Card,ATTENDED,4.2,2
+BKG-30110,,Mumbai,West, MEM-2255 ,Silver,Wellness & Spa,PKG-WS-102,2,272.26,0.0,Pay at Venue,Attended,5.0,1
+BKG-31159,2025-08-29,Mumbai,West,MEM-2241,Silver,Tech Repair,PKG-TR-301,2,68.13,0.1,credit card,Attended,4.5,2
+BKG-31121,,Hyderabad,South,MEM-2209,Silver,Wellness & Spa,PKG-WS-102,1,254.42,15%,UPI,Attended,,3
+BKG-30472,2025-03-28, BANGALORE ,South,MEM-2158,standard,Fitness Studio,PKG-FS-403,1,$60.26,0.15,Digital Wallet,no-show,4.7,3
+BKG-30223,2025-02-11,Bengaluru,South,MEM-2061,Platinum,Wellness & Spa,PKG-WS-102,500,269.94,0.0,UPI,Attended,4.4,3
+BKG-31040,2025-07-13,pune,West,MEM-2049,Gold,Tech Repair,PKG-TR-301,-2,66.6,10,Credit Card,ATTENDED,3.8,7
+BKG-30748,2025-12-02,Delhi,North,MEM-2179,Platinum,Tech Repair,PKG-TR-301,2,64.38,0.0,Debit Card,Attended,4.6,
+BKG-30816,2025/02/28,Delhi,North, MEM-2185 ,Gold,Fitness Studio ,PKG-FS-401,3,35.6,0.15,Credit Card,Attended,0.0,2
+BKG-30295,"Sep 14, 2025",Hyderabad,South,MEM-2320,Platinum,Personal Styling,PKG-PS-202,-1,312.49,0.0,pay at venue,ATTENDED,4.6,3 days
+BKG-30327,2025-12-11,Bengaluru,South,MEM-2226,Standard,Personal Styling,PKG-PS-201,1,180.44,0.1,UPI,Attended,4.7,2
+BKG-30881,2025-06-17,Delhi,North,MEM-2313,Platinum,Home Consultation,PKG-HC-502,1,389.2,0.0,Pay at Venue,Attended,3.3,7
+BKG-30913,2025-11-21,Hyderabad,,MEM-2319,platinum,Tech Repair,PKG-TR-301,1,66.88,0.15,Credit Card,Attended,3.6,7
+BKG-30071,01/01/2025,Bengaluru,South,MEM-2100,Platinum,Personal Styling,PKG-PS-202,1,313.08,0.0,UPI,No-Show,4.1,3
+BKG-30087,2025/03/16,Pune,West,MEM-2178,Silver,Tech Repair,PKG-TR-302,1,152.95,0.1,UPI,Attended,5.0,0
+BKG-30155,2025-12-08,Mumbai,West,MEM-2283,standard,Tech Repair,PKG-TR-302,1,151.76,0.0,,Attended,5.0,1
+BKG-31099,2025-11-05,Mumbai,West,MEM-2212,Gold,Tech Repair,PKG-TR-301,5,64.49,0.15,UPI,Attended,,2
+BKG-30784,08/12/2025,pune,West,MEM-2140,Gold,PERSONAL STYLING,PKG-PS-201,5,$173.49,0.1,UPI,Attended,,0
+BKG-30334,2025-12-24,pune,West,MEM-2092,Standard,Fitness Studio,PKG-FS-402,2,105.78,10%,Credit Card,attended,4.9,1
+BKG-30831,2025-06-24,NEW DELHI,,MEM-2236,Silver,Fitness Studio,PKG-FS-401,2,36.47,0.0,debit card,Attended,4.9,
+BKG-30976,2025-12-29,Hyderabad,South,MEM-2027,Standard,Fitness Studio,PKG-FS-401,4,33.79,,Pay at Venue,cancelled,4.1,
+BKG-30330,02/04/2025,Mumbai,West,MEM-2108,Standard,Home Consultation,PKG-HC-503,1,127.46,0.05,Debit Card,Attended,2.9,7
+BKG-30127,2025-10-24,Mumabi,West,MEM-2031,Platinum,Tech Repair,PKG-TR-302,1,144.51,-0.1,digital wallet,Cancelled,4.3,0
+BKG-30017,2025-08-03,hyd,,MEM-2224,Platinum,Personal Styling,PKG-PS-201,1,181.72,0.25,UPI,Attended,4.3,2
+BKG-31153,2025-10-01, BANGALORE ,South,MEM-2326,Silver,Tech Repair,PKG-TR-301,1,$62.94,0.2,Credit Card,Attended,3.0,14
+BKG-31059,"Jan 11, 2025",Mumbai,West,MEM-2257,Silver,Home Consultation,PKG-HC-501,2,213.95,150, UPI ,Attended,4.5,
+BKG-31088,2025-03-07,Mumbai,West,MEM-2096,Gold,Tech Repair,PKG-TR-302,4,146.32,0.2,Credit Card,Attended,3.6,3
+BKG-31191,2025-09-15,Pune,West,MEM-2154,Silver,Home Consultation,PKG-HC-502,1,374.13,0.05,Credit Card,Attended,4.0,10
+BKG-30296,2025-03-26,Bengaluru,South,MEM-2015,Gold,Tech Repair,PKG-TR-301,1,64.15,,Pay at Venue,Attended,,0
+BKG-31070,2025/02/14,Pune,West,MEM-2233,Silver,Tech Repair,PKG-TR-302,1,149.51,0.0,Credit Card,Attended,4.4,3
+BKG-30323,,Mumbai,West,MEM-2215,Silver,Personal Styling,PKG-PS-203,1,95.73,0.0,Credit Card,Attended,5.0,3
+BKG-30738,2025-04-29,Bengaluru,South,MEM-2288,Gold,Home consultation,PKG-HC-501,3,219.65,0.0,Digital Wallet,Attended,4.8,1
+BKG-30771,2025-07-30,Mumbai,West,MEM-2163,Gold,Wellness & Spa,PKG-WS-103,4,82.82,,Debit Card,Attended,5.0,1
+BKG-31013,2025-03-20,Mumbai,West,MEM-2322,Silver,Personal Styling,PKG-PS-201,1,187.03,0.0,Digital Wallet,attended,4.4,3
+BKG-30818,2025-07-28,Bengaluru,South,MEM-2037,silver,Fitness Studio,PKG-FS-403,2,$57.78,0.0, UPI ,Attended,4.4,1
+BKG-31095,2025-07-12,Delhi,North,MEM-2339,Standard,Home Consultation,PKG-HC-503,4,121.41,0.1,Digital Wallet,ATTENDED,4.7,1
+BKG-30398,2025-07-26,Pune,West,MEM-2236,Platinum,Tech Repair,PKG-TR-301,1,,0.1,UPI,Attended,5.0,1
+BKG-30239,2025/01/02, PUNE ,West,MEM-2127,platinum,Tech Repair,PKG-TR-303,2,45.01,0.05,UPI,Attended,3.1,
+BKG-30634,2025-11-27,Mumbai,West,MEM-2205,Gold,PERSONAL STYLING,PKG-PS-203,1,$96.63,0.1, UPI ,Attended,5.0,0
+BKG-30665,2025-08-30,Pune,West,MEM-2147,Platinum,Fitness studio,PKG-FS-403,3,58.48,0.3,UPI,attended,4.8,5 days
+BKG-30101,2025/01/15,Mumabi,West,MEM-2196,Platinum,Fitness Studio,PKG-FS-401,2,33.3,0.1,UPI,Attended,5.0,0
+BKG-31061,2025-09-16, PUNE ,West,MEM-2017,Silver,Home Consultation,PKG-HC-502,2,401.66,0.05,Digital Wallet,rescheduled,3.6,3
+BKG-30682,2025-06-19,Bengaluru,South,MEM-2333,Platinum,Fitness Studio,PKG-FS-401,2,35.17,0.2,Debit Card,cancelled,4.9,
+BKG-30207,2025-13-45,Bengaluru,South,MEM-2323,Gold,Fitness Studio,PKG-FS-403,1,62.62,0.05,Pay at Venue,attended,4.3,1
+BKG-30829,,Bengaluru,South,MEM-2136,Silver,Fitness Studio,PKG-FS-401,3,36.58,0.15,UPI,Cancelled,4.2,7
+BKG-30632,2025-02-27,Pune,West,MEM-2026,Gold,Fitness Studio,PKG-FS-401,1,$34.21,0.0,,No-Show,4.4,3
+BKG-30729,2025-13-45,Mumbai,West,MEM-2014,Gold ,Wellness & Spa,PKG-WS-101,1,137.96,0.2,Credit Card,attended,4.4,3
+BKG-30599,2025-11-25,bengaluru,South,MEM-2062,Silver,Home consultation,PKG-HC-501,1, 214.00 ,0.15,Debit Card,Attended,5.0,0
+BKG-30045,2025/12/12,Hyderabad,South,MEM-2125,Gold,Home Consultation,PKG-HC-501,1,205.21,0.15,UPI,Attended,3.0,14
+BKG-30801,2025-07-09,Mumbai,West,MEM-2107,Silver,Wellness & Spa,PKG-WS-101,6,139.52,99,upi,No-Show,4.0,2
+BKG-30872,16/07/2025,Delhi,North,MEM-2291,Gold,Home Consultation,PKG-HC-501,1,202.47,0.05,Wallet,Attended,3.5,5
+BKG-30375,2025-02-30,Bengaluru,South,MEM-2181,Standard,Wellness & Spa,PKG-WS-102,2,256.2,0.05,Credit Card,Attended,,7
+BKG-30383,2025-01-21,Delhi,North,MEM-2080,Gold,Wellness & Spa,PKG-WS-101,8,142.57,0.15,Debit Card,Cancelled,5.0,1
+BKG-30204,2025-04-07,Pune,West,MEM-2118,gold,Home Consultation,PKG-HC-502,2,391.49,-0.1,upi,Attended,7.5,7
+BKG-30133,2025-10-13,pune,West,MEM-2341,Gold,Home Consultation,PKG-HC-503,999,120.54,0.1,Pay at Venue,Attended,4.1,2
+BKG-30656,19/10/2025,Mumbai,West,MEM-2294,Gold,Tech Repair,PKG-TR-301,2,64.9,0.05,UPI,Attended,4.8,3
+BKG-30210,2025-02-30,Hyderabad,South,MEM-2163,Gold,Tech Repair,PKG-TR-303,5,44.12,0.15,Credit Card,Attended,2.5,7
+BKG-30562,2025-03-16,Mumbai,West,MEM-2165,Silver,Wellness & Spa,PKG-WS-101,1,145.68,0.0,Debit Card,cancelled,4.7,5
+BKG-30952,2025-10-20,Pune,West,MEM-2074,SILVER,Personal Styling,PKG-PS-201,1,-179.35,0.05,Pay at Venue,Attended,5.0,0
+BKG-30820,17/03/2025,New Delhi,North,MEM-2158,Platinum,Home Consultation,PKG-HC-501,1,200.06,,Digital Wallet,NO-SHOW,4.7,0 days
+BKG-30868,2025-02-21,Delhi,North,MEM-2204, STANDARD,Tech Repair,PKG-TR-302,1,143.65,0.0,Debit Card,Attended,5.0,0
+BKG-30467,2025-04-27,Delhi,North,MEM-2120,SILVER,Home consultation,PKG-HC-502,4,404.22,0.15,PAY AT VENUE,No-Show,4.1,5
+BKG-30430,"Jun 07, 2025",Bengaluru,South,MEM-2054, STANDARD,TECH REPAIR,PKG-TR-302,1,151.71,0.1,Credit Card,Attended,4.4,0
+BKG-30158,16/05/2025,Bengaluru,South,MEM-2026,Platinum,Personal Styling,PKG-PS-203,2,91.98,0.1,Credit Card,Attended,4.1,2
+BKG-30951,2025-01-10,Bengaluru,South,MEM-2307,Gold ,Tech Repair,PKG-TR-303,2,,0.1,UPI,RESCHEDULED,4.3,1
+BKG-30136,2025-07-19,Mumbai,West,MEM-2056,Platinum,Home Consultation,PKG-HC-502,-4,377.74,0.05,credit card,attended,5.0,0
+BKG-30356,"Sep 09, 2025",Mumbai,West,MEM-2260,Silver,Fitness Studio,PKG-FS-401,8,,0.05,Digital Wallet,Attended,5.0,1
+BKG-30826,16/01/2025,Delhi,North,,Silver,personal styling,PKG-PS-202,8,308.5,0.2,Debit Card,attended,4.7,0
+BKG-31083,2025-05-08,Mumbai,West,,SILVER,Wellness & Spa,PKG-WS-101,1, 145.94 ,0.0,UPI,Attended,4.2,0
+BKG-30399,2025-01-12,delhi,North,MEM-2343,Gold,Home Consultation,PKG-HC-503, 2 ,128.27,0.0,DC,Attended,3.7,14
+BKG-31049,"Mar 01, 2025",Delhi,North, MEM-2340 ,Silver,Personal Styling,PKG-PS-201,4,174.18,0.0,UPI,attended,4.8,3
+BKG-30963,2025-10-17, mumbai ,West,,Platinum,Tech Repair,PKG-TR-303,2,45.96,0.05,UPI,Rescheduled,4.6,1
+BKG-30081,2025/07/22,Bengaluru,South,MEM-2026,Gold,Fitness Studio ,PKG-FS-402,4,111.76,0.2,Credit Card,Attended,4.4,5
+BKG-30625,"Oct 09, 2025",pune,West,MEM-2128,Gold,Personal Styling,PKG-PS-202,3,326.76,0.15,,Attended,2.8,14
+BKG-30446,26/06/2025,Bangalore,South,MEM-2130,silver,Wellness & Spa,PKG-WS-102,500,262.87,0.0,Digital Wallet,no-show,3.1,10
+BKG-30927,2025-10-09,Bengaluru,South,MEM-2190,Gold,Fitness Studio,PKG-FS-402,2,109.75,0.1,Digital Wallet,attended,4.6,2 days
+BKG-30809,26/10/2025,bengaluru,South,MEM-2333,,Tech Repair,PKG-TR-303,1,47.17,0.2,UPI,Attended,3.2,
+BKG-30422,2025-03-21,Delhi,,,Gold,Home Consultation,PKG-HC-503,3,119.06,0.15,UPI,attended,3.5,7
+BKG-30720,2025-08-30,pune,West,MEM-2012,Gold,Home Consultation,PKG-HC-501,1,202.11,0.2,CREDIT CARD,no-show,4.5,1
+BKG-30999,2025-09-18,Hyderabad,South,,platinum,Personal Styling,PKG-PS-202,2,333.69,0.0, UPI ,Attended,4.6,7 days
+BKG-30723,2025-05-31,Delhi,North,MEM-2108,Gold,Wellness & Spa,PKG-WS-103,4,88.83,,Pay at Venue,Attended,3.7,2
+BKG-31089,2025-02-27,Bangalore,South,MEM-2133,standard,Wellness & Spa,PKG-WS-101,3,140.38,0.0,Wallet,Attended,4.6,1
+BKG-30088,22/09/2025,Bengaluru,South,MEM-2323, STANDARD,Personal Styling,PKG-PS-201,1,173.13,0.05,Debit Card,Attended,4.1,5
+BKG-30537,14/04/2025,Mumbai,West,MEM-2278,Platinum,Tech Repair,PKG-TR-302,1,147.5,,Debit Card,Attended,5.0,-2
+BKG-30213,"Oct 03, 2025",Delhi,North,MEM-2210,Platinum, Wellness & Spa ,PKG-WS-102,1,253.21,0.2,debit card,attended,4.0,7
+BKG-30982,2025-02-23, mumbai ,West,MEM-2199,Silver,personal styling,PKG-PS-201,3,183.8,0.0,UPI,Cancelled,4.9,3
+BKG-31113,2025-09-22,Mumbai,West,MEM-2332,Gold,Personal Styling,PKG-PS-201,2,174.42,0.0, UPI ,No-Show,4.0,0
+BKG-30150,"Aug 14, 2025",Hyderabad,South,MEM-2013,Platinum,Wellness & Spa,PKG-WS-103,2,$85.65,0.25,Digital Wallet,Cancelled,4.5,2
+BKG-30636,2025-03-27,Hyderabad,South,MEM-2280,Platinum,Home Consultation,PKG-HC-503,3,126.16,0.1,Debit Card,Attended,4.5,
+BKG-30284,"May 10, 2025",Hyderabad,South,MEM-2123,Silver, Wellness & Spa ,PKG-WS-101,1,136.82,0.3,PAY AT VENUE,Attended,4.9,0
+BKG-30456,2025-09-10,Mumabi,West,MEM-2161,Gold,Wellness & Spa,PKG-WS-103,1,86.48,150,Digital Wallet,No-Show,4.0,7
+BKG-30603,09/03/2025,Mumbai,West,MEM-2034,Gold ,Home consultation,PKG-HC-501,1, 207.49 ,0.3,UPI,Attended,4.2,7
+BKG-30502,2025-12-27,Bengaluru,South,MEM-2206,Gold,Personal Styling ,PKG-PS-201,2,171.25,0.05,UPI,No-Show,5.0,0
+BKG-30508,2025-06-29,Pune,West,MEM-2006,Platinum,PERSONAL STYLING,PKG-PS-202,5,311.77,0.1, UPI ,Attended,4.9,3
+BKG-30645,2025-02-03,Pune,West,MEM-2245,Silver,Home Consultation,PKG-HC-503,2,129.73,0.1,credit card,Attended,3.8,10
+BKG-30717,"Feb 13, 2025",Pune,West,MEM-2037, STANDARD,Wellness & Spa,PKG-WS-101,1,135.27,0.0,Debit Card,Attended,3.2,14
+BKG-31117,31/07/2025,Pune,West,MEM-2152,gold,home consultation,PKG-HC-501,3,207.53,0.1,UPI,Attended,4.1,2
+BKG-31038,20/01/2025,Mumbai,West,MEM-2008,Silver, Wellness & Spa ,PKG-WS-101,2,137.3,,Credit Card,Attended,4.4,5
+BKG-30273,"Sep 01, 2025",Mumbai,West,MEM-2102,Gold,Fitness Studio,PKG-FS-403,1, 58.27 ,0.1,Digital Wallet,Attended,4.5,1
+BKG-30960,2025-04-09,HYDERABAD,South,MEM-2269,Silver,Wellness & Spa,PKG-WS-103,1,83.28,0.1,Credit Card,CANCELLED,5.0,0
+BKG-31173,2025-01-12,Delhi,North,MEM-2250,Gold,Wellness & Spa,PKG-WS-102,3,268.08,99,UPI,No-Show,4.7,3
+BKG-30350,2025-12-19,Mumbai,West,MEM-2228,Gold,Personal Styling ,PKG-PS-202,3,311.25,0.0,,Attended,5.0,
+BKG-30250,"May 11, 2025",delhi,North,MEM-2216,silver,Tech Repair,PKG-TR-303,4,46.43,0.25,,attended,3.9,3
+BKG-31124,2025-10-09,Bengaluru,South, MEM-2081 ,,Fitness Studio,PKG-FS-403,2,60.72,0.1,Pay at Venue,ATTENDED,4.9,1
+BKG-31065,2025-06-05,Bengaluru,South,MEM-2290,Standard,tech repair,PKG-TR-302,5,156.65,0.0,PAY AT VENUE,Attended,5.0,0
+BKG-30635,12/04/2025,Mumbai,West,MEM-2129,Gold,Wellness & Spa,PKG-WS-103,4,85.19,,pay at venue,ATTENDED,4.9,0
+BKG-30900,06/08/2025,Bengaluru,South, MEM-2294 ,Gold,Home Consultation,PKG-HC-502,1,394.79,0.0,UPI,Attended,,1
+BKG-31017,2025-06-21,Mumbai,West,MEM-2282,silver,Personal Styling,PKG-PS-203,1,$98.53,0.0,Debit Card,attended,,1
+BKG-30546,2025-03-28,Hyderabad,South,MEM-2040,Gold,Home Consultation,PKG-HC-501,1,203.39,0.15,Pay at Venue,attended,4.0,3
+BKG-30775,"Feb 02, 2025",Delhi,North,MEM-2248,Standard,Wellness & Spa,PKG-WS-103,1,84.37,0.25,UPI,Attended,4.3,2
+BKG-31139,2025-03-02,Pune,West,MEM-2296,Gold,Personal Styling,PKG-PS-201,2,171.06,0.1,Digital Wallet,ATTENDED,4.5,5
+BKG-30770,2025-12-05,Delhi,North,MEM-2112,SILVER,Home consultation,PKG-HC-502,1,405.18,0.1,Pay at Venue,attended,5.0,2
+BKG-31075,2025-09-04,Delhi,North,MEM-2308, STANDARD,Home Consultation,PKG-HC-501,1,218.15,0.0,Pay at Venue,attended,3.8,2
+BKG-30423,2025-02-26,bengaluru,South,MEM-2340,Gold,Fitness Studio,PKG-FS-401,4,$34.13,0.15,Credit Card,Attended,4.4,5
+BKG-30191,2025-03-28,Delhi,North, MEM-2059 ,Platinum,Fitness Studio,PKG-FS-402,1,105.92,0.05,upi,Rescheduled,4.9,0
+BKG-30854,19/05/2025,Mumabi,West,MEM-2283,Platinum,Personal Styling,PKG-PS-202,1,331.72,0.2,Digital Wallet,Cancelled,,1
+BKG-30107,"Jun 16, 2025", PUNE ,West,MEM-2127,Gold,TECH REPAIR,PKG-TR-301,1,65.19,10%,upi,Attended,4.4,2
+BKG-30669,2025/08/04,pune,West,MEM-2163,Silver,home consultation,PKG-HC-502,3,406.03,0.0,Digital Wallet,Attended,4.8,1
+BKG-31177,"Jun 25, 2025",MUMBAI,West,,Standard,Tech Repair,PKG-TR-303,1,45.79,10%,UPI,No-Show,3.8,1
+BKG-31129,"May 29, 2025",Mumbai,,MEM-2221,Gold,Wellness & Spa,PKG-WS-101,1,139.05,0.0,Debit Card,Attended,,7
+BKG-30799,2025-04-20,Hyderabad,South,MEM-2148,Silver,Home consultation,PKG-HC-501,1,215.26,0.0,UPI,Attended,3.7,7
+BKG-30643,2025-03-06,Mumabi,West,MEM-2220,Silver,Personal Styling,PKG-PS-201,three,175.15,0.0,UPI,Attended,4.2,10
+BKG-30338,2025-11-10,Delhi,North,MEM-2036,,Tech Repair,PKG-TR-302,2,,0.2,UPI,attended,4.7,1
+BKG-31031,"Jul 26, 2025",delhi,,MEM-2028,Gold,Tech Repair,PKG-TR-301,3,-64.68,99,Wallet,ATTENDED,4.7,3
+BKG-30865,2025-02-13,Bengaluru,South,MEM-2204,,Personal Styling,PKG-PS-203,1,94.67,0.05,Debit Card,No-Show,5.0,0
+BKG-30254,2025-03-24,pune,West,MEM-2064, STANDARD,Home Consultation,PKG-HC-502,-2,377.72,0.0,Digital Wallet,Attended,5.0,0
+BKG-30812,"Jul 13, 2025", PUNE ,West,MEM-2145,SILVER,Fitness Studio,PKG-FS-402,1,114.47,150, UPI ,Attended,4.3,3
+BKG-30786,"Feb 21, 2025",bengaluru,South,MEM-2166,SILVER,Fitness Studio,PKG-FS-401,1,35.36,0.15,CREDIT CARD,Attended,3.6,3
+BKG-30788,2025-06-18,Bengaluru,South,MEM-2036,Silver,Fitness Studio,PKG-FS-401,1,36.71,0.0,Debit Card,Attended,3.1,14
+BKG-31072,2025-10-15, BANGALORE ,,MEM-2169,Gold ,Fitness studio,PKG-FS-402,1,,0.05,Credit Card,Attended,,0
+BKG-30922,2025-06-08,Mumbai,West,MEM-2234,silver,personal styling,PKG-PS-201,1, 175.91 ,0.1,DC,Attended,3.7,
+BKG-30278,"Feb 27, 2025",Delhi,North,MEM-2180,silver,Fitness Studio,PKG-FS-401,3,35.64,0.2,debit card,No-Show,4.3,2
+BKG-30884,"Feb 14, 2025",Bengaluru,South,MEM-2299,Platinum,wellness & spa,PKG-WS-101,1,139.88,0.05,Pay at Venue,Attended,5.0,0
+BKG-30837,2025-11-15,Bengaluru,South, MEM-2264 ,Gold,Wellness & Spa,PKG-WS-102,8, 258.10 ,,upi,No-Show,4.9,2
+BKG-30353,2025-05-05,Delhi,North,MEM-2148,Silver,Personal Styling,PKG-PS-202,2,305.27,150,Debit Card,No-Show,4.6,1
+BKG-30552,"Jul 14, 2025",Bengaluru,South,MEM-2050,Silver,Fitness Studio,PKG-FS-402,2,109.89,10%,UPI,Attended,3.6,7
+BKG-30453,2025/05/31, hyderabad ,South,,silver,Home Consultation,PKG-HC-501,1,213.56,10,Debit Card,ATTENDED,4.2,3
+BKG-30824,30/06/2025,Bengaluru,,MEM-2120,Silver,Wellness & Spa,PKG-WS-101,3,141.33,,UPI,Attended,5.0,2
+BKG-31185,,Bengaluru,South,MEM-2248,Gold,Wellness & Spa,PKG-WS-103,2,84.96,0.2,Credit Card,Attended,4.9,3
+BKG-30627,2025-03-28,Bengaluru,South,MEM-2163,Silver,Home Consultation,PKG-HC-502,3,$399.31,15,Pay at Venue,Attended,2.8,14
+BKG-30144,2025-01-10,Bengaluru,South,MEM-2123,Gold,Tech Repair,PKG-TR-301,-5,62.83,-0.1,Digital Wallet,Cancelled,4.7,0
+BKG-31147,2025-03-13,MUMBAI,West,MEM-2205,Silver, Wellness & Spa ,PKG-WS-102,3,$259.97,0.2,,attended,4.8,3
+BKG-30524,"Sep 26, 2025",Mumbai,West, MEM-2201 ,platinum,tech repair,PKG-TR-302,1,155.46,0.2,,Attended,4.6,1
+BKG-30095,"Aug 08, 2025",Delhi,North,MEM-2033,Silver,Tech Repair,PKG-TR-303,4,47.08,0.2,Credit Card,Attended,4.9,-2
+BKG-30875,2025-08-01,Mumbai,,MEM-2020,Silver,Wellness & Spa,PKG-WS-101,8,145.79,0.0,Pay at Venue,Attended,4.5,3
+BKG-31043,2025-01-20,Bengaluru,,MEM-2269,,Tech Repair,PKG-TR-303,2,42.86,0.25,Debit Card,rescheduled,4.9,2
+BKG-30195,,Bengaluru,South,MEM-2165,Silver,fitness studio,PKG-FS-402,5,$114.45,0.1,Debit Card,Attended,2.7,14
+BKG-31118,2025-11-11,Delhi,North,MEM-2155,Gold , Tech Repair,PKG-TR-303,999,43.06,0.1,Credit Card,Attended,5.0,
+BKG-31093,2025-06-01,Mumbai,West,MEM-2324,Standard,Home Consultation,PKG-HC-501,1,206.53,,UPI,RESCHEDULED,4.7,1 days
+BKG-30491,"Jan 28, 2025",Pune,West,MEM-2218,Silver,Home Consultation,PKG-HC-502,4,404.47,0.25,UPI,Attended,4.4,0 days
+BKG-30188,2025-04-01,Mumbai,West,,Silver,Fitness Studio,PKG-FS-401,4,34.25,10%,UPI,Attended,-1.0,5
+BKG-30309,21/08/2025,Mumbai,West,MEM-2349,Silver,Personal Styling,PKG-PS-203,3,95.73,0.1,UPI,attended,4.4,0
+BKG-30876,2025/04/18,Hyderabad,South,MEM-2349,Standard,Home Consultation,PKG-HC-503,6,$127.27,15,Digital Wallet,No-Show,5.0,0
+BKG-31071,2025/05/05,Hyderabad,South,MEM-2291,standard,Personal Styling,PKG-PS-202,4,312.77,0.0,UPI,No-Show,4.4,2
+BKG-31000,2025-02-14,Mumbai,West,MEM-2027,Gold,Wellness & Spa,PKG-WS-103,3,83.05,0.0,Pay at Venue,Attended,5.0,0
+BKG-30302,2025-09-06,Hyderabad,South,MEM-2051,Standard,Wellness & Spa,PKG-WS-103,2,89.24,0.0,credit card,Attended,4.4,1 days
+BKG-30252,2025-12-09,Bengaluru,South,MEM-2245, STANDARD,Home Consultation,PKG-HC-501,4,,0.0,UPI,Attended,,7
+BKG-30162,17/05/2025,Mumbai,West,MEM-2243,standard,Personal Styling,PKG-PS-202, 1 ,304.53,0.1,CREDIT CARD,Attended,4.7,2
+BKG-31174,17/11/2025,Pune,West,MEM-2303,Standard,Tech Repair,PKG-TR-303,1,43.85,0.05,UPI,attended,3.5,14
+BKG-31087,21/08/2025,Pune,West,MEM-2040,,Home Consultation,PKG-HC-501,1,199.74,,UPI,Attended,6.5,1
+BKG-30014,2025-02-05,Bangalore,South,MEM-2110,Gold,Home Consultation,PKG-HC-503,3,120.68,0.25,UPI,Attended,5.0,1
+BKG-30371,2025-10-13,Delhi,North, MEM-2091 ,Gold,TECH REPAIR,PKG-TR-303,3,$42.82,0.1,CC,Cancelled,5.0,2
+BKG-30238,2025-12-11, hyderabad ,South,MEM-2196,Silver,tech repair,PKG-TR-301,1,$66.62,0.0,Debit Card,Attended,2.9,14
+BKG-30050,"Jun 24, 2025",Pune,West,MEM-2107,Silver,Wellness & Spa,PKG-WS-101,1,134.68,0.0,Pay at Venue,Attended,4.7,0
+BKG-30684,30/06/2025, BANGALORE ,South,,Platinum,fitness studio,PKG-FS-402,1,110.48,0.1,Credit Card,Attended,3.8,2
+BKG-30433,"Mar 12, 2025",Mumabi,,MEM-2336,gold,Wellness & Spa,PKG-WS-102,1,253.28,0.3,Credit Card,attended,,5
+BKG-30459,2025-08-19,Bengaluru,South,MEM-2273,,Fitness Studio,PKG-FS-402,2,113.51,0.1,,ATTENDED,5.0,0
+BKG-30057,"Jan 12, 2025", mumbai ,West,MEM-2098,Gold,Fitness Studio ,PKG-FS-401,2,36.57,0.0,UPI,Rescheduled,5.0,1
+BKG-30116,2025-05-05,Pune,West,MEM-2280,Gold,Tech Repair,PKG-TR-301,3,,0.0,Digital Wallet,ATTENDED,4.9,2
+BKG-31011,"Aug 15, 2025",Mumbai,West,MEM-2112,Gold,Tech Repair,PKG-TR-302,4,151.89,0.15,Debit Card,Attended,4.9,0
+BKG-30927,2025-10-09,Bengaluru,South,MEM-2190,Gold,Fitness Studio,PKG-FS-402,2,109.75,0.1,Digital Wallet,attended,4.6,2 days
+BKG-30988,21/09/2025,Bengaluru,South,MEM-2105,Platinum,Personal Styling,PKG-PS-201,-5,177.6,0.25,Digital Wallet,ATTENDED,4.8,1
+BKG-31196,2025-08-31,Pune,West,MEM-2076,Gold ,Tech Repair,PKG-TR-302,0,146.31,5%,UPI,Attended,4.9,0
+BKG-30185,2025-01-12,Mumbai,West,MEM-2199,silver,Wellness & Spa,PKG-WS-102,1,261.18,0.25,digital wallet,Attended,3.5,7
+BKG-30992,2025-05-23,Delhi,North,MEM-2339,Standard,Fitness Studio,PKG-FS-401,1,33.42,0.3,UPI,no-show,4.7,3
+BKG-30778,22/09/2025,Pune,West,MEM-2166,Standard,fitness studio,PKG-FS-403,2,57.72,0.0,PAY AT VENUE,Cancelled,4.5,2
+BKG-30469,"May 30, 2025",Bengaluru,South,MEM-2058,Platinum,Home Consultation,PKG-HC-501,1,205.68,0.1,upi,Attended,,1
+BKG-30431,2025-07-15,Hyderabad,,MEM-2098,Standard,Tech Repair,PKG-TR-302,6,152.07,0.1,Wallet,Cancelled,4.5,1
+BKG-31106,28/01/2025,Pune,West,MEM-2002,Silver,TECH REPAIR,PKG-TR-302,1,143.0,0.0,UPI,Attended,,7
+BKG-30732,2025-10-26,New Delhi,North,MEM-2079,Gold,Tech Repair,PKG-TR-302,1,149.81,0.0,UPI,No-Show,4.6,5
+BKG-30314,2025-02-20,Delhi,North,MEM-2164,Platinum,Personal Styling,PKG-PS-203,0,93.15,0.0,Credit Card,Attended,4.8,-2
+BKG-30220,18/05/2025,Mumbai,West, MEM-2286 ,Silver,Fitness Studio,PKG-FS-402,3,112.63,0.0,Digital Wallet,Attended,4.8,5
+BKG-30522,2025-08-12,Delhi,North,,Silver,Home consultation,PKG-HC-503,1,122.42,99,upi,Attended,4.4,0
+BKG-30526,2025-08-24,Mumabi,West,,,Home Consultation,PKG-HC-503,1,127.39,0.25,UPI,Attended,3.4,14
+BKG-30481,2025-05-31,Mumbai,West, MEM-2095 ,,Fitness studio,PKG-FS-402,4,106.57,0.15,UPI,Attended,4.0,7
+BKG-30859,"Jan 07, 2025",Hyderabad,South, MEM-2063 ,Silver,Fitness Studio,PKG-FS-403,1,58.84,0.05,Digital Wallet,Attended,3.2,14
+BKG-30945,2025-01-12,Mumbai,West,MEM-2270,Silver,Fitness Studio,PKG-FS-402,1,107.19,0.2,DC,attended,3.9,2
+BKG-30215,10/05/2025,Pune,West,MEM-2277,Gold,Personal Styling,PKG-PS-202,2,311.94,10%,Pay at Venue,No-Show,3.6,5
+BKG-30447,2025-11-02,Delhi,North,MEM-2273,Silver,Personal Styling,PKG-PS-203,2,90.63,15%,Credit Card,Attended,4.6,5
+BKG-30948,2025/06/08,Hyderabad,South,MEM-2129,Silver,Wellness & Spa,PKG-WS-101,1,139.77,0.05,,No-Show,4.0,3
+BKG-31053,04/02/2025,Pune,West,MEM-2125,Gold,Personal Styling ,PKG-PS-203,2,99.53,0.0,Credit Card,Attended,5.0,0
+BKG-31125,08/04/2025, PUNE ,West,MEM-2077,Silver,Home Consultation,PKG-HC-501,2,204.52,0.2,Pay at Venue,attended,4.7,
+BKG-31056,23/07/2025,Pune,,MEM-2021,Silver,home consultation,PKG-HC-502,1,390.43,0.1,UPI,cancelled,4.5,2
+BKG-30211,2025-09-29,Bangalore,South,,Gold ,wellness & spa,PKG-WS-101,6,139.95,0.0, UPI ,attended,3.0,14
+BKG-30270,2025-03-02,Mumbai,,MEM-2172,Gold,Home Consultation,PKG-HC-501,1,207.18,,UPI,attended,5.0,0
+BKG-30675,2025-06-05,Mumbai,West,MEM-2101,SILVER,Fitness Studio,PKG-FS-402,1,115.02,0.2,UPI,attended,4.9,1
+BKG-30331,2025-03-01,Mumbai,West,MEM-2076,Silver,TECH REPAIR,PKG-TR-301,1,61.79,0.1,,Rescheduled,4.9,1
+BKG-30528,2025/06/16,Delhi,North,MEM-2279,Standard,Wellness & Spa,PKG-WS-101,1,136.11,0.0,UPI,Attended,4.5,3
+BKG-30763,25/06/2025,Hyderabad,South,MEM-2072,Silver,Tech Repair,PKG-TR-301,2,67.58,0.15,Digital Wallet,Rescheduled,3.3,5
+BKG-30072,"Feb 06, 2025",Bengaluru,South, MEM-2101 ,Standard,Wellness & Spa,PKG-WS-103,1,86.14,0.1,upi,attended,3.3,10
+BKG-30871,2025-07-11, PUNE ,West,MEM-2077,Gold,Fitness Studio ,PKG-FS-401,3,33.42,0.2,UPI,Rescheduled,4.8,1
+BKG-30315,2025-12-10,Pune,West,MEM-2304,gold,Home consultation,PKG-HC-501,1,200.28,10%,Debit Card,Attended,4.6,3
+BKG-30198,"Oct 13, 2025",Bengaluru,South,,Gold,Personal Styling,PKG-PS-203,1,98.52,0.05,Debit Card,no-show,3.9,5
+BKG-30774,2025-09-17,New Delhi,North,MEM-2113,Silver,fitness studio,PKG-FS-401,2,36.46,150, UPI ,Attended,4.1,2
+BKG-30360,2025/07/10,Pune,,MEM-2020,Silver,Tech Repair,PKG-TR-302,5,144.18,0.0,upi,Attended,5.0,1
+BKG-31069,22/11/2025,Hyderabad,South,MEM-2151,Silver,Home Consultation,PKG-HC-502,2,398.22,0.0,Debit Card,Rescheduled,4.5,2
+BKG-30997,2025-12-28,Bangalore,South,MEM-2211,Standard,Wellness & Spa,PKG-WS-101,1,$142.77,99,Pay at Venue,Attended,4.6,0
+BKG-30902,2025-10-24,Pune,West,,Silver,Tech Repair,PKG-TR-303,2,43.51,,Digital Wallet,attended,4.0,2
+BKG-30595,27/01/2025,HYDERABAD,South, MEM-2176 ,Silver, Tech Repair,PKG-TR-302,500,155.57,150,UPI,ATTENDED,4.6,0
+BKG-30974,2025-01-28,Bengaluru,,MEM-2039,Standard,Wellness & Spa,PKG-WS-102,1, 264.07 ,0.0,CC,No-Show,3.8,3
+BKG-30731,2025-04-04,Pune,West, MEM-2202 ,Standard,Personal Styling,PKG-PS-202,2,$310.23,0.05,Credit Card,Rescheduled,4.8,3
+BKG-31194,"Aug 19, 2025",Mumbai,West,,silver,Personal Styling,PKG-PS-201,1,,0.05,Digital Wallet,Attended,3.0,14
+BKG-30047,2025-04-16,Bengaluru,South,MEM-2310,Silver,Wellness & Spa,PKG-WS-103,8,88.26,-0.1,Venue,No-Show,4.6,-2
+BKG-30140,22/09/2025, PUNE ,West, MEM-2107 ,Silver,Fitness Studio,PKG-FS-401,3,$33.74,0.15,Debit Card,No-Show,3.9,3
+BKG-30897,2025-02-23,Pune,West,MEM-2184,Silver,Fitness Studio,PKG-FS-401,500,35.72,0.0,Pay at Venue,attended,5.0,0
+BKG-30542,,New Delhi,,MEM-2116,Silver,Personal Styling,PKG-PS-203,2,92.91,,,Attended,3.8,10
+BKG-30556,2025-07-14,Hyderabad,South,MEM-2093,Gold,Wellness & Spa,PKG-WS-103,-1,87.54,0.0,,Attended,4.8,1
+BKG-30100,20/03/2025,Bengaluru,South,MEM-2086,standard,Fitness Studio ,PKG-FS-401,1,36.72,0.0,credit card,attended,4.2,2
+BKG-30740,2025-12-19,Mumbai,,MEM-2076,Gold, Wellness & Spa ,PKG-WS-103,1,85.55,0.3,UPI,attended,,2
+BKG-30187,2025-10-23,Bengaluru,South, MEM-2343 ,Gold,Wellness & Spa,PKG-WS-102,4,259.94,0.1,UPI,attended,4.9,2
+BKG-30291,2025-09-16,Bengaluru,South,MEM-2313,gold,home consultation,PKG-HC-502,4,390.87,0.15,Digital Wallet,No-Show,5.0,3
+BKG-30970,"Apr 17, 2025",NEW DELHI,North,MEM-2278,Standard,Wellness & Spa,PKG-WS-101,1,139.79,0.0,Debit Card,NO-SHOW,4.4,3
+BKG-30959,"Oct 31, 2025",Bengaluru,South,MEM-2088,Silver,wellness & spa,PKG-WS-101,3,137.05,0.1,CREDIT CARD,attended,4.5,3
+BKG-30905,2025-12-22,Mumbai,West,MEM-2277,Standard,Fitness studio,PKG-FS-401,1,35.79,99,UPI,attended,4.4,1
+BKG-30324,2025/09/13,delhi,, MEM-2223 ,Gold,Fitness Studio,PKG-FS-403,2,60.14,0.05,CC,Attended,4.1,1
+BKG-30381,26/01/2025,MUMBAI,West,MEM-2102,Silver,Personal Styling,PKG-PS-202,1,305.34,0.0,CC,Cancelled,4.9,1 days
+BKG-30728,2025-06-07,Mumbai,West, MEM-2006 ,Silver,TECH REPAIR,PKG-TR-303,2,43.66,0.0,DC,Attended,3.8,3
+BKG-30246,09/08/2025, mumbai ,West,MEM-2346,Silver,Home Consultation,PKG-HC-503,2,123.98,10,UPI,Attended,4.9,
+BKG-31082,15/06/2025,Delhi,North, MEM-2336 , STANDARD,Wellness & Spa,PKG-WS-101,1,133.98,0.1,UPI,Attended,4.6,2
+BKG-30183,"Oct 24, 2025",Bengaluru,,MEM-2243,Silver,Fitness Studio,PKG-FS-402,1,111.39,0.0,UPI,ATTENDED,4.8,2
+BKG-30128,"Apr 13, 2025", hyderabad ,South,MEM-2245,Gold,Tech Repair,PKG-TR-302,3,146.14,0.15,UPI,Attended,3.7,7
+BKG-31192,"Nov 30, 2025",Hyderabad,South,MEM-2181,Gold,Wellness & Spa,PKG-WS-102,1,269.28,5%,Credit Card,attended,3.8,0 days
+BKG-30909,2025/06/06,Pune,West,MEM-2038,Silver,Fitness studio,PKG-FS-402,4,110.13,0.2,UPI,No-Show,2.7,14
+BKG-30280,2025-04-06,Delhi,North,MEM-2167,Gold,Fitness Studio,PKG-FS-403,6,60.62,0.0,credit card,Attended,4.8,1
+BKG-31107,2025-05-19,Pune,West,MEM-2030,Standard,Fitness Studio,PKG-FS-401,3,34.21,,CC,No-Show,4.5,0
+BKG-30724,2025-08-19,Hyderabad,South,MEM-2226,Standard,Personal Styling,PKG-PS-203,4,97.56,150,Debit Card,Attended,5.0,0
+BKG-30534,"Oct 29, 2025",Bengaluru,South,MEM-2046,Silver,Wellness & Spa,PKG-WS-103,2,88.2,0.0,Digital Wallet,Attended,4.5,3
+BKG-30417,2025-09-08, PUNE ,West,MEM-2123,Silver,Tech Repair,PKG-TR-302,1,155.19,0.25,UPI,No-Show,4.3,1
+BKG-30028,2025-12-23,HYDERABAD,,MEM-2087,Standard,PERSONAL STYLING,PKG-PS-202,1,-309.49,0.3,,Attended,3.6,3
+BKG-30129,"Sep 17, 2025",Pune,West,MEM-2321,Silver,Home Consultation,PKG-HC-503,2,127.29,0.1,Credit Card,Rescheduled,4.6,0
+BKG-30572,2025-07-12,Delhi,North,MEM-2346,,Home Consultation,PKG-HC-503,1,121.28,0.0,Debit Card,Attended,4.3,2
+BKG-30409,2025-04-11, mumbai ,West,MEM-2152,Silver,Tech Repair,PKG-TR-302,2,153.28,0.2,DC,attended,5.0,3
+BKG-30853,2025-04-24,HYDERABAD,South,MEM-2176,silver,Home Consultation,PKG-HC-501,2,209.24,0.0,UPI,Cancelled,4.6,
+BKG-30604,17/04/2025,Mumbai,West,MEM-2177,Standard,wellness & spa,PKG-WS-102,3,258.03,0.0, UPI ,Attended,4.6,2
+BKG-30024,2025-09-30,Delhi,North, MEM-2179 ,silver,Wellness & Spa,PKG-WS-102,5,251.83,0.1,Pay at Venue,Attended,4.6,0
+BKG-30378,,Bengaluru,,MEM-2190,Silver, Tech Repair,PKG-TR-301,4,63.07,10%,Venue,Attended,4.1,3
+BKG-30216,2025-01-10,Pune,West,MEM-2316,Platinum,Fitness Studio,PKG-FS-401,2,34.84,0.0,UPI,cancelled,5.0,0
+BKG-30435,2025-04-19,Bengaluru,South,MEM-2046,Silver,Personal Styling,PKG-PS-203,4,93.51,5%,Debit Card,Attended,4.8,0
+BKG-30048,2025-05-30,Pune,West,MEM-2233,Gold,Tech Repair,PKG-TR-302,1,155.14,0.1,Digital Wallet,attended,5.0,0
+BKG-30539,"Mar 25, 2025",Bengaluru,South,MEM-2164,Platinum,Home Consultation,PKG-HC-503,1,-124.74,0.05, UPI ,Attended,4.5,2
+BKG-30077,2025-07-12,Pune,West,MEM-2203,Standard,Wellness & Spa,PKG-WS-101,5,139.17,0.15,Digital Wallet,attended,4.9,2
+BKG-30912,2025/02/21,NEW DELHI,North,MEM-2107,Silver, Wellness & Spa ,PKG-WS-103,3,88.13,0.15,Credit Card,Attended,3.9,10
+BKG-31067,2025-07-17,Delhi,North,MEM-2241,Standard,Wellness & Spa,PKG-WS-102,1,$260.40,0.15,UPI,Attended,7.5,2
+BKG-30264,26/11/2025,Bengaluru,South,MEM-2120,Standard,Personal Styling,PKG-PS-202,1,316.22,0.2,Credit Card,Attended,4.5,0
+BKG-30758,2025-05-22,Delhi,North,MEM-2040,Silver,fitness studio,PKG-FS-401,4,34.06,0.1,Credit Card,attended,4.8,1
+BKG-30393,2025-05-27,Bengaluru,South,,Standard,Tech Repair,PKG-TR-303,1,46.21,0.25,UPI,attended,6.5,2
+BKG-30795,2025-10-28,Hyderabad,South,MEM-2158,Silver,Home Consultation,PKG-HC-502,4,387.05,0.2,debit card,Attended,5.0,0
+BKG-30053,15/01/2025,Delhi,North,MEM-2260,Gold,Fitness Studio,PKG-FS-402,1,108.82,0.25,UPI,Attended,4.5,3
+BKG-30747,2025-04-27,Mumbai,West,MEM-2011,Gold,Home Consultation,PKG-HC-501,1,219.82,0.0,UPI,No-Show,5.0,1
+BKG-30226,"Jul 23, 2025",Bengaluru,South,MEM-2143,Silver,Home Consultation,PKG-HC-503,2,122.69,5%,Digital Wallet,Attended,3.2,14
+BKG-30003,2025-06-04,Delhi,North,,Silver,Fitness Studio ,PKG-FS-402,3,108.15,0.1,UPI,attended,3.4,10
+BKG-30688,2025-06-06,Hyderabad,South,MEM-2083,Gold,Home Consultation,PKG-HC-501,1,201.63,5%,Digital Wallet,no-show,4.8,3
+BKG-30337,2025-10-12, mumbai ,West, MEM-2091 ,gold,Personal Styling,PKG-PS-203,3,93.77,0.2,Pay at Venue,Attended,4.7,2
+BKG-30492,2025-08-26,Mumbai,West,MEM-2274,Gold,Fitness studio,PKG-FS-403,3,60.37,0.05,DC,Attended,4.0,1
+BKG-30114,13/06/2025,Delhi,North,,Silver,Home Consultation,PKG-HC-503, 1 ,124.57,0.05,Credit Card,No-Show,4.1,14
+BKG-30798,23/02/2025,Hyderabad,,MEM-2283,Platinum,Fitness Studio,PKG-FS-402,2,107.3,10,UPI,No-Show,,5
+BKG-30858,2025/10/28,Pune,,MEM-2179, STANDARD,Wellness & Spa,PKG-WS-102,3,266.92,0.15,Debit Card,attended,0.0,2
+BKG-30894,2025-04-09,Pune,West,,gold,Home Consultation,PKG-HC-503,3,$119.66,0.1,Credit Card,Attended,4.7,2
+BKG-30013,2025-10-02, hyderabad ,South,MEM-2134,Standard,Wellness & Spa,PKG-WS-101,1,142.41,0.15,Credit Card,ATTENDED,4.9,1
+BKG-30706,2025/09/26,Mumbai,West, MEM-2266 , STANDARD,Home Consultation,PKG-HC-502,2,382.87,0.05,Credit Card,Attended,,2
+BKG-31050,2025-06-02,Pune,West, MEM-2095 ,Standard,Tech Repair,PKG-TR-302,1,$154.65,10%,Debit Card,Attended,4.3,3
+BKG-30609,"Dec 13, 2025",Mumabi,West,MEM-2098,gold,Fitness Studio,PKG-FS-403,2, 61.35 ,0.0,Pay at Venue,Attended,5.0,0
+BKG-30413,15/08/2025,Mumbai,West,MEM-2055,SILVER,Wellness & Spa,PKG-WS-101,2,137.24,0.2,Credit Card,Attended,3.8,0
+BKG-30761,2025-11-19,Bengaluru,South,MEM-2337,Silver,Home Consultation,PKG-HC-501,2,202.24,0.0,Credit Card,Attended,4.4,1
+BKG-30232,"Sep 07, 2025",Mumbai,West,MEM-2282,gold,Home Consultation,PKG-HC-502,5,384.68,0.05,UPI,attended,3.9,1
+BKG-30574,13/05/2025,Delhi,North,MEM-2204,Silver,Wellness & Spa,PKG-WS-103,1,80.82,0.0,Digital Wallet,RESCHEDULED,4.7,0
+BKG-30480,2025/09/09,Mumbai,West,MEM-2137,platinum,Home Consultation,PKG-HC-503,2,125.64,0.2,Pay at Venue,Attended,4.4,3
+BKG-30937,"Nov 02, 2025",Hyderabad,South,MEM-2166,Standard,Home Consultation,PKG-HC-503,1,123.41,,Digital Wallet,Attended,4.3,1
+BKG-30653,2025-01-09, mumbai ,West,MEM-2346,Silver,Tech Repair,PKG-TR-302,2,151.87,0.1,Venue,Attended,4.4,2
+BKG-30755,08/12/2025, mumbai ,West,MEM-2188,Platinum,Wellness & Spa,PKG-WS-101,2,$134.64,0.15,UPI,Attended,5.0,0
+BKG-30304,30/10/2025,Delhi,North,MEM-2200,Platinum,Tech Repair,PKG-TR-303,2,46.38,0.05,Credit Card,Attended,5.0,0
+BKG-30857,,Pune,West,,Gold,Home Consultation,PKG-HC-502,3,403.15,0.1,Credit Card,Attended,5.0,
+BKG-30612,15/10/2025,Pune,West,MEM-2122, STANDARD,Home Consultation,PKG-HC-502,4,390.36,0.0,Credit Card,Attended,4.5,
+BKG-31103,2025-09-29,pune,West,MEM-2293,Standard,Home Consultation,PKG-HC-501,1,217.33,0.05,upi,Attended,3.7,7
+BKG-30294,"Nov 07, 2025",Bengaluru,South,MEM-2282,Gold,Home Consultation,PKG-HC-502,1,381.95,,Digital Wallet,attended,4.7,1
+BKG-30379,2025-02-21,Pune,West,MEM-2331,Gold,Wellness & Spa,PKG-WS-103,1,83.17,0.0,Pay at Venue,ATTENDED,4.7,0 days
+BKG-30290,"Oct 31, 2025",Hyderabad,South,MEM-2069,Gold,Fitness Studio,PKG-FS-402,1,113.42,0.05,UPI,No-Show,4.8,1
+BKG-30709,2025-10-13, BANGALORE ,South,,Standard,PERSONAL STYLING,PKG-PS-201,4,186.85,0.2,debit card,Attended,4.2,-2
+BKG-31016,2025-08-28,Mumabi,,,silver,Fitness Studio,PKG-FS-402, 3 ,109.22,0.1,Pay at Venue,ATTENDED,4.4,1
+BKG-30300,2025/09/14,Delhi,North, MEM-2182 ,Gold,Personal Styling,PKG-PS-203,2,90.45,0.05,UPI,Cancelled,3.2,10
+BKG-30369,"May 19, 2025",Bengaluru,South,MEM-2206,Gold ,Wellness & Spa,PKG-WS-102,1,262.58,0.3,Digital Wallet,No-Show,3.7,1
+BKG-30172,2025-05-18,Mumbai,West,MEM-2048,Silver,PERSONAL STYLING,PKG-PS-202,1,317.37,-0.1,UPI,RESCHEDULED,3.5,10
+BKG-30251,2025-07-13,Pune,West,MEM-2051,Gold,Tech Repair,PKG-TR-301,5,$63.14,25%, UPI ,Attended,4.2,3
+BKG-30753,"Jul 20, 2025",bengaluru,South,MEM-2147,Standard,Personal Styling,PKG-PS-201,1,186.8,0.0,credit card,Attended,4.4,0
+BKG-30376,2025-08-04,Pune,West,MEM-2255,,Wellness & Spa,PKG-WS-101,3,133.41,0.0,Pay at Venue,No-Show,4.2,7
+BKG-30402,2025-08-07,bengaluru,South,MEM-2065,Gold,Fitness Studio,PKG-FS-401,2,33.89,0.15,Credit Card,Cancelled,3.4,10
+BKG-30689,22/01/2025,Bengaluru,South,MEM-2326,Standard, Wellness & Spa ,PKG-WS-101,1,137.4,0.3,Pay at Venue,attended,4.1,7
+BKG-30111,,Mumbai,West,MEM-2162,Gold,TECH REPAIR,PKG-TR-301,5,61.81,0.15,Debit Card,Cancelled,4.3,2
+BKG-30392,29/08/2025,Hyderabad,South,MEM-2277, PLATINUM , Wellness & Spa ,PKG-WS-101,6,133.39,20,Debit Card,attended,,0
+BKG-31138,2025-11-15,Delhi,North, MEM-2035 ,Silver,tech repair,PKG-TR-302,2,151.03,-0.1,UPI,Attended,4.5,3
+BKG-30037,"Oct 03, 2025",Mumbai,West,MEM-2081,Platinum,Fitness Studio,PKG-FS-402,1,115.18,,UPI,Attended,0.0,3
+BKG-30814,23/12/2025,MUMBAI,West,MEM-2144,Gold,Wellness & Spa,PKG-WS-103,1,$88.60,-0.1,UPI,Attended,4.2,3
+BKG-30275,2025-02-08,Mumbai,,,Silver,Personal Styling,PKG-PS-202,2,317.07,0.1,Digital Wallet,Attended,5.0,0
+BKG-30906,2025-01-27, BANGALORE ,South,MEM-2118,silver,Personal Styling,PKG-PS-203,1,,0.2,Credit Card,No-Show,5.0,2
+BKG-31182,2025-07-19,Bengaluru,South,MEM-2108,Standard,Personal Styling ,PKG-PS-203,1,94.45,0.05,UPI,Attended,4.8,
+BKG-30096,2025-01-18,Mumbai,West,MEM-2344,Gold,Fitness Studio,PKG-FS-403,5,61.86,0.05,Debit Card,Attended,,1
+BKG-30164,2025/09/29,Delhi,North,MEM-2264,Standard,Tech Repair,PKG-TR-302,1,150.87,0.0,CREDIT CARD,attended,4.3,0
+BKG-30085,"Mar 02, 2025",Bengaluru,South,MEM-2344,Gold,Fitness studio,PKG-FS-402,2,114.98,0.1,,Attended,4.3,2
+BKG-30517,2025/12/26,Pune,West,MEM-2068,Platinum,Fitness Studio,PKG-FS-401,6,35.75,0.25,UPI,Attended,4.5,-2
+BKG-30772,2025-03-03,NEW DELHI,North,MEM-2210,,Fitness studio,PKG-FS-403,2,59.49,0.1,Debit Card,Attended,5.0,0
+BKG-30718,2025-05-23, BANGALORE ,South,,Gold,Personal Styling,PKG-PS-202,2,324.55,0.0,Credit Card,No-Show,3.9,10
+BKG-30883,2025-07-30,Bengaluru,South,MEM-2015,,Fitness Studio,PKG-FS-401,4,34.33,0.05,upi,attended,4.0,1 days
+BKG-30424,02/04/2025,Mumbai,West,MEM-2036,Gold,Personal Styling,PKG-PS-203,4,91.78,0.15,,attended,4.0,2
+BKG-30889,2025-05-29,Mumbai,West,MEM-2215, PLATINUM ,Home Consultation,PKG-HC-502,3,398.65,0.05,UPI,rescheduled,5.0,2
+BKG-30131,"Jan 18, 2025",Pune,West,,Silver,Tech Repair,PKG-TR-303,4, 44.96 ,10%,upi,Attended,3.8,1
+BKG-30038,"Jun 17, 2025",Pune,West,MEM-2334,Standard,Home Consultation,PKG-HC-502,-1,407.88,0.0,Credit Card,Attended,4.3,5 days
+BKG-30258,03/01/2025,Pune,West,MEM-2262,Silver,WELLNESS & SPA,PKG-WS-103,4,$87.43,0.0,Debit Card,attended,4.7,2
+BKG-30346,2025/11/08,Bengaluru,South, MEM-2331 ,Silver,Wellness & Spa,PKG-WS-103,1,83.7,0.1,pay at venue,Attended,4.5,7
+BKG-30622,2025-06-08,Hyderabad,South,MEM-2062,gold,Personal Styling,PKG-PS-201,2,,0.1,UPI,Cancelled,3.6,7 days
+BKG-30917,2025-01-07,Pune,West, MEM-2149 ,Silver,Home Consultation,PKG-HC-501,2,$217.77,0.2,UPI,attended,5.0,2
+BKG-30852,2025-09-17,HYDERABAD,South,MEM-2084,Gold,Home Consultation,PKG-HC-503,2,119.13,0.0,Credit Card,attended,4.9,
+BKG-30637,2025-05-29,Delhi,,,Standard, Tech Repair,PKG-TR-301,5, 66.13 ,0.1,,attended,4.1,3
+BKG-30540,2025-13-45,Hyderabad,South,MEM-2284,,Home consultation,PKG-HC-503,1,124.7,0.1,pay at venue,Attended,4.2,7
+BKG-30958,2025-09-30,New Delhi,North,MEM-2290,Gold,Fitness Studio,PKG-FS-401,5,36.54,0.1,,Attended,-1.0,1
+BKG-30869,02/04/2025,MUMBAI,West,MEM-2303,Gold,Tech Repair,PKG-TR-301,1,62.17,99,Pay at Venue,Attended,4.2,
+BKG-30443,2025-02-21,Bengaluru,South,MEM-2309,Gold,home consultation,PKG-HC-503,2,126.42,0.0,,attended,4.7,3
+BKG-30867,2025-05-31,Delhi,North,MEM-2193,Platinum,Fitness Studio,PKG-FS-401,6,,5%,CREDIT CARD,no-show,4.0,10
+BKG-30487,26/07/2025,Bengaluru,South,MEM-2225,Gold,Tech Repair,PKG-TR-303,2,45.46,0.25,UPI,Attended,6.5,1
+BKG-30303,2025-06-26,Mumbai,West,MEM-2243,Platinum,Fitness Studio,PKG-FS-402,3,112.01,0.15,Pay at Venue,Attended,5.0,1
+BKG-30368,2025-08-03,Mumbai,West,MEM-2093,Gold,Tech Repair,PKG-TR-302,2,155.1,0.15,UPI,Cancelled,5.0,1
+BKG-30990,01/01/2025,Bengaluru,South,MEM-2227,Gold,Tech Repair,PKG-TR-303,8,43.88,0.0,Digital Wallet,rescheduled,4.1,0
+BKG-30428,2025-02-17,Mumbai,West,MEM-2117,Silver,Wellness & Spa,PKG-WS-103,6,84.17,0.1,Debit Card,Attended,4.9,3
+BKG-30698,17/12/2025,Bengaluru,South,MEM-2185,Gold ,Tech Repair,PKG-TR-301,3,62.79,0.05,Digital Wallet,Attended,4.2,2
+BKG-30200,"Oct 22, 2025", BANGALORE ,South, MEM-2092 ,Silver,Fitness Studio,PKG-FS-402,8,115.1,0.0,UPI,Attended,4.3,5
+BKG-30807,17/12/2025,MUMBAI,West,MEM-2206,Standard,Fitness Studio,PKG-FS-402,3,111.94,0.25,Credit Card,attended,4.8,5
+BKG-30558,2025-06-27,Mumbai,West,MEM-2164,Silver,Personal Styling,PKG-PS-203,1,96.86,0.05,Digital Wallet,attended,4.6,1
+BKG-30206,12/11/2025, mumbai ,West, MEM-2341 ,Gold,Home Consultation,PKG-HC-501,2,207.01,0.2,,Attended,4.0,3
+BKG-30566,30/09/2025,Mumbai,West,MEM-2203,Gold, Wellness & Spa ,PKG-WS-103,2,88.01,0.05,Pay at Venue,No-Show,,2
+BKG-30806,,New Delhi,North,MEM-2060,Gold,Wellness & Spa,PKG-WS-102,1,262.08,,Digital Wallet,No-Show,3.4,10
+BKG-31190,2025-11-02,Pune,West,MEM-2112,standard,Home Consultation,PKG-HC-501,1,206.87,0.15,Debit Card,attended,,10
+BKG-30611,"May 23, 2025",Bengaluru,South,MEM-2171,Silver,Tech Repair,PKG-TR-302,1,148.5,0.1,UPI,Attended,5.0,0
+BKG-30401,12/09/2025,Delhi,North,MEM-2267,Gold ,Wellness & Spa,PKG-WS-103,2,84.29,0.1,Pay at Venue,Attended,4.0,1
+BKG-30192,2025-08-31,Bengaluru,South,MEM-2052,platinum,Wellness & Spa,PKG-WS-101,3,139.53,0.0,Pay at Venue,Attended,4.6,0
+BKG-30099,2025-04-28,Mumbai,West, MEM-2319 ,Gold,Personal Styling,PKG-PS-202,2,329.86,0.1,Credit Card,No-Show,4.3,3
+BKG-30482,2025-08-27,Bengaluru,South,MEM-2037,Gold,Home Consultation,PKG-HC-503,3,126.91,0.2,Pay at Venue,Attended,4.2,-2
+BKG-30034,2025-03-28,Bengaluru,South, MEM-2333 ,Platinum, Tech Repair,PKG-TR-302,1,155.2,0.2,,Attended,4.7,5
+BKG-30336,"Mar 25, 2025",Bengaluru,South,MEM-2057,platinum,Fitness Studio,PKG-FS-402,1,106.59,0.15,Credit Card,Cancelled,4.9,
+BKG-30560,"Sep 19, 2025",Pune,West,MEM-2062,Silver,Home Consultation,PKG-HC-503,3,125.14,0.05,Debit Card,Attended,3.4,14
+BKG-31039,02/09/2025,Bengaluru,South,MEM-2167,Gold,home consultation,PKG-HC-503,1,$122.09,99,credit card,Attended,4.3,1
+BKG-31012,2025-05-11,Mumbai,,MEM-2061,Gold,Home Consultation,PKG-HC-501,1,206.76,0.0,Debit Card,ATTENDED,4.6,1
+BKG-31116,2025-11-08, mumbai ,West,MEM-2185,SILVER, Wellness & Spa ,PKG-WS-101,-1,142.85,0.25,UPI,ATTENDED,4.6,0
+BKG-30914,2025-06-14,Hyderabad,South,,gold,Fitness Studio,PKG-FS-402,3,110.77,0.0,UPI,attended,4.1,
+BKG-31022,05/11/2025,delhi,North,,Gold,Fitness Studio,PKG-FS-401,2,33.56,0.0,Digital Wallet,attended,4.8,3
+BKG-30825,2025-02-07,New Delhi,North,MEM-2206,Gold,Home Consultation,PKG-HC-502,4,404.41,0.15,Credit Card,ATTENDED,3.8,0
+BKG-30450,"Jun 10, 2025",Bengaluru,,MEM-2171,Standard,Fitness Studio,PKG-FS-403,3,61.03,0.0,Credit Card,Cancelled,4.7,7
+BKG-31037,"Jan 28, 2025",Hyderabad,,MEM-2144,Silver,Tech Repair,PKG-TR-302,4,143.42,0.05,pay at venue,Rescheduled,3.8,2 days
+BKG-30420,2025-07-04,Hyderabad,,MEM-2168,Platinum,Personal Styling,PKG-PS-201,1,178.63,0.0,Debit Card,Attended,4.5,0
+BKG-30390,10/06/2025,Bengaluru,South,MEM-2137,Silver,Wellness & Spa,PKG-WS-101,2,141.28,0.05,Digital Wallet,Attended,3.7,3
+BKG-30515,2025-10-26,Mumabi,West,,Silver, Wellness & Spa ,PKG-WS-103,1,85.0,0.15,,Attended,3.8,5
+BKG-30594,2025-04-06,Bengaluru,South,MEM-2169,Gold,Fitness Studio,PKG-FS-403,3, 60.37 ,99,UPI,rescheduled,4.2,3
+BKG-30089,"Aug 15, 2025",HYDERABAD,South,MEM-2104,Silver,Home Consultation,PKG-HC-502,2,394.51,0.1,UPI,No-Show,,5
+BKG-30228,2025-10-04,Mumbai,West,,Standard,Home Consultation,PKG-HC-503,3,127.72,0.05,Pay at Venue,Attended,5.0,0 days
+BKG-30928,2025-01-22,Bengaluru,South, MEM-2231 ,Gold,Home Consultation,PKG-HC-501,3,214.51,0.0,UPI,Attended,4.6,1
+BKG-30638,26/05/2025,New Delhi,North,MEM-2317,Gold,Wellness & Spa,PKG-WS-102,3,251.51,0.2,Digital Wallet,ATTENDED,3.9,10
+BKG-30476,19/05/2025, mumbai ,West,MEM-2056,,Home Consultation,PKG-HC-503,3,126.04,,Digital Wallet,No-Show,,0
+BKG-30843,27/12/2025,hyd,South, MEM-2086 ,Silver,Fitness Studio,PKG-FS-401,1,36.58,0.1,Debit Card,attended,5.0,1
+BKG-30214,01/11/2025, BANGALORE ,South,MEM-2284,Silver, Wellness & Spa ,PKG-WS-101,1,138.3,0.0,Credit Card,attended,3.7,7
+BKG-30406,2025-06-24,Pune,West,,Gold,Wellness & Spa,PKG-WS-102,3,$256.42,,Credit Card,Cancelled,3.7,5
+BKG-30650,2025-05-24,Mumbai,,MEM-2302,Standard,Fitness Studio,PKG-FS-403,4,59.1,0.2,Credit Card,Attended,4.9,0
+BKG-31014,2025-08-07,Hyderabad,South,,Silver,Personal Styling ,PKG-PS-201,1,171.29,5%,UPI,RESCHEDULED,4.5,5
+BKG-30132,19/06/2025,Hyderabad,South,MEM-2023,,Fitness Studio,PKG-FS-401,2,34.52,0.2,upi,Attended,4.3,3
+BKG-31023,2025-03-24,Mumabi,West,,Platinum,Fitness studio,PKG-FS-401,4,33.5,150, UPI ,No-Show,4.3,3
+BKG-30308,2025-08-02,Mumbai,West,MEM-2349,Silver,Personal Styling,PKG-PS-203,-1,93.65,0.0,Credit Card,ATTENDED,2.9,14
+BKG-30849,"Sep 13, 2025",Bengaluru,South,MEM-2026,Silver,Home consultation,PKG-HC-503,5,122.96,,UPI,Attended,4.2,5
+BKG-31015,2025-12-05,Pune,West,MEM-2137,Platinum,Personal Styling,PKG-PS-203,2,95.56,150,UPI,Attended,5.0,3
+BKG-30580,2025/04/29,delhi,North,MEM-2182,platinum,TECH REPAIR,PKG-TR-303,1,44.11,0.15, UPI ,no-show,4.7,1
+BKG-30923,2025-10-18,Bangalore,, MEM-2014 ,Platinum,Home Consultation,PKG-HC-501,3,203.33,0.0,Pay at Venue,attended,4.3,1
+BKG-30367,2025-05-21,Delhi,North,MEM-2007,standard,Tech Repair,PKG-TR-303,2,45.72,,UPI,Rescheduled,3.8,0
+BKG-30695,2025/08/05,Pune,West,MEM-2146,Standard,fitness studio,PKG-FS-403,5,60.59,0.15,Pay at Venue,Rescheduled,5.0,0
+BKG-30202,,Mumbai,West, MEM-2202 ,Standard,Wellness & Spa,PKG-WS-102,-2,-270.88,0.15,Digital Wallet,Attended,4.2,0
+BKG-30354,14/10/2025,Mumbai,West,MEM-2188,Platinum,Personal Styling,PKG-PS-203,3,96.65,0.15,UPI,Attended,3.9,7
+BKG-30470,"Apr 14, 2025",Pune,,MEM-2073,Silver,Fitness Studio,PKG-FS-401,2,33.46,0.0,,Attended,4.9,1
+BKG-30707,2025-07-01,Mumbai,West, MEM-2018 ,Silver,Wellness & Spa,PKG-WS-103,8,81.57,10%,Credit Card,Attended,3.6,7
+BKG-30194,2025-05-26,Bengaluru,South, MEM-2288 ,Silver,Fitness Studio,PKG-FS-401,2,-35.58,0.05,UPI,Cancelled,4.8,0
+BKG-30521,2025-09-08,Bengaluru,South,MEM-2096,Silver,Wellness & Spa,PKG-WS-103,3,89.0,0.2,UPI,Attended,6.5,0
+BKG-30020,"Mar 04, 2025",Delhi,North,MEM-2125,silver,Home Consultation,PKG-HC-501,-1,207.64,0.1,UPI,Attended,4.9,3
+BKG-30561,2025-06-05,Mumbai,West,MEM-2277,Platinum,Home Consultation,PKG-HC-503,0,$125.94,0.0,Digital Wallet,Attended,5.0,0
+BKG-30764,2025-01-31,Bengaluru,South,MEM-2029,Platinum,Home Consultation,PKG-HC-503,1,120.03,0.15,Pay at Venue,Attended,4.8,0
+BKG-30514,2025-08-06,Pune,West,MEM-2282,SILVER,fitness studio,PKG-FS-402,4,$112.09,0.05,Digital Wallet,ATTENDED,4.8,5
+BKG-30063,2025-10-26,delhi,North,MEM-2113,Standard,PERSONAL STYLING,PKG-PS-203,3,91.62,0.0,UPI,Attended,5.0,2
+BKG-30478,2025-10-01,Mumbai,West,MEM-2121,Silver,Home Consultation,PKG-HC-501,2,$217.20,0.1,pay at venue,Attended,4.7,1
+BKG-30190,19/10/2025,Pune,West,MEM-2229,Platinum,Fitness Studio,PKG-FS-403,8,60.56,99,UPI,Attended,4.0,0
+BKG-30411,2025-10-03, hyderabad ,South,MEM-2267,Gold,Tech Repair,PKG-TR-302,4,143.47,0.0,CREDIT CARD,No-Show,3.4,5
+BKG-30805,"Jul 19, 2025",Hyderabad,South,MEM-2262,Standard,PERSONAL STYLING,PKG-PS-201,1,175.39,0.0,Pay at Venue,Rescheduled,5.0,0
+BKG-30391,"Jun 25, 2025",Hyderabad,South,MEM-2055,Gold,Fitness Studio,PKG-FS-403,1,59.69,0.15,Credit Card,Attended,4.4,0
+BKG-30438,"Nov 17, 2025", hyderabad ,South,MEM-2220,Gold,Home Consultation,PKG-HC-501,4,202.29,0.1,UPI,Attended,7.5,1
+BKG-30465,2025-12-19,Hyderabad,South,MEM-2135,Silver,Home Consultation,PKG-HC-501,2,200.85,0.0, UPI ,Cancelled,4.5,2
+BKG-31078,25/09/2025,Bengaluru,South,MEM-2033,Silver,Personal Styling,PKG-PS-203,2,92.5,0.0,UPI,Attended,3.8,10
+BKG-30082,2025/08/22,Bengaluru,South,MEM-2188,Platinum,Fitness studio,PKG-FS-402,1,,0.1,UPI,rescheduled,4.1,1
+BKG-30067,2025-01-04,Hyderabad,South,MEM-2243,Platinum,Personal Styling,PKG-PS-203,3,96.73,0.2,Credit Card,attended,3.5,10
+BKG-31175,2025-04-08,Delhi,North,MEM-2020,Gold,Fitness Studio,PKG-FS-402,6,,,UPI,Attended,4.2,1
+BKG-30555,"Jul 18, 2025",Bengaluru,,MEM-2187, STANDARD,Wellness & Spa,PKG-WS-103,1,85.77,15%,UPI,ATTENDED,4.2,1
+BKG-30533,2025-09-23,Mumbai,West,MEM-2050,Platinum,home consultation,PKG-HC-501,1,219.64,-0.1,Credit Card,Cancelled,4.6,2
+BKG-30716,2025/12/06,Pune,West,MEM-2234,,Fitness Studio,PKG-FS-401,1,33.27,0.05,UPI,Attended,,7
+BKG-30856,2025-05-10, BANGALORE ,South,MEM-2130,Silver,Personal Styling,PKG-PS-202,3,315.52,0.2,Credit Card,Rescheduled,4.3,3
+BKG-30957,12/01/2025,Pune,,MEM-2274,Silver,Fitness Studio,PKG-FS-403,4,62.76,0.15,UPI,Attended,4.5,3
+BKG-30035,19/06/2025,Mumbai,,MEM-2310,Standard,Wellness & Spa,PKG-WS-103,6,82.7,0.25,Debit Card,attended,4.9,0
+BKG-30993,2025-05-12,Pune,West,MEM-2174,Silver,Wellness & Spa,PKG-WS-102,1,265.04,0.0,UPI,cancelled,4.3,0
+BKG-30950,2025-12-02,Mumbai,West,MEM-2253,Platinum,Home consultation,PKG-HC-501,3,210.24,0.15,Debit Card,Attended,4.4,3
+BKG-30227,12/11/2025,Pune,West,MEM-2223,Silver,Fitness Studio,PKG-FS-403,3,59.91,0.05,UPI,ATTENDED,,5
+BKG-30602,"Mar 04, 2025",Bengaluru,South,MEM-2053,Gold,Home Consultation,PKG-HC-502,1,$382.85,0.0,Digital Wallet,Attended,3.1,7
+BKG-30432,2025-07-25,Hyderabad,South,MEM-2247,Silver,Wellness & Spa,PKG-WS-101,4,136.59,10,Debit Card,Attended,5.0,3
+BKG-30496,30/01/2025,Pune,West,MEM-2182,gold,Home Consultation,PKG-HC-501,1,217.8,0.0,DC,Attended,4.7,1
+BKG-30263,2025-08-30, PUNE ,West, MEM-2342 ,Gold,wellness & spa,PKG-WS-102,2,263.21,0.25,CC,Attended,4.6,1
+BKG-30157,2025-03-18,Delhi,North, MEM-2152 , STANDARD,Personal Styling,PKG-PS-201,2,182.98,,debit card,No-Show,4.9,1
+BKG-30736,2025/06/02,Bengaluru,South,MEM-2213,,TECH REPAIR,PKG-TR-302,1, 151.89 ,0.15,Pay at Venue,No-Show,4.1,5 days
+BKG-30644,2025-09-20,Pune,West,MEM-2091,Gold,Home Consultation,PKG-HC-503,3,130.69,0.1,Credit Card,No-Show,3.9,7
+BKG-30776,2025-06-26,Pune,West,MEM-2263,platinum,Fitness Studio,PKG-FS-403,2,,0.1,UPI,No-Show,5.0,
+BKG-31134,2025-11-22,Pune,West,MEM-2200,Platinum,Fitness Studio,PKG-FS-401,1,34.28,20,Digital Wallet,no-show,4.6,2
+BKG-31157,2025-01-18,Bengaluru,South,MEM-2294,Gold,Tech Repair,PKG-TR-302,5,147.27,,Credit Card,Attended,4.2,5
+BKG-30054,2025-05-09, PUNE ,West,MEM-2305,Standard, Tech Repair,PKG-TR-303,3,44.96,0.15,upi,ATTENDED,4.6,2
+BKG-30616,2025-06-18,Bengaluru,South, MEM-2186 ,Gold,Home Consultation,PKG-HC-502,4,379.5,0.0,Debit Card,ATTENDED,4.3,5
+BKG-30541,10/02/2025, BANGALORE ,South,MEM-2019,Gold ,home consultation,PKG-HC-502,2,370.84,0.0,CC,Cancelled,3.8,3
+BKG-30694,"Feb 21, 2025",New Delhi,North, MEM-2295 ,Standard,WELLNESS & SPA,PKG-WS-103,2,85.16,0.1,UPI,Attended,4.8,0
+BKG-30366,2025-04-02,delhi,North,MEM-2193,Silver,Home Consultation,PKG-HC-503,1,129.31,0.0,UPI,Attended,4.8,2
+BKG-30064,2025-09-26,Pune,West,,Gold,Fitness Studio ,PKG-FS-401,1,35.43,0.05,UPI,No-Show,4.5,3
+BKG-30571,2025-06-08,Delhi,North,MEM-2147,silver,Home consultation,PKG-HC-502,1,396.9,0.1,UPI,Cancelled,4.0,-2
+BKG-30498,2025-10-13,Bengaluru,South,MEM-2191,Silver,Home Consultation,PKG-HC-502,1,391.32,0.0,Digital Wallet,Attended,2.9,14
+BKG-31160,30/08/2025,Hyderabad,South,MEM-2306,Gold,Tech Repair,PKG-TR-302,2,144.67,0.0, UPI ,attended,4.7,2
+BKG-30624,2025-03-10,Mumbai,West,MEM-2242,Gold ,Fitness Studio,PKG-FS-402,1,112.17,0.2,Debit Card,Attended,4.4,1
+BKG-31076,2025-02-15,Bangalore,South,MEM-2235,Silver,Personal Styling,PKG-PS-203,1,91.86,0.2,Credit Card,cancelled,4.2,7
+BKG-30987,26/03/2025,Pune,West,MEM-2304,Standard,Tech Repair,PKG-TR-303,2,44.79,,UPI,Attended,4.1,3
+BKG-30792,2025-07-15,Bengaluru,South,MEM-2337,Gold,Wellness & Spa,PKG-WS-102,1,,0.05,Wallet,Attended,4.6,1
+BKG-30781,2025-03-14,Bengaluru,South,MEM-2300,Standard,WELLNESS & SPA,PKG-WS-101,1,143.58,0.0,Pay at Venue,Attended,4.8,1
+BKG-30936,2025-08-04,Hyderabad,,MEM-2004,gold,fitness studio,PKG-FS-401,3,34.03,0.0,UPI,Attended,4.6,2
+BKG-30343,,Hyderabad,South,,Silver,Fitness Studio,PKG-FS-401,3,34.1,0.25,Credit Card,Attended,3.6,14
+BKG-30851,2025-11-06,Delhi,North,MEM-2106,Gold,Wellness & Spa,PKG-WS-103,1,87.83,0.0,CREDIT CARD,attended,3.5,14
+BKG-30815,2025-02-13,Bengaluru,South,MEM-2110,Silver,Home Consultation,PKG-HC-501,1,216.49,0.05,Credit Card,No-Show,3.5,7
+BKG-30427,12/03/2025,Bangalore,South,MEM-2261,Gold,home consultation,PKG-HC-502,1,-372.0,0.15,digital wallet,Attended,4.0,3
+BKG-30598,2025-03-14,Mumbai,West,,Gold,Fitness Studio,PKG-FS-402,1,113.31,20%,Digital Wallet,Attended,4.7,3
+BKG-30659,2025-11-10,Mumbai,West,MEM-2001, PLATINUM ,Tech Repair,PKG-TR-303,2,43.51,0.1,UPI,Attended,,0
+BKG-30260,2025-11-14,delhi,North,MEM-2020,,Personal Styling,PKG-PS-202,2,332.03,0.15,Credit Card,No-Show,4.6,2
+BKG-30407,04/07/2025,Mumabi,West,MEM-2041,platinum,Home Consultation,PKG-HC-503,1,121.85,0.0, UPI ,Attended,4.2,0
+BKG-31062,2025-11-13,Delhi,North,,Silver,Home Consultation,PKG-HC-501,1,200.53,0.3,Debit Card,ATTENDED,4.6,3
+BKG-30640,2025-10-28,Delhi,North,MEM-2249,Silver,Personal Styling,PKG-PS-203,1,94.12,0.1,UPI,Attended,3.5,
+BKG-30586,2025-11-29,Bengaluru,South, MEM-2330 ,Silver,Fitness Studio,PKG-FS-401,3,$36.00,0.0,Credit Card,No-Show,4.6,1
+BKG-30473,2025-12-27, BANGALORE ,South,,Silver,Home Consultation,PKG-HC-503,1,124.0,0.0,upi,Rescheduled,5.0,0
+BKG-30113,2025-01-10,Delhi,North, MEM-2012 ,Silver,Fitness Studio,PKG-FS-403,8,57.03,0.15,Wallet,attended,4.6,2
+BKG-30326,2025-12-29,Hyderabad,South, MEM-2054 ,Gold,Wellness & Spa,PKG-WS-102,6,272.96,0.0,Pay at Venue,Attended,4.4,3
+BKG-30839,2025-11-29,Bengaluru,South,MEM-2214,silver,Wellness & Spa,PKG-WS-101,3,135.62,0.0,debit card,No-Show,4.7,2
+BKG-30122,"Jun 14, 2025",Mumabi,West,,silver,TECH REPAIR,PKG-TR-303,5,44.68,0.0,pay at venue,Attended,3.6,5
+BKG-30841,2025-11-05, hyderabad ,South,,Standard,Home Consultation,PKG-HC-503,2,121.64,10%,Debit Card,attended,3.7,5
+BKG-30068,"Jun 12, 2025",Mumbai,West,MEM-2175,Standard,Personal Styling,PKG-PS-201,2,176.27,0.15,Credit Card,Attended,,1
+BKG-30119,2025/12/16,Bengaluru,South,MEM-2009,Standard,Tech Repair,PKG-TR-303,3,$46.98,0.0,UPI,attended,4.1,5
+BKG-30457,2025-11-15,delhi,North,MEM-2012,gold,Tech Repair,PKG-TR-303,3,43.97,,Digital Wallet,attended,4.7,0
+BKG-30565,2025-05-18,Pune,West,MEM-2161,Gold, Wellness & Spa ,PKG-WS-103,1,81.69,0.0,Digital Wallet,Attended,4.8,-2
+BKG-30690,2025-12-03,Bengaluru,South,MEM-2235,,Personal Styling,PKG-PS-202,1,304.11,,Debit Card,Attended,3.9,5
+BKG-30388,2025/12/09,Pune,West,MEM-2311,,Home Consultation,PKG-HC-503,2,125.71,0.0,Credit Card,Attended,,3
+BKG-31009,2025-01-20,Mumbai,West,MEM-2177,Platinum,personal styling,PKG-PS-202,1,335.87,,UPI,Attended,,2
+BKG-30120,2025-01-24,Bengaluru,South,MEM-2078,Gold,Wellness & Spa,PKG-WS-101,two,141.0,0.1,UPI,Attended,3.7,7
+BKG-31068,2025-01-09, hyderabad ,,,Gold,TECH REPAIR,PKG-TR-302,2,155.68,0.2,Credit Card,Attended,4.0,0
+BKG-30464,2025-07-02,Hyderabad,South, MEM-2036 ,Standard,Home Consultation,PKG-HC-503,1,128.13,0.0,Credit Card,Attended,3.7,5
+BKG-31115,2025-09-03,Delhi,North,MEM-2126,Silver,Personal Styling,PKG-PS-201,2,182.6,0.0,Credit Card,Attended,4.4,0
+BKG-30021,2025-08-07,Mumbai,West, MEM-2030 ,Silver,Fitness Studio,PKG-FS-401,2,34.49,0.15,Digital Wallet,Attended,4.3,2
+BKG-31142,"Mar 10, 2025",Mumbai,West,MEM-2100,Gold,Personal Styling,PKG-PS-201,1,179.41,0.1,debit card,Rescheduled,,7
+BKG-30344,2025-08-21,Mumbai,,MEM-2154,Gold ,Home consultation,PKG-HC-502,2,392.8,0.0,UPI,Attended,3.3,14
+BKG-30126,"Dec 10, 2025",Pune,West,MEM-2108,Gold,Personal Styling,PKG-PS-203,6,95.91,0.2,Debit Card,Attended,,0
+BKG-30549,2025-11-30,Pune,West,MEM-2231,Platinum,home consultation,PKG-HC-502,3,407.31,0.25,Debit Card,Attended,3.7,7
+BKG-30148,2025-09-09,Delhi,North,MEM-2284,Silver,Fitness Studio,PKG-FS-402,1,105.85,0.0,UPI,attended,4.5,3
+BKG-30143,2025-01-20,Delhi,North,MEM-2009,Silver, Tech Repair,PKG-TR-303,2,44.49,0.1,UPI,Rescheduled,3.9,7
+BKG-30733,2025-11-21,Delhi,North,MEM-2293,Platinum,Home Consultation,PKG-HC-501,1,219.7,0.0,Pay at Venue,Attended,3.9,3
+BKG-30049,22/05/2025,hyd,South,MEM-2043,Platinum,Tech Repair,PKG-TR-303,1,44.18,0.2,UPI,Attended,4.8,3
+BKG-30130,2025-03-04,Bengaluru,South,MEM-2199,Gold,home consultation,PKG-HC-501,2,210.18,0.2,UPI,Attended,4.3,5
+BKG-31111,2025-10-09,Delhi,,MEM-2206,platinum,Tech Repair,PKG-TR-303,-2,44.9,20%,digital wallet,attended,5.0,0
+BKG-30421,2025-06-23,delhi,North,MEM-2170,Gold,Home Consultation,PKG-HC-502,-1,404.57,0.15,,attended,4.8,2
+BKG-30461,2025-11-10,Pune,West,MEM-2318,Silver,personal styling,PKG-PS-202,1,307.8,0.15,CC,Rescheduled,4.8,1
+BKG-30061,2025-02-08,Pune,West,MEM-2154,Standard,Fitness Studio,PKG-FS-402,1,,0.0,Credit Card,Attended,3.7,5
+BKG-30664,2025-03-01, BANGALORE ,South,MEM-2083,Gold,Tech Repair,PKG-TR-302,4,152.93,0.05,CREDIT CARD,Rescheduled,4.7,1
+BKG-30916,2025-11-03,Bengaluru,South,MEM-2125,Silver,Personal Styling,PKG-PS-201,3,$188.40,0.15,,Rescheduled,4.7,2
